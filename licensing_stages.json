@@ -1,0 +1,24 @@
+[
+  {
+    "id": "stage-1",
+    "facility_slug": null,
+    "company_slug": "leapfrog-nuclear-co",
+    "design_name": null,
+    "stage": "pre_application",
+    "nrc_docket": "99902187",
+    "effective_on": "2026-10-19",
+    "expires_on": null,
+    "checked_on": "2026-11-17"
+  },
+  {
+    "id": "stage-2",
+    "facility_slug": null,
+    "company_slug": "ocean-atomics",
+    "design_name": null,
+    "stage": "pre_application",
+    "nrc_docket": "99902191",
+    "effective_on": "2026-11-16",
+    "expires_on": null,
+    "checked_on": "2026-11-18"
+  }
+]

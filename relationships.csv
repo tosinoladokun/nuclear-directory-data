@@ -33,7 +33,7 @@ company-31,invests_in,lightspeed-venture-partners,companies,helion-energy,,"Inve
 company-32,invests_in,lowercarbon-capital,companies,commonwealth-fusion-systems,,"Increased its stake in CFS's Series B2 (Aug 2025), as an existing investor.",,,2026-10-10
 company-33,offtake_with,meta-platforms,companies,constellation-energy,,"Signed 20-year PPA (June 2025) for 1,121 MW from the Clinton Clean Energy Center beginning June 2027.",,,2026-10-10
 company-35,offtake_with,microsoft,companies,constellation-energy,,"Signed 20-year PPA (Sept 2024) for the output of the restarted Crane Clean Energy Center (TMI Unit 1), about 835 MW; deliveries are subject to NRC and other approvals.",,,2026-10-10
-company-36,offtake_with,microsoft,companies,helion-energy,,"Signed fusion PPA (May 2023): Helion to supply Microsoft electricity from its first fusion plant, 50 MW+ targeted from 2028.",,,2026-10-10
+company-36,offtake_with,microsoft,companies,helion-energy,,"Announced agreement (May 2023): Helion to supply Microsoft electricity from its first fusion plant, expected to be online by 2028 and to target 50 MW or greater after a 1-year ramp-up.",,,2026-10-10
 company-37,supplies,sargent-lundy,companies,x-energy,,"Licensing services for the Long Mott (Dow Seadrift, TX) four-unit Xe-100 construction permit application: site selection and characterization, environmental report and support of the PSAR, working with X-energy since 2022. The application is submitted, and NRC review was ongoing as of August 2025.",,,2026-10-10
 company-38,supplies,sargent-lundy,companies,triso-x,,"Design and licensing support for the TRISO-X fuel fabrication facility (10 CFR 70) since 2018, including site selection, site characterization and the environmental report for the license application.",,,2026-10-10
 company-39,supplies,sargent-lundy,companies,tennessee-valley-authority,,"Owner's engineer since 2021 for Clinch River; its work includes the construction permit application, PSAR development and environmental report for TVA's Clinch River BWRX-300.",,,2026-10-10
@@ -41,25 +41,25 @@ company-40,supplies,sargent-lundy,companies,ge-vernova-hitachi-nuclear-energy,,"
 company-41,offtake_with,tennessee-valley-authority,companies,kairos-power,,Signed PPA: TVA buys up to 50 MW from Kairos Power's Hermes 2 reactor (first US utility PPA with a Gen IV reactor). Announced Aug 2025.,,,2026-10-10
 company-42,subsidiary_of,triso-x,companies,x-energy,,"TRISO-X, LLC is a subsidiary of X-energy Reactor Company, LLC, X-energy's operating company.",,,2026-10-10
 company-43,supplies,ur-energy,companies,us-department-of-energy,,"Contract (Dec 2022) from DOE's National Nuclear Security Administration to sell 100,000 lb of U3O8 to the US strategic uranium reserve at $64.47/lb.",,,2026-10-10
-company-45,funds,us-department-of-energy,companies,terrapower,,"ARDP award (Oct 2020): $80M initial funding to demonstrate Natrium; cost-shared, DOE total up to $3.2B over seven years across both ARDP demos subject to appropriations.",,,2026-10-10
-company-46,funds,us-department-of-energy,companies,x-energy,,ARDP award (Oct 2020): $80M initial funding for a four-unit Xe-100 plant and TRISO fuel fabrication facility; cost-shared.,,,2026-10-10
+company-45,funds,us-department-of-energy,companies,terrapower,,1 award from the U.S. Department of Energy totaling $1.7 billion (2021): DENE0009054.,2021-05-03,,2026-10-10
+company-46,funds,us-department-of-energy,companies,x-energy,,"4 awards from the U.S. Department of Energy totaling $967.5 million (first in 2016, latest in 2023): DENE0009040, DENE0008472, DENE0008745 and 1 more.",2016-07-01,,2026-10-10
 company-47,funds,us-department-of-energy,companies,kairos-power,,Hermes is supported by DOE's Advanced Reactor Demonstration Program.,,,2026-10-10
-company-48,funds,us-department-of-energy,companies,commonwealth-fusion-systems,,Selected (May 2023) in the $46M Milestone-Based Fusion Development Program; payments only on verified milestones.,,,2026-10-10
+company-48,funds,us-department-of-energy,companies,commonwealth-fusion-systems,,1 award from the U.S. Department of Energy totaling $1.5 million (2021): DESC0021623.,2021-03-01,,2026-10-10
 company-49,funds,us-department-of-energy,companies,type-one-energy,,One of eight awardees (May 2023) of the Milestone-Based Fusion Development Program.,,,2026-10-10
-company-50,supplies,us-department-of-energy,companies,terrapower,,Conditional commitment (Apr 2025) to provide HALEU from DOE sources (first-round HALEU allocation); contracting to follow.,,,2026-10-10
-company-51,supplies,us-department-of-energy,companies,kairos-power,,"Conditional HALEU allocation (Apr 2025), first round.",,,2026-10-10
-company-52,supplies,us-department-of-energy,companies,triso-x,,"Conditional HALEU allocation (Apr 2025), first round.",,,2026-10-10
-company-53,supplies,us-department-of-energy,companies,westinghouse-electric-company,,"Conditional HALEU allocation (Apr 2025), first round.",,,2026-10-10
+company-50,supplies,us-department-of-energy,companies,terrapower,,"Conditional HALEU allocation, round 1 (April 9, 2025)",,,2026-10-10
+company-51,supplies,us-department-of-energy,companies,kairos-power,,"Conditional HALEU allocation, round 1 (April 9, 2025)",,,2026-10-10
+company-52,supplies,us-department-of-energy,companies,triso-x,,"Conditional HALEU allocation, round 1 (April 9, 2025)",,,2026-10-10
+company-53,supplies,us-department-of-energy,companies,westinghouse-electric-company,,"Conditional HALEU allocation, round 1 (April 9, 2025)",,,2026-10-10
 company-54,offtake_with,amazon,companies,vistra-corporation,,"Signed 20-year PPA for up to 1,200 MW from the Comanche Peak plant (buyer named as AWS in Vistra's Feb 2026 results).",,,2026-10-16
 company-55,offtake_with,amazon,companies,constellation-energy,,"Signed 20-year agreement (Sept 2026) for 690 MW from Calvert Cliffs, including a 190 MW uprate.",,,2026-10-16
 company-56,offtake_with,google,companies,nextera-energy,,"Signed 25-year agreement (Oct 2025) to buy power from the 615 MW Duane Arnold plant once restarted (online by Q1 2029, pending approvals); CIPCO buys the rest.",,,2026-10-16
 company-57,offtake_with,google,companies,constellation-energy,,"Signed agreements (Oct 2026): a 20-year PPA supporting 890 MW of uprates at 11 Constellation units in Illinois, Pennsylvania and New Jersey, and a 15-year energy supply agreement for 2,700 MW from Constellation's PJM fleet.",,,2026-10-16
 company-58,offtake_with,meta-platforms,companies,vistra-corporation,,"Signed 20-year agreements (Jan 2026) for more than 2.1 GW from Perry and Davis-Besse, plus 433 MW of uprates at Perry, Davis-Besse and Beaver Valley.",,,2026-10-16
 company-59,funds,us-department-of-energy,companies,nuscale-power,,"2 awards from the U.S. Department of Energy totaling $270.2 million (first in 2015, latest in 2019): DENE0008928 and DENE0008369.",2015-08-11,,2026-10-17
-company-60,funds,us-department-of-energy,companies,framatome,,"2 awards from the U.S. Department of Energy totaling $153.2 million (first in 2018, latest in 2021): DENE0009034 and DENE0008818.",2018-12-01,,2026-10-17
-company-61,funds,us-department-of-energy,companies,ge-vernova,,"2 awards from the U.S. Department of Energy totaling $94.8 million (first in 2021, latest in 2023): DENE0009047 and DEEE0010874.",2021-11-05,,2026-10-17
+company-60,funds,us-department-of-energy,companies,framatome,,"HALEU deconversion services contract, to bid on deconversion work",2018-12-01,,2026-10-17
+company-61,funds,us-department-of-energy,companies,ge-vernova,,1 award from the U.S. Department of Energy totaling $5.1 million (2023): DEEE0010874.,2023-11-01,,2026-10-17
 company-62,funds,us-department-of-energy,companies,westinghouse-electric-company,,"4 awards from the U.S. Department of Energy totaling $147.3 million (first in 2019, latest in 2024): DENE0009033, DENE0008824, DENE0008853 and 1 more.",2019-01-01,,2026-10-17
-company-63,funds,us-department-of-energy,companies,constellation-energy,,1 award from the U.S. Department of Energy totaling $73.2 million (2021): DENE0009042.,2021-10-01,,2026-10-16
+company-63,funds,us-department-of-energy,companies,constellation-energy,,"Loan of $1.0 billion, under the Title 17 Energy Financing Program, closed November 2025",2021-10-01,,2026-10-16
 company-64,funds,us-department-of-energy,companies,southern-company,,"2 awards from the U.S. Department of Energy totaling $101.4 million (first in 2016, latest in 2021): DENE0009045 and DENE0008473.",2016-07-11,,2026-10-17
 company-65,funds,us-department-of-energy,companies,advanced-reactor-concepts,,1 award from the U.S. Department of Energy totaling $20.2 million (2021): DENE0009223.,2021-12-23,,2026-10-16
 company-66,funds,us-department-of-energy,companies,energy-harbor-nuclear-corp,,1 award from the U.S. Department of Energy totaling $10.5 million (2021): DENE0008925.,2021-09-27,,2026-10-16
@@ -69,16 +69,16 @@ company-69,funds,us-department-of-energy,companies,nuvision-engineering-inc,,1 a
 company-70,funds,us-department-of-energy,companies,container-technologies-industries,,1 award from the U.S. Department of Energy totaling $3.0 million (2026): DENE0009542.,2026-04-08,,2026-10-16
 company-71,funds,us-department-of-energy,companies,electric-power-research-institute,,1 award from the U.S. Department of Energy totaling $2.9 million (2019): DENE0008846.,2019-05-15,,2026-10-17
 company-72,funds,us-department-of-energy,companies,bwxt,,"2 awards from the U.S. Department of Energy totaling $102.6 million (first in 2018, latest in 2023): 89233123FNA400535 and DENE0008744.",2018-08-01,,2026-10-16
-company-73,funds,us-department-of-energy,companies,analysis-and-measurement-services,,1 award from the U.S. Department of Energy totaling $2.1 million (2019): DENE0008855.,2019-07-02,,2026-10-17
+company-73,funds,us-department-of-energy,companies,analysis-and-measurement-services,,"3 awards from the U.S. Department of Energy totaling $4.7 million (first in 2019, latest in 2022): DESC0020877, DENE0008855 and DESC0022903.",2019-07-02,,2026-10-17
 company-74,funds,us-department-of-energy,companies,pkmj-technical-services-llc,,1 award from the U.S. Department of Energy totaling $2.0 million (2019): DENE0008847.,2019-08-07,,2026-10-17
 company-75,funds,us-department-of-energy,companies,3m-company,,1 award from the U.S. Department of Energy totaling $1.9 million (2024): DENE0009345.,2024-02-22,,2026-10-16
 company-76,funds,us-department-of-energy,companies,nac-international,,1 award from the U.S. Department of Energy totaling $1.7 million (2026): DENE0009540.,2026-06-01,,2026-10-16
 company-77,funds,us-department-of-energy,companies,good-energy-collective-incorporated,,1 award from the U.S. Department of Energy totaling $1.7 million (2023): DENE0009335.,2023-08-09,,2026-10-16
 company-78,funds,us-department-of-energy,companies,centrus-energy,,"HALEU enrichment services contract: selected in 2024 to bid on task orders; HALEU enrichment services task order, finalized January 5, 2026; HALEU deconversion services contract, to bid on deconversion work",2019-05-31,,2026-10-17
 company-79,funds,us-department-of-energy,companies,general-matter,,"HALEU enrichment services contract: selected in 2024 to bid on task orders; HALEU enrichment services task order, finalized January 5, 2026",2026-03-15,,2026-10-16
-company-80,funds,us-department-of-energy,companies,nuclear-fuel-services,,"3 awards from the U.S. Department of Energy totaling $359.0 million (first in 2021, latest in 2024): 89233123CNA000308, 89233121CNA000175 and 89233124CNA000371.",2021-03-01,,2026-10-17
+company-80,funds,us-department-of-energy,companies,nuclear-fuel-services,,"HALEU deconversion services contract, to bid on deconversion work",2021-03-01,,2026-10-17
 company-81,funds,us-department-of-energy,companies,ensco,,1 award from the U.S. Department of Energy totaling $4.7 million (2022): 89243222CNE000026.,2022-08-01,,2026-10-16
-company-82,funds,us-department-of-energy,companies,leidos-inc,,1 award from the U.S. Department of Energy totaling $4.3 million (2022): 89243222FNE400082.,2022-04-21,,2026-10-16
+company-82,funds,us-department-of-energy,companies,leidos,,"2 awards from the U.S. Department of Energy totaling $6.6 million (first in 2021, latest in 2022): 89243222FNE400082 and 89243221FNE400069.",2021-03-12,,2026-10-16
 company-85,funds,us-department-of-energy,companies,nusenics,,1 award from the U.S. Department of Energy totaling $2.5 million (2022): DESC0022578.,2022-06-27,,2026-10-16
 company-86,funds,us-department-of-energy,companies,aqwest,,1 award from the U.S. Department of Energy totaling $2.2 million (2016): DESC0015834.,2016-06-13,,2026-10-16
 company-87,funds,us-department-of-energy,companies,ampeers,,1 award from the U.S. Department of Energy totaling $1.4 million (2024): DESC0024754.,2024-02-12,,2026-10-16
@@ -107,8 +107,8 @@ company-139,subsidiary_of,nuclear-fuel-services,companies,bwxt,,NFS is a BWXT su
 company-140,funds,meta-platforms,companies,terrapower,,"Funding agreement (Jan 2026): Meta funds early development of two Natrium units (up to 690 MW, as early as 2032) and has rights to energy from up to six more units (2.1 GW by 2035).",,,2026-10-19
 company-141,supplies,curtiss-wright,companies,terrapower,,"Under contracts awarded earlier, to develop the Natrium plant's distributed control and reactor protection systems.",,,2026-10-20
 company-142,subsidiary_of,holtec-decommissioning-international,companies,holtec-international,,Wholly owned subsidiary of Holtec International.,,,2026-10-20
-company-143,funds,us-department-of-energy,companies,holtec-international,,"3 awards from the U.S. Department of Energy totaling $111.1 million (first in 2020, latest in 2023): DENE0009055, DENE0008833 and DENE0009336.",2020-04-01,,2026-10-21
-company-144,funds,us-department-of-energy,companies,general-atomics,,"7 awards from the U.S. Department of Energy totaling $1.32 billion (first in 2003, latest in 2025): DEFC0204ER54698, DENE0009235, DENE0009052 and 4 more.",2003-11-01,,2026-10-21
+company-143,funds,us-department-of-energy,companies,holtec-international,,"Loan of $1.52 Billion, under the Energy Dominance Financing Program, closed September 2024",2020-04-01,,2026-10-21
+company-144,funds,us-department-of-energy,companies,general-atomics,,"8 awards from the U.S. Department of Energy totaling $1.32 billion (first in 2003, latest in 2026): DEFC0204ER54698, DENE0009235, DENE0009052 and 5 more.",2003-11-01,,2026-10-21
 company-145,funds,us-department-of-energy,companies,global-laser-enrichment,,1 award from the U.S. Department of Energy totaling $28.4 million (2026): DENE0009559.,2026-06-29,,2026-10-21
 company-146,funds,us-department-of-energy,companies,northern-states-power-company-minnesota,,1 award from the U.S. Department of Energy totaling $10.6 million (2022): DENE0009038.,2022-06-01,,2026-10-22
 company-147,funds,us-department-of-energy,companies,advanced-conductor-technologies,,"2 awards from the U.S. Department of Energy totaling $3.4 million (first in 2015, latest in 2017): DESC0013723 and DESC0018125.",2015-06-08,,2026-10-21
@@ -128,12 +128,132 @@ company-160,funds,us-department-of-energy,companies,ares-security,,"2 awards fro
 company-161,funds,us-department-of-energy,companies,operant-networks,,1 award from the U.S. Department of Energy totaling $1.3 million (2021): DESC0021914.,2021-06-28,,2026-10-24
 company-162,funds,us-department-of-energy,companies,questek-innovations,,1 award from the U.S. Department of Energy totaling $1.3 million (2020): DESC0020605.,2020-02-18,,2026-10-24
 company-163,funds,us-department-of-energy,companies,h3d,,"3 awards from the U.S. Department of Energy totaling $1.7 million (first in 2019, latest in 2025): DESC0019883, DESC0026151 and DESC0026443.",2019-07-01,,2026-10-24
+company-165,funds,us-department-of-energy,companies,electron-energy,,1 award from the U.S. Department of Energy totaling $1.3 million (2021): DESC0021719.,2021-06-28,,2026-10-28
+company-166,funds,us-department-of-energy,companies,kitware,,1 award from the U.S. Department of Energy totaling $1.1 million (2017): DESC0018055.,2017-06-12,,2026-10-28
+company-167,funds,us-department-of-energy,companies,mainstream-engineering,,1 award from the U.S. Department of Energy totaling $1.0 million (2018): DESC0018582.,2018-04-09,,2026-10-28
+company-168,funds,us-department-of-energy,companies,niowave,,"1 award from the U.S. Department of Energy totaling $866,148 (2018): DESC0018691.",2018-07-02,,2026-10-28
+company-169,funds,us-department-of-energy,companies,tda-research,,"1 award from the U.S. Department of Energy totaling $250,000 (2024): DESC0024743.",2024-02-12,,2026-10-28
+company-170,funds,us-department-of-energy,companies,vega-wave-systems,,"3 awards from the U.S. Department of Energy totaling $619,500 (first in 2022, latest in 2025): DESC0022802, DESC0022829 and DESC0026231.",2022-06-27,,2026-10-28
+company-171,funds,us-department-of-energy,companies,veracity-nuclear,,"2 awards from the U.S. Department of Energy totaling $406,500 (first in 2024, latest in 2025): DESC0025797 and DESC0024746.",2024-02-12,,2026-10-28
+company-172,funds,us-department-of-energy,companies,intelligent-optical-systems,,"2 awards from the U.S. Department of Energy totaling $412,973 (first in 2023, latest in 2025): DESC0026441 and DESC0023775.",2023-07-10,,2026-10-28
+company-173,funds,us-department-of-energy,companies,friedman-research,,"1 award from the U.S. Department of Energy totaling $206,428 (2024): DESC0025138.",2024-07-22,,2026-10-28
+company-174,funds,us-department-of-energy,companies,innovative-technologies-international,,"1 award from the U.S. Department of Energy totaling $203,224 (2021): DESC0021763.",2021-06-28,,2026-10-28
+company-175,funds,us-department-of-energy,companies,neutroelectric,,"1 award from the U.S. Department of Energy totaling $200,000 (2022): DESC0022587.",2022-06-27,,2026-10-28
+company-176,funds,us-department-of-energy,companies,sawtooth-simulation,,"1 award from the U.S. Department of Energy totaling $199,977 (2024): DESC0025110.",2024-07-22,,2026-10-28
+company-177,funds,us-department-of-energy,companies,microsurgeonbot,,"1 award from the U.S. Department of Energy totaling $199,944 (2022): DESC0022821.",2022-06-27,,2026-10-28
+company-178,funds,us-department-of-energy,companies,luna-innovations,,"2 awards from the U.S. Department of Energy totaling $382,330 (first in 2021, latest in 2023): DESC0021813 and DESC0023937.",2021-06-28,,2026-10-28
+company-179,funds,us-department-of-energy,companies,envergex,,"1 award from the U.S. Department of Energy totaling $199,923 (2021): DESC0021728.",2021-06-28,,2026-10-28
+company-180,funds,us-department-of-energy,companies,pittsburgh-technical,,"1 award from the U.S. Department of Energy totaling $199,913 (2024): DESC0025087.",2024-07-22,,2026-10-28
+company-181,funds,us-department-of-energy,companies,vrc-metal-systems,,"1 award from the U.S. Department of Energy totaling $199,899 (2025): DESC0025882.",2025-02-18,,2026-10-28
+company-182,funds,us-department-of-energy,companies,fbs,,"1 award from the U.S. Department of Energy totaling $199,724 (2024): DESC0024960.",2024-07-22,,2026-10-28
+company-183,funds,us-department-of-energy,companies,amaero-advanced-materials-manufacturing,,"1 award from the U.S. Department of Energy totaling $199,591 (2024): DESC0025096.",2024-07-22,,2026-10-28
+company-184,funds,us-department-of-energy,companies,information-systems-laboratories,,"1 award from the U.S. Department of Energy totaling $198,746 (2022): DESC0022607.",2022-06-27,,2026-10-28
+company-186,funds,us-department-of-energy,companies,precision-materials-engineering,,"1 award from the U.S. Department of Energy totaling $169,830 (2025): DESC0025790.",2025-02-18,,2026-10-28
+company-187,funds,us-department-of-energy,companies,advanced-ceramics-manufacturing,,"1 award from the U.S. Department of Energy totaling $250,000 (2023): DESC0023657.",2023-02-21,,2026-10-28
+company-188,funds,us-department-of-energy,companies,orano-federal-services-llc,,1 award from the U.S. Department of Energy totaling $2.2 million (2021): 89243222FNE400078.,2021-11-04,,2026-10-27
+company-189,funds,us-department-of-energy,companies,global-nuclear-fuel-americas,,"HALEU deconversion services contract, to bid on deconversion work",,,2026-10-29
+company-190,supplies,us-department-of-energy,companies,radiant,,"Conditional HALEU allocation, round 1 (April 9, 2025); Conditional HALEU allocation, round 3 (July 23, 2026)",,,2026-10-29
+company-191,supplies,us-department-of-energy,companies,antares-nuclear,,"Conditional HALEU allocation, round 2 (August 26, 2025)",,,2026-10-29
+company-192,supplies,us-department-of-energy,companies,standard-power,,"Conditional HALEU allocation, round 2 (August 26, 2025)",,,2026-10-29
+company-193,supplies,us-department-of-energy,companies,abilene-christian-university,,"Conditional HALEU allocation, round 2 (August 26, 2025)",,,2026-10-29
+company-194,supplies,us-department-of-energy,companies,natura-resources-llc,,"Conditional HALEU allocation, round 2 (August 26, 2025)",,,2026-10-29
+company-195,supplies,us-department-of-energy,companies,nasa,,"Conditional HALEU allocation, round 3 (July 23, 2026)",,,2026-10-29
+company-196,funds,advanced-research-projects-agency-energy,companies,suny-university-at-stony-brook,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-29
+company-197,funds,advanced-research-projects-agency-energy,companies,shine-technologies-llc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-29
+company-198,funds,advanced-research-projects-agency-energy,companies,university-of-illinois-urbana-champaign,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-29
+company-199,funds,advanced-research-projects-agency-energy,companies,omega-p-r-d-inc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-29
+company-200,funds,advanced-research-projects-agency-energy,companies,transmutex-u-s-a-inc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-29
+company-201,funds,advanced-research-projects-agency-energy,companies,argonne-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-29
+company-202,funds,advanced-research-projects-agency-energy,companies,johns-hopkins-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-29
+company-203,funds,advanced-research-projects-agency-energy,companies,idaho-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-29
+company-205,funds,advanced-research-projects-agency-energy,companies,general-electric-ge-global-research,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-30
+company-207,funds,advanced-research-projects-agency-energy,companies,nuvision-engineering-inc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-30
+company-208,funds,advanced-research-projects-agency-energy,companies,atlantic-council,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-30
+company-209,funds,advanced-research-projects-agency-energy,companies,university-of-utah,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-30
+company-210,funds,advanced-research-projects-agency-energy,companies,electric-power-research-institute,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-30
+company-211,funds,advanced-research-projects-agency-energy,companies,university-of-alabama-at-birmingham,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-10-30
+company-212,funds,advanced-research-projects-agency-energy,companies,deep-isolation,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-02
+company-213,funds,advanced-research-projects-agency-energy,companies,rensselaer-polytechnic,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-02
+company-214,funds,advanced-research-projects-agency-energy,companies,citrine-informatics,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-02
+company-215,supplies,us-department-of-energy,companies,standard-nuclear-inc,,"Conditional HALEU allocation, round 2 (August 26, 2025)",,,2026-11-05
+company-216,funds,advanced-research-projects-agency-energy,companies,university-of-north-texas,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-05
+company-217,funds,advanced-research-projects-agency-energy,companies,university-of-colorado-boulder,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-05
+company-218,funds,advanced-research-projects-agency-energy,companies,orano-federal-services-llc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-10
+company-220,funds,advanced-research-projects-agency-energy,companies,stony-brook-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-10
+company-221,funds,advanced-research-projects-agency-energy,companies,oklo,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-10
+company-222,funds,advanced-research-projects-agency-energy,companies,oak-ridge-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-10
+company-223,funds,us-department-of-energy,companies,amentum-services,,1 award from the U.S. Department of Energy totaling $1.2 million (2017): DENE0008610.,2017-01-03,,2026-11-12
+company-224,funds,us-department-of-energy,companies,shine-technologies-llc,,1 award from the U.S. Department of Energy totaling $87.3 million (2021): DENA0004010.,2021-10-22,,2026-11-12
+company-225,funds,us-department-of-energy,companies,deep-isolation,,1 award from the U.S. Department of Energy totaling $3.6 million (2022): DEAR0001621.,2022-07-15,,2026-11-12
+company-231,funds,us-department-of-energy,companies,genalpha-nuclear-technologies,,1 award from the U.S. Department of Energy totaling $1.1 million (2025): DEAR0002039.,2025-08-18,,2026-11-12
+company-233,funds,advanced-research-projects-agency-energy,companies,x-energy,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-12
+company-234,funds,advanced-research-projects-agency-energy,companies,framatome,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-12
+company-235,funds,advanced-research-projects-agency-energy,companies,massachusetts-institute-of-technology,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-12
+company-236,funds,advanced-research-projects-agency-energy,companies,national-energy-technology-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-12
+company-237,funds,advanced-research-projects-agency-energy,companies,carnegie-mellon-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-12
+company-238,funds,advanced-research-projects-agency-energy,companies,los-alamos-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-12
+company-239,funds,advanced-research-projects-agency-energy,companies,university-of-tennessee-knoxville,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-240,funds,advanced-research-projects-agency-energy,companies,texas-tech-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-241,funds,advanced-research-projects-agency-energy,companies,university-of-michigan,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-242,funds,advanced-research-projects-agency-energy,companies,north-carolina-state-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-243,funds,advanced-research-projects-agency-energy,companies,lawrence-berkeley-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-244,funds,advanced-research-projects-agency-energy,companies,holosgen,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-245,funds,advanced-research-projects-agency-energy,companies,westinghouse-electric-company,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-17
+company-246,funds,advanced-research-projects-agency-energy,companies,moltex-energy,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-247,funds,advanced-research-projects-agency-energy,companies,savannah-river-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-249,funds,advanced-research-projects-agency-energy,companies,genalpha-nuclear-technologies,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-250,funds,advanced-research-projects-agency-energy,companies,exofusion,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-251,funds,advanced-research-projects-agency-energy,companies,ames-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-252,funds,advanced-research-projects-agency-energy,companies,pacific-northwest-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-253,funds,advanced-research-projects-agency-energy,companies,syracuse-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-255,funds,advanced-research-projects-agency-energy,companies,polymath-research,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-256,funds,advanced-research-projects-agency-energy,companies,hyperjet-fusion,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-258,funds,advanced-research-projects-agency-energy,companies,colorado-school-of-mines,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-259,funds,advanced-research-projects-agency-energy,companies,bridge12,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-260,funds,advanced-research-projects-agency-energy,companies,u-s-naval-research-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-15
+company-262,funds,advanced-research-projects-agency-energy,companies,university-of-washington,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-17
+company-263,funds,advanced-research-projects-agency-energy,companies,type-one-energy,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-17
+company-265,funds,advanced-research-projects-agency-energy,companies,commonwealth-fusion-systems,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-17
+company-266,funds,advanced-research-projects-agency-energy,companies,zap-energy,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-17
+company-267,funds,advanced-research-projects-agency-energy,companies,california-institute-of-technology,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-18
+company-270,funds,advanced-research-projects-agency-energy,companies,sandia-national-laboratories,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-18
+company-271,funds,advanced-research-projects-agency-energy,companies,swarthmore-college,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-19
+company-272,funds,advanced-research-projects-agency-energy,companies,magneto-inertial-fusion-technologies-inc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-19
+company-273,funds,advanced-research-projects-agency-energy,companies,helion-energy,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-19
+company-277,invests_in,cameco,companies,westinghouse-electric-company,,"49% interest, closed 7 Nov 2023; Brookfield holds 51%.",,,2026-11-19
+company-278,funds,us-department-of-energy,companies,los-alamos-national-laboratory,,Los Alamos is a federally funded research and development center for DOE's National Nuclear Security Administration.,,,2026-11-19
+company-279,funds,us-department-of-energy,companies,savannah-river-national-laboratory,,Savannah River National Laboratory is the national laboratory of DOE's Office of Environmental Management.,,,2026-11-19
+company-280,funds,us-department-of-energy,companies,brookhaven-national-laboratory,,Primary support for Brookhaven National Laboratory comes from DOE's Office of Science.,,,2026-11-20
+company-313,funds,advanced-research-projects-agency-energy,companies,marathon-fusion,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-20
+company-316,funds,advanced-research-projects-agency-energy,companies,metox-technologies,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-20
+company-317,funds,advanced-research-projects-agency-energy,companies,high-temperature-superconductors,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-20
+company-318,funds,advanced-research-projects-agency-energy,companies,xcimer-energy-inc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-20
+company-319,funds,advanced-research-projects-agency-energy,companies,exodys-energy-inc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-20
+company-320,funds,advanced-research-projects-agency-energy,companies,oregon-state-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-20
+company-321,funds,advanced-research-projects-agency-energy,companies,standard-nuclear-inc,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-20
+company-322,funds,advanced-research-projects-agency-energy,companies,texas-a-m-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-20
+company-324,subsidiary_of,wsc,companies,curtiss-wright,,"Curtiss-Wright completed the acquisition of WSC, Inc. on 2 April 2024",,,2026-11-25
+company-325,subsidiary_of,southern-nuclear-operating-co,companies,southern-company,,,,,2026-11-25
+company-326,subsidiary_of,south-carolina-electric-gas-co,companies,dominion-energy,,,,,2026-11-25
+company-327,subsidiary_of,susquehanna-nuclear-llc,companies,talen-energy,,,,,2026-11-25
+company-328,supplies,fluor,companies,centrus-energy,,"EPC contractor (Feb 2026) for the expansion of the American Centrifuge Plant in Piketon, Ohio, under a multi-year contract with Centrus subsidiary American Centrifuge Operating: engineering and design, procurement, construction oversight and commissioning support.",,,2026-11-27
+company-330,funds,advanced-research-projects-agency-energy,companies,university-of-wisconsin-madison,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-331,funds,advanced-research-projects-agency-energy,companies,university-of-california-san-diego-uc-san-diego,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-332,funds,advanced-research-projects-agency-energy,companies,lawrence-livermore-national-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-333,funds,advanced-research-projects-agency-energy,companies,university-of-houston,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-334,funds,advanced-research-projects-agency-energy,companies,university-of-california-los-angeles,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-335,funds,advanced-research-projects-agency-energy,companies,university-of-maryland-baltimore-county,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-336,funds,advanced-research-projects-agency-energy,companies,princeton-plasma-physics-laboratory,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-337,funds,advanced-research-projects-agency-energy,companies,university-of-rochester,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-338,funds,advanced-research-projects-agency-energy,companies,virginia-polytechnic-institute-and-state-university-virginia-tech,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-339,funds,advanced-research-projects-agency-energy,companies,university-of-california-davis-uc-davis,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
+company-340,funds,advanced-research-projects-agency-energy,companies,princeton-university,,Research funding from ARPA-E (nuclear fission and fusion),,,2026-11-27
 facility-1,offtakes_from,amazon,facilities,susquehanna-steam-electric-station,,,,,2026-10-10
 facility-2,offtakes_from,amazon,facilities,cascade-advanced-energy-facility,,,,,2026-10-10
 facility-3,operates,centrus-energy,facilities,american-centrifuge-plant,,,,,2026-10-10
 facility-4,owns,commonwealth-fusion-systems,facilities,fall-line-fusion-power-station,,"Planned, about 400 MWe, early 2030s; Dominion Energy Virginia will offer CFS leasing rights to the site.",,,2026-10-10
-facility-5,owns,constellation-energy,facilities,crane-clean-energy-center,,"Restart planned, subject to NRC approval. About 835 MW.",,,2026-10-10
-facility-6,owns,constellation-energy,facilities,clinton-clean-energy-center,,,,,2026-10-10
+facility-5,owns,constellation-energy,facilities,crane-clean-energy-center,100.0,"Restart planned, subject to NRC approval. About 835 MW.",,,2026-10-10
+facility-6,owns,constellation-energy,facilities,clinton-clean-energy-center,100.0,,,,2026-10-10
 facility-7,operates,dominion-energy,facilities,north-anna-power-station,,,,,2026-10-10
 facility-9,owns,energy-fuels,facilities,white-mesa-mill,,The only fully licensed and operating conventional uranium processing facility in the United States.,,,2026-10-10
 facility-10,operates,energy-fuels,facilities,white-mesa-mill,,,,,2026-10-10
@@ -158,7 +278,7 @@ facility-31,owns,talen-energy,facilities,susquehanna-steam-electric-station,90.0
 facility-32,owns,tennessee-valley-authority,facilities,clinch-river-nuclear-site-unit-1,,NRC construction permit issued in September 2026.,,,2026-10-10
 facility-33,offtakes_from,tennessee-valley-authority,facilities,hermes-2,,,,,2026-10-10
 facility-34,owns,tennessee-valley-authority,facilities,infinity-two-fusion-power-plant,,"TVA owns the site. The plant is covered only by a non-binding letter of intent, and final decisions need TVA Board approval.",,,2026-10-10
-facility-35,owns,terrapower,facilities,kemmerer-unit-1,,NRC construction permit approved March 2026; completion expected 2030. Owned via subsidiary US SFR Owner.,,,2026-10-10
+facility-35,owns,terrapower,facilities,kemmerer-unit-1,100.0,NRC construction permit approved March 2026; completion expected 2030. Owned via subsidiary US SFR Owner.,,,2026-10-10
 facility-36,owns,triso-x,facilities,triso-x-tx-1-fuel-fabrication-facility,,NRC Part 70 license Feb 2026; under construction.,,,2026-10-10
 facility-37,vendor_for,type-one-energy,facilities,infinity-two-fusion-power-plant,,"Planned, under a non-binding TVA letter of intent.",,,2026-10-10
 facility-38,owns,ur-energy,facilities,lost-creek-isr-uranium-facility,,"In-situ recovery (ISR) mine with a processing plant, operating since 2013.",,,2026-10-10
@@ -201,7 +321,7 @@ facility-89,operates,vistra-corporation,facilities,comanche-peak-2,,,,,2026-10-1
 facility-90,operates,nebraska-public-power-district,facilities,cooper,,,,,2026-10-12
 facility-91,operates,indiana-michigan-power-co,facilities,d-c-cook-1,,,,,2026-10-12
 facility-92,operates,indiana-michigan-power-co,facilities,d-c-cook-2,,,,,2026-10-12
-facility-93,operates,energy-harbor-nuclear-corp,facilities,davis-besse-unit,,,,,2026-10-12
+facility-93,operates,energy-harbor-nuclear-corp,facilities,davis-besse-unit,,,,2024-03-01,2026-10-12
 facility-94,operates,pacific-gas-electric-co,facilities,diablo-canyon-1,,,,,2026-10-12
 facility-95,operates,pacific-gas-electric-co,facilities,diablo-canyon-2,,,,,2026-10-12
 facility-96,operates,constellation-energy,facilities,dresden-2,,,,,2026-10-12
@@ -232,7 +352,7 @@ facility-120,operates,arizona-public-service-co,facilities,palo-verde-2,,,,,2026
 facility-121,operates,arizona-public-service-co,facilities,palo-verde-3,,,,,2026-10-12
 facility-122,operates,constellation-energy,facilities,peach-bottom-2,,,,,2026-10-12
 facility-123,operates,constellation-energy,facilities,peach-bottom-3,,,,,2026-10-12
-facility-124,operates,firstenergy-nuclear-operating-co,facilities,perry-1,,,,,2026-10-12
+facility-124,operates,firstenergy-nuclear-operating-co,facilities,perry-1,,,,2024-03-01,2026-10-12
 facility-125,operates,nextera-energy,facilities,point-beach-1,,,,,2026-10-12
 facility-126,operates,nextera-energy,facilities,point-beach-2,,,,,2026-10-12
 facility-127,operates,northern-states-power-company-minnesota,facilities,prairie-island-1,,,,,2026-10-12
@@ -275,7 +395,7 @@ facility-164,operates,nextera-energy,facilities,point-beach-nuclear-plant,,,,,20
 facility-165,operates,indiana-michigan-power-co,facilities,donald-c-cook,,,,,2026-10-12
 facility-167,operates,arizona-public-service-co,facilities,palo-verde,,,,,2026-10-12
 facility-168,operates,constellation-energy,facilities,calvert-cliffs-nuclear-power-plant,,,,,2026-10-12
-facility-169,operates,energy-harbor-nuclear-corp,facilities,perry,,,,,2026-10-12
+facility-169,operates,energy-harbor-nuclear-corp,facilities,perry,,,,2024-03-01,2026-10-12
 facility-170,operates,constellation-energy,facilities,braidwood-generation-station,,,,,2026-10-12
 facility-171,operates,constellation-energy,facilities,byron-generating-station,,,,,2026-10-12
 facility-172,operates,constellation-energy,facilities,lasalle-generating-station,,,,,2026-10-12
@@ -287,7 +407,7 @@ facility-181,operates,constellation-energy,facilities,limerick,,,,,2026-10-12
 facility-182,operates,constellation-energy,facilities,james-a-fitzpatrick,,,,,2026-10-12
 facility-183,operates,nextera-energy,facilities,seabrook,,,,,2026-10-12
 facility-184,operates,constellation-energy,facilities,r-e-ginna-nuclear-power-plant,,,,,2026-10-12
-facility-186,operates,energy-harbor-nuclear-corp,facilities,davis-besse,,,,,2026-10-12
+facility-186,operates,energy-harbor-nuclear-corp,facilities,davis-besse,,,,2024-03-01,2026-10-12
 facility-187,operates,tennessee-valley-authority,facilities,sequoyah,,,,,2026-10-12
 facility-189,operates,stp-nuclear-operating-co,facilities,south-texas-project,,,,,2026-10-12
 facility-190,operates,tennessee-valley-authority,facilities,watts-bar-nuclear-plant,,,,,2026-10-12
@@ -322,17 +442,17 @@ facility-225,operates,kewaunee-solutions-inc,facilities,kewaunee,,,,,2026-10-21
 facility-226,owns,oyster-creek-environmental-protection-llc-ocep,facilities,oyster-creek,,Licensed owner; NRC says the transfer became effective on 1 July 2019.,,,2026-10-21
 facility-227,owns,holtec-international,facilities,pilgrim-nuclear-power-station,,,,,2026-10-20
 facility-228,operates,tmi-2-solutions,facilities,three-mile-island-2,,,,,2026-10-21
-facility-229,owns,alabama-power,facilities,joseph-m-farley,,,,,2026-10-19
-facility-230,owns,constellation-energy,facilities,calvert-cliffs-nuclear-power-plant,,,,,2026-10-20
-facility-231,owns,constellation-energy,facilities,braidwood-generation-station,,,,,2026-10-20
-facility-232,owns,constellation-energy,facilities,byron-generating-station,,,,,2026-10-20
-facility-233,owns,constellation-energy,facilities,dresden-generating-station,,,,,2026-10-20
-facility-234,owns,constellation-energy,facilities,james-a-fitzpatrick,,,,,2026-10-20
-facility-235,owns,constellation-energy,facilities,lasalle-generating-station,,,,,2026-10-20
-facility-236,owns,constellation-energy,facilities,limerick,,,,,2026-10-20
-facility-237,owns,constellation-energy,facilities,r-e-ginna-nuclear-power-plant,,,,,2026-10-20
-facility-238,owns,nextera-energy,facilities,point-beach-nuclear-plant,,,,,2026-10-20
-facility-239,owns,tennessee-valley-authority,facilities,browns-ferry,,,,,2026-10-20
+facility-229,owns,alabama-power,facilities,joseph-m-farley,100.0,,,,2026-10-19
+facility-230,owns,constellation-energy,facilities,calvert-cliffs-nuclear-power-plant,100.0,,,,2026-10-20
+facility-231,owns,constellation-energy,facilities,braidwood-generation-station,100.0,,,,2026-10-20
+facility-232,owns,constellation-energy,facilities,byron-generating-station,100.0,,,,2026-10-20
+facility-233,owns,constellation-energy,facilities,dresden-generating-station,100.0,,,,2026-10-20
+facility-234,owns,constellation-energy,facilities,james-a-fitzpatrick,100.0,,,,2026-10-20
+facility-235,owns,constellation-energy,facilities,lasalle-generating-station,100.0,,,,2026-10-20
+facility-236,owns,constellation-energy,facilities,limerick,100.0,,,,2026-10-20
+facility-237,owns,constellation-energy,facilities,r-e-ginna-nuclear-power-plant,100.0,,,,2026-10-20
+facility-238,owns,nextera-energy,facilities,point-beach-nuclear-plant,100.0,,,,2026-10-20
+facility-239,owns,tennessee-valley-authority,facilities,browns-ferry,100.0,,,,2026-10-20
 facility-243,owns,dominion-energy,facilities,millstone-1,,,,,2026-10-21
 facility-244,operates,holtec-decommissioning-international,facilities,pilgrim-nuclear-power-station,,,,,2026-10-21
 facility-245,operates,holtec-decommissioning-international,facilities,indian-point-2,,Licensed operator: NRC approved the transfer to HDI in November 2020.,,,2026-10-24
@@ -358,7 +478,6 @@ facility-264,vendor_for,westinghouse-electric-company,facilities,calvert-cliffs-
 facility-265,vendor_for,westinghouse-electric-company,facilities,calvert-cliffs-2,,,,,2026-10-24
 facility-266,vendor_for,westinghouse-electric-company,facilities,catawba-1,,,,,2026-10-24
 facility-267,vendor_for,westinghouse-electric-company,facilities,catawba-2,,,,,2026-10-24
-facility-269,operates,urenco,facilities,louisiana-energy-services-les,,NRC lists the licensee for this operational facility.,,,2026-10-24
 facility-270,operates,bwxt,facilities,bwxt,,NRC lists the licensee for this operational facility.,,,2026-10-24
 facility-271,operates,framatome,facilities,framatome,,NRC lists the licensee for this operational facility.,,,2026-10-24
 facility-272,operates,global-nuclear-fuel-americas,facilities,gnf-a,,NRC lists the licensee for this operational facility.,,,2026-10-24
@@ -410,3 +529,92 @@ facility-319,vendor_for,westinghouse-electric-company,facilities,palo-verde-1,,,
 facility-320,vendor_for,westinghouse-electric-company,facilities,palo-verde-2,,,,,2026-10-26
 facility-321,vendor_for,westinghouse-electric-company,facilities,palo-verde-3,,,,,2026-10-26
 facility-322,vendor_for,ge-vernova,facilities,peach-bottom-2,,,,,2026-10-26
+facility-323,vendor_for,ge-vernova,facilities,peach-bottom-3,,,,,2026-10-27
+facility-324,vendor_for,ge-vernova,facilities,perry-1,,,,,2026-10-27
+facility-325,vendor_for,westinghouse-electric-company,facilities,point-beach-1,,,,,2026-10-27
+facility-326,vendor_for,westinghouse-electric-company,facilities,point-beach-2,,,,,2026-10-27
+facility-327,vendor_for,westinghouse-electric-company,facilities,prairie-island-1,,,,,2026-10-27
+facility-328,vendor_for,westinghouse-electric-company,facilities,prairie-island-2,,,,,2026-10-27
+facility-329,vendor_for,ge-vernova,facilities,quad-cities-1,,,,,2026-10-27
+facility-330,vendor_for,ge-vernova,facilities,quad-cities-2,,,,,2026-10-27
+facility-331,vendor_for,ge-vernova,facilities,river-bend-1,,,,,2026-10-27
+facility-332,vendor_for,westinghouse-electric-company,facilities,robinson-2,,,,,2026-10-27
+facility-333,vendor_for,westinghouse-electric-company,facilities,saint-lucie-1,,,,,2026-10-27
+facility-334,vendor_for,westinghouse-electric-company,facilities,saint-lucie-2,,,,,2026-10-27
+facility-335,vendor_for,westinghouse-electric-company,facilities,salem-1,,,,,2026-10-27
+facility-336,vendor_for,westinghouse-electric-company,facilities,salem-2,,,,,2026-10-27
+facility-337,vendor_for,westinghouse-electric-company,facilities,seabrook-1,,,,,2026-10-27
+facility-338,vendor_for,westinghouse-electric-company,facilities,sequoyah-1,,,,,2026-10-27
+facility-339,vendor_for,westinghouse-electric-company,facilities,sequoyah-2,,,,,2026-10-27
+facility-340,vendor_for,westinghouse-electric-company,facilities,shearon-harris-1,,,,,2026-10-27
+facility-341,vendor_for,westinghouse-electric-company,facilities,south-texas-1,,,,,2026-10-27
+facility-342,vendor_for,westinghouse-electric-company,facilities,south-texas-2,,,,,2026-10-27
+facility-343,vendor_for,ge-vernova,facilities,cooper,,,,,2026-10-27
+facility-344,vendor_for,westinghouse-electric-company,facilities,summer,,,,,2026-10-28
+facility-345,vendor_for,westinghouse-electric-company,facilities,surry-1,,,,,2026-10-28
+facility-346,vendor_for,westinghouse-electric-company,facilities,surry-2,,,,,2026-10-28
+facility-347,vendor_for,ge-vernova,facilities,susquehanna-1,,,,,2026-10-28
+facility-348,vendor_for,ge-vernova,facilities,susquehanna-2,,,,,2026-10-28
+facility-349,vendor_for,westinghouse-electric-company,facilities,turkey-point-3,,,,,2026-10-28
+facility-350,vendor_for,westinghouse-electric-company,facilities,turkey-point-4,,,,,2026-10-28
+facility-351,vendor_for,westinghouse-electric-company,facilities,vogtle-1,,,,,2026-10-28
+facility-352,vendor_for,westinghouse-electric-company,facilities,vogtle-2,,,,,2026-10-28
+facility-353,vendor_for,westinghouse-electric-company,facilities,waterford-3-unit,,,,,2026-10-28
+facility-354,vendor_for,westinghouse-electric-company,facilities,watts-bar-1,,,,,2026-10-28
+facility-355,vendor_for,westinghouse-electric-company,facilities,watts-bar-2,,,,,2026-10-28
+facility-356,vendor_for,westinghouse-electric-company,facilities,wolf-creek-1,,,,,2026-10-28
+facility-383,operates,armed-forces-radiobiology-research-institute,facilities,armed-forces-radiobiology-research-institute-triga-reactor,,,,,2026-11-20
+facility-384,operates,dow-chemical-company,facilities,dow-chemical-company-triga-reactor,,,,,2026-11-20
+facility-385,operates,idaho-state-university,facilities,idaho-state-university-agn-201-103-reactor,,,,,2026-11-20
+facility-386,operates,kansas-state-university,facilities,kansas-state-university-triga-reactor,,,,,2026-11-20
+facility-387,operates,massachusetts-institute-of-technology,facilities,massachusetts-institute-of-technology-hwr-reflected-reactor,,,,,2026-11-20
+facility-388,operates,missouri-university-of-science-and-technology,facilities,missouri-university-of-science-and-technology-pool-reactor,,,,,2026-11-20
+facility-389,operates,national-institute-of-standards-technology,facilities,national-institute-of-standards-technology-nuclear-test-reactor,,,,,2026-11-20
+facility-390,operates,north-carolina-state-university,facilities,north-carolina-state-university-pulstar-reactor,,,,,2026-11-20
+facility-391,operates,ohio-state-university,facilities,ohio-state-university-pool-reactor,,,,,2026-11-20
+facility-392,operates,oregon-state-university,facilities,oregon-state-university-triga-mark-ii-reactor,,,,,2026-11-20
+facility-393,operates,pennsylvania-state-university,facilities,pennsylvania-state-university-triga-reactor,,,,,2026-11-20
+facility-394,operates,purdue-university,facilities,purdue-university-lockheed-reactor,,,,,2026-11-20
+facility-395,operates,reed-college,facilities,reed-college-triga-mark-i-reactor,,,,,2026-11-20
+facility-396,operates,rensselaer-polytechnic,facilities,rensselaer-polytechnic-institute-critical-assembly-reactor,,,,,2026-11-20
+facility-397,operates,rhode-island-atomic-energy-commission,facilities,rhode-island-atomic-energy-commission-ge-pool-reactor,,,,,2026-11-20
+facility-398,operates,texas-a-m-university,facilities,texas-a-m-university-agn-201m-106-reactor,,,,,2026-11-20
+facility-399,operates,texas-a-m-university,facilities,texas-a-m-university-triga-reactor,,,,,2026-11-20
+facility-400,operates,u-s-geological-survey,facilities,u-s-geological-survey-triga-mark-i-reactor,,,,,2026-11-20
+facility-401,operates,university-of-california-davis,facilities,university-of-california-davis-triga-reactor,,,,,2026-11-20
+facility-402,operates,university-of-california-irvine,facilities,university-of-california-irvine-triga-mark-i-reactor,,,,,2026-11-20
+facility-403,operates,university-of-florida,facilities,university-of-florida-argonaut-reactor,,,,,2026-11-20
+facility-404,operates,university-of-maryland,facilities,university-of-maryland-triga-reactor,,,,,2026-11-20
+facility-405,operates,university-of-massachusetts-lowell,facilities,university-of-massachusetts-lowell-ge-pool-reactor,,,,,2026-11-20
+facility-406,operates,university-of-missouri-columbia,facilities,university-of-missouri-columbia-tank-reactor,,,,,2026-11-20
+facility-407,operates,university-of-new-mexico,facilities,university-of-new-mexico-agn-201m-112-reactor,,,,,2026-11-20
+facility-408,operates,university-of-texas,facilities,university-of-texas-triga-mark-ii-reactor,,,,,2026-11-20
+facility-409,operates,university-of-utah,facilities,university-of-utah-triga-mark-i-reactor,,,,,2026-11-20
+facility-410,operates,university-of-wisconsin,facilities,university-of-wisconsin-triga-reactor,,,,,2026-11-20
+facility-411,operates,washington-state-university,facilities,washington-state-university-triga-reactor,,,,,2026-11-20
+facility-412,owns,duke-energy,facilities,brunswick-nuclear,100.0,,,,2026-11-20
+facility-413,owns,duke-energy,facilities,harris-nc,100.0,,,,2026-11-20
+facility-414,owns,energy-harbor-nuclear-corp,facilities,perry,100.0,,,,2026-11-20
+facility-417,owns,duke-energy,facilities,mcguire,100.0,,,,2026-11-20
+facility-418,owns,energy-harbor-nuclear-corp,facilities,beaver-valley,100.0,,,,2026-11-20
+facility-419,owns,dalton-utilities,facilities,edwin-i-hatch,2.2,,,,2026-11-20
+facility-420,owns,georgia-power,facilities,edwin-i-hatch,50.1,,,,2026-11-20
+facility-421,owns,municipal-electric-authority-ga,facilities,edwin-i-hatch,17.7,,,,2026-11-20
+facility-422,owns,oglethorpe-power,facilities,edwin-i-hatch,30.0,,,,2026-11-20
+facility-423,owns,entergy-nuclear-operations-inc,facilities,grand-gulf,90.0,,,,2026-11-20
+facility-425,owns,pacific-gas-electric-co,facilities,diablo-canyon,100.0,,,,2026-11-20
+facility-426,owns,nextera-energy,facilities,seabrook,88.23,,,,2026-11-20
+facility-429,owns,pseg-nuclear-llc,facilities,pseg-hope-creek-generating-station,100.0,,,,2026-11-20
+facility-430,owns,dominion-energy,facilities,v-c-summer,66.67,,,,2026-11-20
+facility-432,owns,energy-harbor-nuclear-corp,facilities,davis-besse,100.0,,,,2026-11-20
+facility-433,owns,tennessee-valley-authority,facilities,sequoyah,100.0,,,,2026-11-20
+facility-434,owns,ameren-ue,facilities,callaway,100.0,,,,2026-11-20
+facility-436,owns,constellation-energy,facilities,south-texas-project,44.0,,,,2026-11-20
+facility-437,owns,entergy-nuclear-operations-inc,facilities,river-bend,100.0,,,,2026-11-20
+facility-438,owns,tennessee-valley-authority,facilities,watts-bar-nuclear-plant,100.0,,,,2026-11-20
+facility-439,owns,nebraska-public-power-district,facilities,cooper-nuclear-station,100.0,,,,2026-11-20
+facility-440,owns,entergy-nuclear-operations-inc,facilities,arkansas-nuclear-one,100.0,,,,2026-11-20
+facility-441,operates,vistra-corporation,facilities,perry,,,2024-03-01,,2026-11-25
+facility-442,operates,vistra-corporation,facilities,perry-1,,,2024-03-01,,2026-11-25
+facility-443,operates,vistra-corporation,facilities,davis-besse,,,2024-03-01,,2026-11-25
+facility-444,operates,vistra-corporation,facilities,davis-besse-unit,,,2024-03-01,,2026-11-25

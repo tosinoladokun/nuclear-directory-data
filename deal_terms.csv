@@ -1,0 +1,234 @@
+id,attached_to,attached_key,term_type,agreement,status,counted,capacity_mw,firm_mw,amount_usd,amount_offered_usd,signed_on,starts_on,ends_on,term_years,conditions,program,round,lead_investors,checked_on
+term-1,relationships,company-45,award,,,,,,1696938130.8,,,2021-05-03,2028-03-31,,,81.121,,"",2026-10-19
+term-2,relationships,company-46,award,,,,,,25499999.98,,,2016-07-01,2022-06-30,,,81.121,,"",2026-10-19
+term-3,relationships,company-46,award,,,,,,18617645.0,,,2018-05-21,2022-08-23,,,81.121,,"",2026-10-19
+term-4,relationships,company-46,award,,,,,,921717024.0,,,2021-02-02,2027-12-31,,,81.121,,"",2026-10-19
+term-5,relationships,company-46,award,,,,,,1706324.0,,,2023-10-24,2025-06-30,,,81.121,,"",2026-10-19
+term-6,relationships,company-48,award,,,,,,1537791.0,,,2021-03-01,2025-02-28,,,81.049,,"",2026-10-19
+term-7,relationships,company-59,award,,,,,,7521554.69,,,2015-08-11,2021-12-31,,,81.121,,"",2026-10-19
+term-8,relationships,company-59,award,,,,,,262655693.0,,,2019-12-20,2025-12-31,,,81.121,,"",2026-10-19
+term-9,relationships,company-60,award,,,,,,44872032.01,,,2018-12-01,2021-12-31,,,81.121,,"",2026-10-19
+term-10,relationships,company-60,award,,,,,,108279097.48,,,2021-11-30,2026-11-30,,,81.121,,"",2026-10-19
+term-11,relationships,company-61,award,,,,,,89719689.0,,,2021-11-05,2026-11-04,,,81.121,,"",2026-10-19
+term-12,relationships,company-61,award,,,,,,5115949.0,,,2023-11-01,2027-07-31,,,81.121,,"",2026-10-19
+term-13,relationships,company-62,award,,,,,,61042336.0,,,2019-01-01,2022-01-31,,,81.121,,"",2026-10-19
+term-14,relationships,company-62,award,,,,,,4765125.39,,,2020-01-01,2022-06-30,,,81.121,,"",2026-10-19
+term-15,relationships,company-62,award,,,,,,79418202.0,,,2021-10-01,2026-09-30,,,81.121,,"",2026-10-19
+term-16,relationships,company-62,award,,,,,,2102803.0,,,2024-01-31,2027-01-30,,,81.121,,"",2026-10-19
+term-17,relationships,company-63,award,,,,,,73208000.0,,,2021-10-01,2027-07-31,,,81.121,,"",2026-10-19
+term-18,relationships,company-64,award,,,,,,37077057.56,,,2016-07-11,2023-06-30,,,81.121,,"",2026-10-19
+term-19,relationships,company-64,award,,,,,,64370498.0,,,2021-10-01,2027-12-31,,,81.121,,"",2026-10-19
+term-20,relationships,company-65,award,,,,,,20223061.0,,,2021-12-23,2026-12-22,,,81.121,,"",2026-10-19
+term-21,relationships,company-66,award,,,,,,10488484.8,,,2021-09-27,2026-04-09,,,81.121,,"",2026-10-19
+term-22,relationships,company-67,award,,,,,,6053242.54,,,2021-04-09,2025-04-30,,,81.121,,"",2026-10-19
+term-23,relationships,company-68,award,,,,,,4306294.98,,,2020-07-20,2023-07-19,,,81.121,,"",2026-10-19
+term-24,relationships,company-69,award,,,,,,2999654.92,,,2019-01-01,2021-06-30,,,81.121,,"",2026-10-19
+term-25,relationships,company-70,award,,,,,,2998961.0,,,2026-04-08,2029-04-07,,,81.121,,"",2026-10-19
+term-26,relationships,company-71,award,,,,,,2866609.27,,,2019-05-15,2020-10-31,,,81.121,,"",2026-10-19
+term-27,relationships,company-72,award,,,,,,99874141.83,,,2023-08-24,2028-08-23,,,contract,,"",2026-10-19
+term-28,relationships,company-72,award,,,,,,2693740.42,,,2018-08-01,2020-10-31,,,81.121,,"",2026-10-19
+term-29,relationships,company-73,award,,,,,,2110502.83,,,2019-07-02,2022-07-01,,,81.121,,"",2026-10-19
+term-30,relationships,company-74,award,,,,,,1972785.53,,,2019-08-07,2021-08-06,,,81.121,,"",2026-10-19
+term-31,relationships,company-75,award,,,,,,1867084.38,,,2024-02-22,2026-11-30,,,81.121,,"",2026-10-19
+term-32,relationships,company-76,award,,,,,,1672302.0,,,2026-06-01,2029-05-31,,,81.121,,"",2026-10-19
+term-33,relationships,company-77,award,,,,,,1661941.63,,,2023-08-09,2025-11-08,,,81.121,,"",2026-10-19
+term-34,relationships,company-78,award,,,,,,172974295.69,,,2019-05-31,2023-04-30,,,contract,,"",2026-10-19
+term-35,relationships,company-78,award,,,,,,332041412.48,,,2022-11-30,2026-10-15,,,contract,,"",2026-10-19
+term-36,relationships,company-78,award,,,,,,900000000.0,,,2026-07-06,2036-07-05,,,contract,,"",2026-10-19
+term-37,relationships,company-79,award,,,,,,900000000.0,,,2026-03-15,2036-03-14,,,contract,,"",2026-10-19
+term-38,relationships,company-80,award,,,,,,67534183.0,,,2021-03-01,2024-02-29,,,contract,,"",2026-10-19
+term-39,relationships,company-80,award,,,,,,288102338.0,,,2023-04-10,2028-04-09,,,contract,,"",2026-10-19
+term-40,relationships,company-80,award,,,,,,3331718.0,,,2024-08-26,2025-11-30,,,contract,,"",2026-10-19
+term-41,relationships,company-81,award,,,,,,4678823.32,,,2022-08-01,2027-07-31,,,contract,,"",2026-10-19
+term-42,relationships,company-82,award,,,,,,4279800.25,,,2022-04-21,2025-09-27,,,contract,,"",2026-10-19
+term-44,relationships,company-85,award,,,,,,2500000.0,,,2022-06-27,2026-08-27,,,81.049,,"",2026-10-19
+term-45,relationships,company-86,award,,,,,,2249721.0,,,2016-06-13,2022-11-18,,,81.049,,"",2026-10-19
+term-46,relationships,company-87,award,,,,,,1356500.0,,,2024-02-12,2027-04-13,,,81.049,,"",2026-10-19
+term-47,relationships,company-88,award,,,,,,1356500.0,,,2023-07-10,2027-09-09,,,81.049,,"",2026-10-19
+term-48,relationships,company-89,award,,,,,,1305100.0,,,2020-06-29,2026-08-28,,,81.049,,"",2026-10-19
+term-49,relationships,company-90,award,,,,,,1300000.0,,,2023-07-10,2027-09-08,,,81.049,,"",2026-10-19
+term-50,relationships,company-91,award,,,,,,1299773.0,,,2019-07-01,2023-08-23,,,81.049,,"",2026-10-19
+term-51,relationships,company-92,award,,,,,,1176217.0,,,2018-07-02,2023-08-01,,,81.049,,"",2026-10-19
+term-53,companies,new-era-energy-digital,funding_round,,,,,,37000000.0,105000000.0,,2024-12-06,,,,,,"",2026-10-24
+term-54,relationships,company-165,award,,,,,,1299615.0,,,2021-06-28,2025-08-21,,,81.049,,"",2026-10-28
+term-55,relationships,company-166,award,,,,,,1119892.31,,,2017-06-12,2021-08-26,,,81.049,,"",2026-10-28
+term-56,relationships,company-167,award,,,,,,1014994.0,,,2018-04-09,2024-05-27,,,81.049,,"",2026-10-28
+term-57,relationships,company-168,award,,,,,,866148.0,,,2018-07-02,2023-08-17,,,81.049,,"",2026-10-28
+term-58,relationships,company-169,award,,,,,,250000.0,,,2024-02-12,2024-11-11,,,81.049,,"",2026-10-28
+term-59,relationships,company-170,award,,,,,,206500.0,,,2022-06-27,2023-03-26,,,81.049,,"",2026-10-28
+term-60,relationships,company-170,award,,,,,,206500.0,,,2022-06-27,2023-03-26,,,81.049,,"",2026-10-28
+term-61,relationships,company-170,award,,,,,,206500.0,,,2025-07-08,2027-05-17,,,81.049,,"",2026-10-28
+term-62,relationships,company-171,award,,,,,,200000.0,,,2024-02-12,2024-12-11,,,81.049,,"",2026-10-28
+term-63,relationships,company-171,award,,,,,,206500.0,,,2025-02-18,2026-03-13,,,81.049,,"",2026-10-28
+term-64,relationships,company-172,award,,,,,,206475.0,,,2023-07-10,2024-04-09,,,81.049,,"",2026-10-28
+term-65,relationships,company-172,award,,,,,,206498.0,,,2025-07-08,2027-03-07,,,81.049,,"",2026-10-28
+term-66,relationships,company-173,award,,,,,,206428.0,,,2024-07-22,2025-05-21,,,81.049,,"",2026-10-28
+term-67,relationships,company-174,award,,,,,,203224.41,,,2021-06-28,2022-06-30,,,81.049,,"",2026-10-28
+term-68,relationships,company-175,award,,,,,,200000.0,,,2022-06-27,2023-07-30,,,81.049,,"",2026-10-28
+term-69,relationships,company-176,award,,,,,,199977.0,,,2024-07-22,2025-08-31,,,81.049,,"",2026-10-28
+term-70,relationships,company-177,award,,,,,,199944.0,,,2022-06-27,2023-03-31,,,81.049,,"",2026-10-28
+term-71,relationships,company-178,award,,,,,,199180.22,,,2021-06-28,2022-03-27,,,81.049,,"",2026-10-28
+term-72,relationships,company-178,award,,,,,,183149.83,,,2023-07-10,2024-04-09,,,81.049,,"",2026-10-28
+term-73,relationships,company-179,award,,,,,,199923.06,,,2021-06-28,2022-06-27,,,81.049,,"",2026-10-28
+term-74,relationships,company-180,award,,,,,,199913.0,,,2024-07-22,2025-08-31,,,81.049,,"",2026-10-28
+term-75,relationships,company-181,award,,,,,,199899.0,,,2025-02-18,2025-10-17,,,81.049,,"",2026-10-28
+term-76,relationships,company-182,award,,,,,,199724.0,,,2024-07-22,2025-07-21,,,81.049,,"",2026-10-28
+term-77,relationships,company-183,award,,,,,,199591.0,,,2024-07-22,2025-01-21,,,81.049,,"",2026-10-28
+term-78,relationships,company-184,award,,,,,,198746.0,,,2022-06-27,2023-07-26,,,81.049,,"",2026-10-28
+term-80,relationships,company-186,award,,,,,,169830.0,,,2025-02-18,2026-12-31,,,81.049,,"",2026-10-28
+term-81,relationships,company-187,award,,,,,,250000.0,,,2023-02-21,2023-12-20,,,81.049,,"",2026-10-28
+term-83,relationships,company-207,award,,,,,,4714784.0,,,2022-03-15,,,,CURIE,,"",2026-10-30
+term-84,relationships,company-201,award,,,,,,2308889.0,,,2022-03-15,,,,CURIE,,"",2026-10-30
+term-85,relationships,company-143,loan,,,,,,1520000000.0,,,,,,,Energy Dominance Financing Program,,"",2026-10-30
+term-86,relationships,company-63,loan,,,,,,1000000000.0,,,,,,,Title 17 Energy Financing Program,,"",2026-10-30
+term-87,relationships,company-208,award,,,,,,600000.0,,,2022-03-15,,,,CURIE,,"",2026-10-30
+term-88,relationships,company-209,award,,,,,,1604068.0,,,2022-03-15,,,,CURIE,,"",2026-10-30
+term-89,relationships,company-210,award,,,,,,3265984.0,,,2022-03-15,,,,CURIE,,"",2026-10-30
+term-90,relationships,company-211,award,,,,,,2892217.0,,,2022-03-15,,,,CURIE,,"",2026-10-30
+term-91,relationships,company-196,award,,,,,,2295000.0,,,2024-07-16,,,,NEWTON,,"",2026-10-30
+term-92,relationships,company-197,award,,,,,,4030306.0,,,2024-07-16,,,,NEWTON,,"",2026-10-30
+term-93,relationships,company-198,award,,,,,,1025404.0,,,2024-07-16,,,,NEWTON,,"",2026-10-30
+term-94,relationships,company-199,award,,,,,,768800.0,,,2024-07-16,,,,NEWTON,,"",2026-10-30
+term-95,relationships,company-201,award,,,,,,3239989.0,,,2024-07-16,,,,NEWTON,,"",2026-10-31
+term-96,relationships,company-201,award,,,,,,7000000.0,,,2024-07-16,,,,NEWTON,,"",2026-10-31
+term-97,relationships,company-202,award,,,,,,3090000.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-02
+term-98,relationships,company-198,award,,,,,,2500000.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-02
+term-99,relationships,company-205,award,,,,,,6449997.0,,,2022-03-15,,,,CURIE,,"",2026-11-02
+term-100,relationships,company-201,award,,,,,,4928000.0,,,2022-03-15,,,,CURIE,,"",2026-11-02
+term-101,relationships,company-203,award,,,,,,2659677.0,,,2022-03-15,,,,CURIE,,"",2026-11-02
+term-102,relationships,company-212,award,,,,,,3770362.0,,,2021-05-19,,,,ONWARDS,,"",2026-11-02
+term-103,relationships,company-213,award,,,,,,1165213.0,,,2021-05-19,,,,ONWARDS,,"",2026-11-02
+term-104,relationships,company-214,award,,,,,,3803770.0,,,2021-05-19,,,,ONWARDS,,"",2026-11-02
+term-105,relationships,company-205,award,,,,,,3470728.0,,,2021-05-19,,,,ONWARDS,,"",2026-11-02
+term-106,relationships,company-203,award,,,,,,2326343.0,,,2021-05-19,,,,ONWARDS,,"",2026-11-02
+term-107,relationships,company-216,award,,,,,,2711342.0,,,2022-03-15,,,,CURIE,,"",2026-11-05
+term-108,relationships,company-217,award,,,,,,2544663.0,,,2022-03-15,,,,CURIE,,"",2026-11-05
+term-110,companies,asp-isotopes,funding_round,,,,,,5000000.0,5000000.0,,2023-03-17,,,,,,"",2026-11-07
+term-111,relationships,company-218,award,,,,,,1967150.0,,,2021-05-19,,,,ONWARDS,,"",2026-11-10
+term-113,relationships,company-220,award,,,,,,3400000.0,,,2021-05-19,,,,ONWARDS,,"",2026-11-10
+term-114,relationships,company-221,award,,,,,,3999836.0,,,2021-05-19,,,,ONWARDS,,"",2026-11-10
+term-115,relationships,company-222,award,,,,,,2610000.0,,,2021-02-11,,,,OPEN 2021,,"",2026-11-10
+term-116,relationships,company-143,award,,,,,,5006612.0,,,2020-04-01,2025-03-31,,,81.121,,"",2026-11-12
+term-117,relationships,company-143,award,,,,,,104148813.0,,,2021-11-01,2026-10-31,,,81.121,,"",2026-11-12
+term-118,relationships,company-143,award,,,,,,1986226.0,,,2023-09-25,2026-03-24,,,81.121,,"",2026-11-12
+term-119,relationships,company-144,award,,,,,,1250640883.89,,,2003-11-01,2027-07-31,,,81.049,,"",2026-11-12
+term-120,relationships,company-144,award,,,,,,4200000.0,,,2021-07-22,2024-07-21,,,81.121,,"",2026-11-12
+term-121,relationships,company-144,award,,,,,,19293128.02,,,2021-12-15,2025-06-13,,,81.121,,"",2026-11-12
+term-122,relationships,company-144,award,,,,,,1434268.0,,,2022-05-01,2024-11-29,,,81.121,,"",2026-11-12
+term-123,relationships,company-144,award,,,,,,35165303.0,,,2022-12-28,2027-12-27,,,81.121,,"",2026-11-12
+term-124,relationships,company-144,award,,,,,,3725000.0,,,2025-08-01,2026-07-31,,,81.049,,"",2026-11-12
+term-125,relationships,company-144,award,,,,,,3861364.73,,,2025-10-01,2027-02-28,,,81.049,,"",2026-11-12
+term-126,relationships,company-144,award,,,,,,2571990.0,,,2026-08-17,2029-08-16,,,81.135,,"",2026-11-12
+term-127,relationships,company-145,award,,,,,,28443912.0,,,2026-06-29,2029-06-28,,,81.121,,"",2026-11-12
+term-128,relationships,company-146,award,,,,,,10634135.0,,,2022-06-01,2027-02-28,,,81.121,,"",2026-11-12
+term-129,relationships,company-61,award,,,,,,10557007.11,,,2014-10-01,2018-09-30,,,81.121,,"",2026-11-12
+term-130,relationships,company-61,award,,,,,,3784476.28,,,2020-09-10,2023-09-09,,,81.135,,"",2026-11-12
+term-133,relationships,company-82,award,,,,,,2289331.53,,,2021-03-12,2026-03-11,,,contract,,"",2026-11-12
+term-134,relationships,company-72,award,,,,,,2633258.5,,,2020-03-01,2025-08-31,,,contract,,"",2026-11-12
+term-135,relationships,company-147,award,,,,,,2285098.0,,,2015-06-08,2024-08-19,,,81.049,,"",2026-11-12
+term-136,relationships,company-147,award,,,,,,1149999.0,,,2017-06-12,2024-08-19,,,81.049,,"",2026-11-12
+term-166,relationships,company-188,award,,,,,,2208860.6,,,2021-11-04,2023-06-30,,,contract,,"",2026-11-12
+term-167,relationships,company-223,award,,,,,,1194637.82,,,2017-01-03,2019-01-02,,,contract,,"",2026-11-12
+term-168,relationships,company-224,award,,,,,,87274431.5,,,2021-10-22,2027-07-30,,,81.009,,"",2026-11-12
+term-175,relationships,company-231,award,,,,,,1060833.0,,,2025-08-18,2027-08-17,,,81.135,,"",2026-11-12
+term-177,relationships,company-201,award,,,,,,3000000.0,,,2021-02-11,,,,OPEN 2021,,"",2026-11-12
+term-178,relationships,company-201,award,,,,,,3600000.0,,,2021-02-11,,,,OPEN 2021,,"",2026-11-12
+term-179,relationships,company-210,award,,,,,,916659.0,,,2019-10-02,,,,GEMINA,,"",2026-11-12
+term-180,relationships,company-233,award,,,,,,5834931.0,,,2019-10-02,,,,GEMINA,,"",2026-11-12
+term-181,relationships,company-201,award,,,,,,2199009.0,,,2019-10-02,,,,GEMINA,,"",2026-11-12
+term-182,relationships,company-234,award,,,,,,2389285.0,,,2019-10-02,,,,GEMINA,,"",2026-11-12
+term-183,relationships,company-205,award,,,,,,5412810.0,,,2019-10-02,,,,GEMINA,,"",2026-11-12
+term-184,relationships,company-235,award,,,,,,899825.0,,,2019-10-02,,,,GEMINA,,"",2026-11-12
+term-185,relationships,company-235,award,,,,,,1787065.0,,,2019-10-02,,,,GEMINA,,"",2026-11-12
+term-186,relationships,company-236,award,,,,,,2027146.0,,,2019-05-30,,,,Exploratory Topics,,"",2026-11-12
+term-187,relationships,company-203,award,,,,,,1657071.0,,,2019-05-30,,,,Exploratory Topics,,"",2026-11-12
+term-188,relationships,company-235,award,,,,,,1688982.0,,,2017-12-13,,,,OPEN 2018,,"",2026-11-12
+term-189,relationships,company-237,award,,,,,,985004.0,,,2017-12-13,,,,OPEN 2018,,"",2026-11-12
+term-190,relationships,company-238,award,,,,,,4420064.0,,,2017-12-13,,,,OPEN 2018,,"",2026-11-12
+term-191,relationships,company-243,award,,,,,,4872233.0,,,2017-12-13,,,,OPEN 2018,,"",2026-11-15
+term-192,relationships,company-244,award,,,,,,2773321.0,,,2017-10-20,,,,MEITNER,,"",2026-11-15
+term-193,relationships,company-220,award,,,,,,2832020.0,,,2017-10-20,,,,MEITNER,,"",2026-11-17
+term-194,relationships,company-245,award,,,,,,6622448.0,,,2017-10-20,,,,MEITNER,,"",2026-11-15
+term-195,relationships,company-222,award,,,,,,2893142.0,,,2017-10-20,,,,MEITNER,,"",2026-11-15
+term-196,relationships,company-198,award,,,,,,999694.0,,,2017-10-20,,,,MEITNER,,"",2026-11-17
+term-197,relationships,company-242,award,,,,,,3217651.0,,,2017-10-20,,,,MEITNER,,"",2026-11-17
+term-199,relationships,company-239,award,,,,,,2418576.0,,,2021-02-11,,,,OPEN 2021,,"",2026-11-15
+term-200,relationships,company-240,award,,,,,,1789998.0,,,2021-02-11,,,,OPEN 2021,,"",2026-11-17
+term-201,relationships,company-241,award,,,,,,5194982.0,,,2019-10-02,,,,GEMINA,,"",2026-11-17
+term-202,relationships,company-242,award,,,,,,1582315.0,,,2019-05-30,,,,Exploratory Topics,,"",2026-11-17
+term-203,relationships,company-246,award,,,,,,2139160.0,,,2017-10-20,,,,MEITNER,,"",2026-11-15
+term-204,relationships,company-247,award,,,,,,1500000.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-15
+term-205,relationships,company-250,award,,,,,,499946.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-15
+term-206,relationships,company-251,award,,,,,,3000000.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-15
+term-207,relationships,company-252,award,,,,,,3039750.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-15
+term-208,relationships,company-198,award,,,,,,1870000.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-15
+term-209,relationships,company-220,award,,,,,,2500000.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-15
+term-210,relationships,company-253,award,,,,,,500000.0,,,2023-11-09,,,,IGNIITE 2024,,"",2026-11-15
+term-212,relationships,company-255,award,,,,,,2012032.0,,,2021-02-11,,,,OPEN 2021,,"",2026-11-15
+term-213,relationships,company-235,award,,,,,,3062320.0,,,2021-02-11,,,,OPEN 2021,,"",2026-11-15
+term-214,relationships,company-252,award,,,,,,3114700.0,,,2021-02-11,,,,OPEN 2021,,"",2026-11-15
+term-215,relationships,company-256,award,,,,,,500000.0,,,2020-05-20,,,,Exploratory Topics,,"",2026-11-15
+term-216,relationships,company-220,award,,,,,,2550000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-218,relationships,company-247,award,,,,,,1500000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-219,relationships,company-222,award,,,,,,1730000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-220,relationships,company-222,award,,,,,,1810000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-221,relationships,company-252,award,,,,,,2300000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-222,relationships,company-258,award,,,,,,1397973.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-223,relationships,company-222,award,,,,,,1228000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-224,relationships,company-247,award,,,,,,1150000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-225,relationships,company-259,award,,,,,,2750000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-15
+term-226,relationships,company-235,award,,,,,,1223699.0,,,2019-11-07,,,,BETHE,,"",2026-11-15
+term-227,relationships,company-260,award,,,,,,1750000.0,,,2019-11-07,,,,BETHE,,"",2026-11-15
+term-229,relationships,company-262,award,,,,,,1499983.0,,,2019-11-07,,,,BETHE,,"",2026-11-17
+term-230,relationships,company-263,award,,,,,,1180000.0,,,2019-11-07,,,,BETHE,,"",2026-11-17
+term-232,relationships,company-265,award,,,,,,2390000.0,,,2019-11-07,,,,BETHE,,"",2026-11-17
+term-233,relationships,company-222,award,,,,,,599952.0,,,2019-11-07,,,,BETHE,,"",2026-11-17
+term-234,relationships,company-266,award,,,,,,1000000.0,,,2019-11-07,,,,BETHE,,"",2026-11-17
+term-235,relationships,company-238,award,,,,,,5792000.0,,,2019-11-07,,,,BETHE,,"",2026-11-18
+term-236,relationships,company-238,award,,,,,,630000.0,,,2019-07-03,,,,Exploratory Topics,,"",2026-11-18
+term-237,relationships,company-222,award,,,,,,1602742.0,,,2019-07-03,,,,Exploratory Topics,,"",2026-11-18
+term-238,relationships,company-267,award,,,,,,399999.0,,,2019-07-03,,,,Exploratory Topics,,"",2026-11-18
+term-241,relationships,company-266,award,,,,,,6767334.0,,,2017-12-13,,,,OPEN 2018,,"",2026-11-18
+term-242,relationships,company-262,award,,,,,,478503.0,,,2015-09-28,,,,IDEAS,,"",2026-11-18
+term-243,relationships,company-243,award,,,,,,2436685.0,,,2014-08-24,,,,ALPHA,,"",2026-11-18
+term-244,relationships,company-267,award,,,,,,949538.0,,,2014-08-24,,,,ALPHA,,"",2026-11-18
+term-246,relationships,company-270,award,,,,,,4192142.0,,,2014-08-24,,,,ALPHA,,"",2026-11-18
+term-249,relationships,company-238,award,,,,,,6627332.0,,,2014-08-24,,,,ALPHA,,"",2026-11-19
+term-250,relationships,company-271,award,,,,,,597738.0,,,2014-08-24,,,,ALPHA,,"",2026-11-19
+term-251,relationships,company-272,award,,,,,,4598239.0,,,2014-08-24,,,,ALPHA,,"",2026-11-19
+term-252,relationships,company-262,award,,,,,,6025830.0,,,2014-08-24,,,,ALPHA,,"",2026-11-19
+term-253,relationships,company-273,award,,,,,,3971263.0,,,2014-08-24,,,,ALPHA,,"",2026-11-19
+term-254,relationships,company-238,award,,,,,,371967.0,,,2019-11-07,,,,BETHE,,"",2026-11-20
+term-255,relationships,company-245,award,,,,,,7000000.0,,,2026-10-29,,,,HORNIG,,"",2026-11-20
+term-256,relationships,company-319,award,,,,,,1300792.0,,,2026-10-29,,,,HORNIG,,"",2026-11-20
+term-257,relationships,company-221,award,,,,,,6842989.0,,,2026-10-29,,,,HORNIG,,"",2026-11-20
+term-258,relationships,company-320,award,,,,,,7000000.0,,,2026-10-29,,,,HORNIG,,"",2026-11-20
+term-259,relationships,company-321,award,,,,,,6999984.0,,,2026-10-29,,,,HORNIG,,"",2026-11-20
+term-260,relationships,company-322,award,,,,,,5377799.0,,,2026-10-29,,,,HORNIG,,"",2026-11-20
+term-261,relationships,company-202,award,,,,,,500000.0,,,2026-01-22,,,,IGNIITE 2025,,"",2026-11-20
+term-263,companies,nano-nuclear-energy,funding_round,,,,,,2166437.0,2166437.0,,2024-01-08,,,,,,"",2026-11-21
+term-264,companies,nano-nuclear-energy,funding_round,,,,,,1945000.0,1945000.0,,2023-06-02,,,,,,"",2026-11-21
+term-265,companies,nano-nuclear-energy,funding_round,,,,,,3681869.0,3681869.0,,2023-02-08,,,,,,"",2026-11-21
+term-266,companies,nano-nuclear-energy,funding_round,,,,,,290000.0,290000.0,,2022-04-11,,,,,,"",2026-11-21
+term-268,relationships,company-330,award,,,,,,1861820.0,,,2017-12-13,,,,OPEN 2018,,"",2026-11-27
+term-269,relationships,company-331,award,,,,,,1345309.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-27
+term-270,relationships,company-332,award,,,,,,3400000.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-27
+term-271,relationships,company-333,award,,,,,,1500000.0,,,2020-02-13,,,,GAMOW,,"",2026-11-27
+term-272,relationships,company-334,award,,,,,,1365252.0,,,2020-02-13,,,,GAMOW,,"",2026-11-27
+term-273,relationships,company-331,award,,,,,,1599856.0,,,2020-02-13,,,,GAMOW,,"",2026-11-27
+term-274,relationships,company-335,award,,,,,,5177342.0,,,2019-11-07,,,,BETHE,,"",2026-11-27
+term-275,relationships,company-330,award,,,,,,10299429.0,,,2019-11-07,,,,BETHE,,"",2026-11-27
+term-276,relationships,company-336,award,,,,,,3000000.0,,,2019-11-07,,,,BETHE,,"",2026-11-27
+term-277,relationships,company-337,award,,,,,,2249095.0,,,2019-11-07,,,,BETHE,,"",2026-11-27
+term-278,relationships,company-336,award,,,,,,450000.0,,,2019-11-07,,,,BETHE,,"",2026-11-27
+term-279,relationships,company-337,award,,,,,,1749241.0,,,2019-11-07,,,,BETHE,,"",2026-11-27
+term-280,relationships,company-338,award,,,,,,2399999.0,,,2019-11-07,,,,BETHE,,"",2026-11-27
+term-281,relationships,company-339,award,,,,,,553333.0,,,2019-07-03,,,,Exploratory Topics,,"",2026-11-27
+term-282,relationships,company-336,award,,,,,,500000.0,,,2019-07-03,,,,Exploratory Topics,,"",2026-11-27
+term-283,relationships,company-337,award,,,,,,1000000.0,,,2019-07-03,,,,Exploratory Topics,,"",2026-11-27
+term-284,relationships,company-332,award,,,,,,1999580.0,,,2019-07-03,,,,Exploratory Topics,,"",2026-11-27
+term-285,relationships,company-332,award,,,,,,1326193.0,,,2019-07-03,,,,Exploratory Topics,,"",2026-11-27
+term-286,relationships,company-270,award,,,,,,3381128.0,,,2026-10-29,,,,HORNIG,,"",2026-11-27
+term-287,relationships,company-322,award,,,,,,2360000.0,,,2024-01-11,,,,CHADWICK,,"",2026-11-27
+term-288,relationships,company-72,award,,,,,,266693104.79,,,2025-09-22,2030-09-30,,,contract,,"",2026-11-28
+term-289,relationships,company-154,award,,,,,,1280000.0,,,2021-05-25,2023-04-30,,,contract,,"",2026-11-28

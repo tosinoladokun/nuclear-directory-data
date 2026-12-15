@@ -1,35 +1,45 @@
 {
-  "version": "2026.11",
-  "released_on": "2026-10-27",
+  "version": "2026.12",
+  "released_on": "2026-12-10",
   "doi": null,
   "concept_doi": null,
   "counts": {
-    "companies": 157,
-    "facilities": 211,
-    "relationships": 411,
-    "sources": 420,
-    "evidence": 1582
+    "companies": 303,
+    "facilities": 241,
+    "relationships": 619,
+    "deal_terms": 233,
+    "licensing_stages": 2,
+    "sources": 1386,
+    "evidence": 3790
   },
   "files": {
     "companies": {
-      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/companies.csv",
-      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/companies.json"
+      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/companies.csv",
+      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/companies.json"
     },
     "facilities": {
-      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/facilities.csv",
-      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/facilities.json"
+      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/facilities.csv",
+      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/facilities.json"
     },
     "relationships": {
-      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/relationships.csv",
-      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/relationships.json"
+      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/relationships.csv",
+      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/relationships.json"
+    },
+    "deal_terms": {
+      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/deal_terms.csv",
+      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/deal_terms.json"
+    },
+    "licensing_stages": {
+      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/licensing_stages.csv",
+      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/licensing_stages.json"
     },
     "sources": {
-      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/sources.csv",
-      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/sources.json"
+      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/sources.csv",
+      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/sources.json"
     },
     "evidence": {
-      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/evidence.csv",
-      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.11/evidence.json"
+      "csv": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/evidence.csv",
+      "json": "https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/evidence.json"
     }
   }
 }

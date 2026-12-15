@@ -1,6 +1,6 @@
 # Data dictionary
 
-Every column in every table of Nuclear Directory: US nuclear supply chain dataset, version 2026.11. Dates are ISO 8601 (`2026-10-09`). Values follow the project's [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
+Every column in every table of Nuclear Directory: US nuclear supply chain dataset, version 2026.12. Dates are ISO 8601 (`2026-10-09`). Values follow the project's [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
 
 ## companies
 
@@ -61,6 +61,45 @@ Every column in every table of Nuclear Directory: US nuclear supply chain datase
 | `ended_on` | Date the link ended, when stated |
 | `checked_on` | Date a person or the verifier last checked it |
 
+## deal_terms
+
+| Column | Holds |
+|---|---|
+| `id` | The term's key: term-<n> |
+| `attached_to` | relationships (a deal between two parties) or companies (a company's own funding round) |
+| `attached_key` | The relationship's id, or the company's slug |
+| `term_type` | offtake (a power deal), award (a government award), funding_round or loan |
+| `agreement` | For an offtake, the form of agreement: ppa, supply_agreement, tariff_subscription, development_agreement, prepayment, framework, mou, loi, option or preorder |
+| `status` | announced, signed, active, completed or terminated, when stated |
+| `counted` | For an offtake, true for a signed power deal with no open condition: the deals a headline count includes |
+| `capacity_mw` | Headline capacity in MW, as stated |
+| `firm_mw` | MW firmly contracted, when the source states it apart from the headline |
+| `amount_usd` | Amount in US dollars, as stated (an award's obligation, a round's amount sold, a loan's amount) |
+| `amount_offered_usd` | For a funding round, the amount offered, when stated |
+| `signed_on` | Date signed, when stated |
+| `starts_on` | Start date, when stated |
+| `ends_on` | End date, when stated |
+| `term_years` | Length in years, when a source gives it instead of dates |
+| `conditions` | What a signed deal still waits for (e.g. a regulator's approval), when stated |
+| `program` | The government program, for an award or loan |
+| `round` | The round's name, for a funding round (e.g. Series C) |
+| `lead_investors` | Slugs of the round's lead investors (in companies) |
+| `checked_on` | Date a person or the verifier last checked it |
+
+## licensing_stages
+
+| Column | Holds |
+|---|---|
+| `id` | The stage's key: stage-<n> |
+| `facility_slug` | The plant or unit that holds the docket (in facilities); blank for a design approval |
+| `company_slug` | For a design approval, the developer (in companies) |
+| `design_name` | For a design approval, the design |
+| `stage` | pre_application, application_accepted, construction_permit, combined_licence, operating_licence, restart_review, restart_approved, design_approval, withdrawn or denied |
+| `nrc_docket` | NRC docket number |
+| `effective_on` | Date the NRC record gives for the stage |
+| `expires_on` | Expiry date, when stated |
+| `checked_on` | Date a person last checked it |
+
 ## sources
 
 | Column | Holds |
@@ -77,7 +116,7 @@ Every column in every table of Nuclear Directory: US nuclear supply chain datase
 
 | Column | Holds |
 |---|---|
-| `fact_table` | Table of the fact: companies, facilities or relationships |
+| `fact_table` | Table of the fact: companies, facilities, relationships, deal_terms or licensing_stages |
 | `fact_key` | The fact's slug or id in that table |
 | `fact_part` | For a company's category or technology, which one (role:<key> or technology:<key>); blank for the record or link itself |
 | `source_id` | The source that states it (in sources) |
@@ -100,7 +139,7 @@ Every column in every table of Nuclear Directory: US nuclear supply chain datase
 
 | Bucket | Name |
 |---|---|
-| `reactor-developers` | Developers |
+| `reactor-developers` | Reactor developers |
 | `fuel` | Fuel and materials |
 | `components` | Components and manufacturing |
 | `waste-decommissioning` | Waste and decommissioning |
