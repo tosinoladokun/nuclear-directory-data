@@ -1,6 +1,6 @@
 # Nuclear Directory: US nuclear supply chain dataset
 
-In short: every published fact in [Nuclear Directory](https://nuclear-directory.org), the companies and facilities of the US nuclear industry and the links between them, with the public documents each fact comes from.
+We release a new dataset every month. It has the companies and facilities in the US nuclear industry and how they all connect, with a public source for each fact. You can also look everything up on [Nuclear Directory](https://nuclear-directory.org).
 
 **Download:** companies [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/companies.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/companies.json) · facilities [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/facilities.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/facilities.json) · relationships [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/relationships.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/relationships.json) · deal_terms [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/deal_terms.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/deal_terms.json) · licensing_stages [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/licensing_stages.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/licensing_stages.json) · sources [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/sources.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/sources.json) · evidence [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/evidence.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/evidence.json)
 
@@ -8,9 +8,9 @@ Version 2026.12, released 2026-12-10. Each release is archived on Zenodo, which 
 
 ## Files
 
-Each table is in CSV and JSON. In CSV, lists (aliases, buckets, roles, technologies) are joined with "; "; in JSON they're arrays. Every column is described in [DATA-DICTIONARY.md](DATA-DICTIONARY.md).
+Every table comes as CSV and JSON. In CSV, lists (aliases, buckets, roles, technologies) are joined with "; "; in JSON they're arrays. The [data dictionary](DATA-DICTIONARY.md) explains every column.
 
-| Table | Rows | Holds |
+| Table | Rows | What it has |
 |---|---|---|
 | `companies` | 303 | One row per company, by brand |
 | `facilities` | 241 | Sites (power plants, fuel plants, test reactors, mines, fusion plants) and the reactor units under them |
@@ -42,33 +42,33 @@ Other files: `DATA-DICTIONARY.md`, `CITATION.cff`, `LICENSE`, `CHANGELOG.md` and
 - `licensing_stages.facility_slug` is a facility `slug`; `company_slug` is a company `slug` (a design approval).
 - `evidence.fact_table` and `evidence.fact_key` point at a row in `companies`, `facilities`, `relationships`, `deal_terms` or `licensing_stages`, and `evidence.source_id` is a `sources.id`. For a company's category or technology, `fact_part` says which one (`role:<key>` or `technology:<key>`).
 
-## How it's collected
+## How we collect it
 
-1. Crawlers read public records: NRC's list of power reactors, NRC's daily power reactor status reports, NRC's list of reactors being decommissioned, EIA's monthly generator inventory (EIA-860M), EIA's annual plant file (EIA-860), EIA's annual generator ownership (EIA-860, Schedules 3 and 4), DOE awards on USAspending.gov, NRC's pages for each operating reactor (its vendor), NRC's list of research and test reactors, NRC's fuel cycle facility pages, NRC's uranium recovery sites, SEC Form D filings, DOE program pages, and DOE Isotope Program sites.
-2. People research the rest from companies' own pages, press releases, SEC filings and agency pages.
-3. AI models help: they read pages and propose facts, and a separate model checks each proposal against its quote. Neither publishes anything. Tosin Oladokun is the editor of record.
+1. Our crawlers read public records: NRC's list of power reactors, NRC's daily power reactor status reports, NRC's list of reactors being decommissioned, EIA's monthly generator inventory (EIA-860M), EIA's annual plant file (EIA-860), EIA's annual generator ownership (EIA-860, Schedules 3 and 4), DOE awards on USAspending.gov, NRC's pages for each operating reactor (its vendor), NRC's list of research and test reactors, NRC's fuel cycle facility pages, NRC's uranium recovery sites, SEC Form D filings, DOE program pages, and DOE Isotope Program sites.
+2. We research the rest from companies' own pages, press releases, SEC filings and agency pages.
+3. We use AI models to read pages and suggest facts. A second model checks each suggestion against the passage it came from. Tosin Oladokun is the editor of record.
 
-## How it's checked
+## How we check it
 
-- Every published fact has a public source and a quote that states it. A fact we can't source isn't published.
-- A person approves every fact before it's published, and a person's decision is not overwritten by a crawler.
-- Sources are official records first (NRC, EIA, DOE, SEC), then the company itself, then named reporting. Aggregators and directories are used as leads, not cited as sources. Power deals, investments and awards need an official record or the parties' own statement.
-- Crawled sources are read again on a schedule; a fact whose source changes or drops it goes back to a person.
-- The full rules are in the project's [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
+- Every fact has a public source and a quote that says it. If we can't source it, we don't publish it.
+- A person approves every fact before we publish it, and a crawler never overwrites that decision.
+- We go to official records first (NRC, EIA, DOE, SEC), then the company itself, then named reporting. Other directories can give us a lead, but we don't cite them. Power deals, investments and awards need an official record or the parties' own statement.
+- Our crawlers read their sources again on a schedule. If a source changes a fact or drops it, the fact goes back to a person.
+- The full rules are in our [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
 
 ## Limits
 
-- US only, and not every company or facility in the industry yet.
-- A blank value means no source states it. Nothing is guessed.
+- We cover the US only, and we don't have every company or facility yet.
+- If a value is blank, we haven't confirmed it, or it doesn't apply. We don't guess.
 - Capacity is net summer capacity in MW, from EIA, for reactor units. A site's capacity is the sum of its operating units.
-- Buckets are computed from each company's sourced categories and links, so a company can be in several. Count companies, not the sum of buckets.
-- Quotes aren't in this dataset, because they're other publishers' text. Each fact's page on nuclear-directory.org shows its quote, and the `sources` table links to every document.
-- Slugs are stable keys, but a merged or renamed company can change slug. The website redirects the old one; this dataset doesn't list old slugs, so check the changelog when joining two releases.
-- The data is as of the release date. The website changes daily.
+- Buckets come from each company's sourced categories and links, so a company can be in several. Count companies, not the sum of buckets.
+- We leave out the quotes, because they're other publishers' text. Each fact's page on nuclear-directory.org shows its quote, and the `sources` table links to every document.
+- Slugs are stable keys, but a merged or renamed company can change slug. The website redirects the old one; the dataset doesn't list old slugs, so check the changelog when joining two releases.
+- The data is what we had on the release date. The website changes daily.
 
 ## How to cite
 
-Cite the DOI that covers all versions, and say which version you used and when you downloaded it.
+Cite the DOI that covers all versions. Say which version you used and when you downloaded it.
 
 **Reference list (APA style):**
 
@@ -90,7 +90,7 @@ Cite the DOI that covers all versions, and say which version you used and when y
 
 **In running text:** "Nuclear Directory (Oladokun, 2026)", linking the DOI.
 
-**One fact from the website:** name the company or plant page and the date you read it. Each page shows the source document behind every fact; citing that document directly is better than citing us for the fact.
+**One fact from the website:** name the company or plant page and the date you read it. Each page shows the source document behind every fact. For a single fact, it's better to cite that document than to cite us.
 
 ## Licence
 
@@ -98,4 +98,4 @@ Creative Commons Attribution 4.0 International ([CC-BY-4.0](https://creativecomm
 
 ## Corrections
 
-Report a wrong or missing fact from its page on nuclear-directory.org, with a link to a public source.
+Found something wrong or missing? Report it from the company or plant page on nuclear-directory.org, with a link to a public source, and we'll check it.
