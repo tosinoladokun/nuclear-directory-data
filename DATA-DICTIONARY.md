@@ -1,6 +1,6 @@
 # Data dictionary
 
-Every column in every table of Nuclear Directory: US nuclear supply chain dataset, version 2026.12. Dates are ISO 8601 (`2026-10-09`). Values follow the project's [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
+This explains every column in Nuclear Directory: US nuclear supply chain dataset, version 2026.12. Dates are ISO 8601 (`2026-10-09`). Values follow the [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
 
 ## companies
 
@@ -11,7 +11,7 @@ Every column in every table of Nuclear Directory: US nuclear supply chain datase
 | `legal_name` | Registered legal name, when a source states it |
 | `aliases` | Other names sources use for it: legal entities, abbreviations, other spellings |
 | `website` | The company's own website |
-| `description` | One or two sentences on what the company does, written by Nuclear Directory from its sources |
+| `description` | One or two sentences on what the company does, from its sources |
 | `hq_city` | Headquarters city, when a source states it |
 | `hq_state` | Headquarters state, as a two-letter USPS code |
 | `country_code` | Country it's based in, ISO 3166 alpha-2, only when a source states it |
@@ -110,7 +110,7 @@ Every column in every table of Nuclear Directory: US nuclear supply chain datase
 | `publisher` | Who publishes it. When it isn't known, its web domain |
 | `document_type` | What kind of document it is (see Document types) |
 | `published_on` | Date the document was published, when known |
-| `accessed_on` | Date Nuclear Directory last read it |
+| `accessed_on` | Date it was last read |
 
 ## evidence
 
