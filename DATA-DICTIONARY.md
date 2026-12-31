@@ -1,6 +1,6 @@
 # Data dictionary
 
-This explains every column in Nuclear Directory: US nuclear supply chain dataset, version 2026.12. Dates are ISO 8601 (`2026-10-09`). Values follow our [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
+This explains every column in Nuclear Directory: US nuclear supply chain dataset, version 2026.12. Dates are ISO 8601 (`2026-10-09`). Values follow the [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
 
 ## companies
 
@@ -110,7 +110,7 @@ This explains every column in Nuclear Directory: US nuclear supply chain dataset
 | `publisher` | Who publishes it. When it isn't known, its web domain |
 | `document_type` | What kind of document it is (see Document types) |
 | `published_on` | Date the document was published, when known |
-| `accessed_on` | Date we last read it |
+| `accessed_on` | Date it was last read |
 
 ## evidence
 

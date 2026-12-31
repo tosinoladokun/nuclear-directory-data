@@ -42,29 +42,29 @@ Other files: `DATA-DICTIONARY.md`, `CITATION.cff`, `LICENSE`, `CHANGELOG.md` and
 - `licensing_stages.facility_slug` is a facility `slug`; `company_slug` is a company `slug` (a design approval).
 - `evidence.fact_table` and `evidence.fact_key` point at a row in `companies`, `facilities`, `relationships`, `deal_terms` or `licensing_stages`, and `evidence.source_id` is a `sources.id`. For a company's category or technology, `fact_part` says which one (`role:<key>` or `technology:<key>`).
 
-## How we collect it
+## How it's collected
 
-1. Our crawlers read public records: NRC's list of power reactors, NRC's daily power reactor status reports, NRC's list of reactors being decommissioned, EIA's monthly generator inventory (EIA-860M), EIA's annual plant file (EIA-860), EIA's annual generator ownership (EIA-860, Schedules 3 and 4), DOE awards on USAspending.gov, NRC's pages for each operating reactor (its vendor), NRC's list of research and test reactors, NRC's fuel cycle facility pages, NRC's uranium recovery sites, SEC Form D filings, DOE program pages, and DOE Isotope Program sites.
+1. Crawlers read public records: NRC's list of power reactors, NRC's daily power reactor status reports, NRC's list of reactors being decommissioned, EIA's monthly generator inventory (EIA-860M), EIA's annual plant file (EIA-860), EIA's annual generator ownership (EIA-860, Schedules 3 and 4), DOE awards on USAspending.gov, NRC's pages for each operating reactor (its vendor), NRC's list of research and test reactors, NRC's fuel cycle facility pages, NRC's uranium recovery sites, SEC Form D filings, DOE program pages, and DOE Isotope Program sites.
 2. We research the rest from companies' own pages, press releases, SEC filings and agency pages.
-3. We use AI models to read pages and suggest facts. A second model checks each suggestion against the passage it came from. Tosin Oladokun is the editor of record.
+3. AI models read pages and suggest facts, and a second model checks each suggestion against the passage it came from. Tosin Oladokun is the editor of record.
 
-## How we check it
+## How it's checked
 
-- Every fact has a public source and a quote that says it. If we can't source it, we don't publish it.
-- A person approves every fact before we publish it, and a crawler never overwrites that decision.
-- We go to official records first (NRC, EIA, DOE, SEC), then the company itself, then named reporting. Other directories can give us a lead, but we don't cite them. Power deals, investments and awards need an official record or the parties' own statement.
-- Our crawlers read their sources again on a schedule. If a source changes a fact or drops it, the fact goes back to a person.
-- The full rules are in our [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
+- Every fact has a public source and a quote that says it. A fact without one isn't published.
+- A person approves every fact before it's published, and a crawler never overwrites that decision.
+- Official records come first (NRC, EIA, DOE, SEC), then the company itself, then named reporting. Other directories can give a lead, but they're never cited. Power deals, investments and awards need an official record or the parties' own statement.
+- Crawlers read their sources again on a schedule. If a source changes a fact or drops it, the fact goes back to a person.
+- The full rules are in the [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
 
 ## Limits
 
-- We cover the US only, and we don't have every company or facility yet.
-- If a value is blank, we haven't confirmed it, or it doesn't apply. We don't guess.
+- The data covers the US only, and some companies and facilities are still missing.
+- If a value is blank, it isn't confirmed or it doesn't apply. Blanks are never filled with a guess.
 - Capacity is net summer capacity in MW, from EIA, for reactor units. A site's capacity is the sum of its operating units.
 - Buckets come from each company's sourced categories and links, so a company can be in several. Count companies, not the sum of buckets.
-- We leave out the quotes, because they're other publishers' text. Each fact's page on nuclear-directory.org shows its quote, and the `sources` table links to every document.
+- Quotes aren't included, because they're other publishers' text. Each fact's page on nuclear-directory.org shows its quote, and the `sources` table links to every document.
 - Slugs are stable keys, but a merged or renamed company can change slug. The website redirects the old one; the dataset doesn't list old slugs, so check the changelog when joining two releases.
-- The data is what we had on the release date. The website changes daily.
+- The data is a snapshot from the release date. The website changes daily.
 
 ## How to cite
 
@@ -98,4 +98,4 @@ Creative Commons Attribution 4.0 International ([CC-BY-4.0](https://creativecomm
 
 ## Corrections
 
-Found something wrong or missing? Report it from the company or plant page on nuclear-directory.org, with a link to a public source, and we'll check it.
+Found something wrong or missing? Report it from the company or plant page on nuclear-directory.org, with a link to a public source.
