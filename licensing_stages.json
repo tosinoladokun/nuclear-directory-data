@@ -20,5 +20,16 @@
     "effective_on": "2026-11-16",
     "expires_on": null,
     "checked_on": "2026-11-18"
+  },
+  {
+    "id": "stage-3",
+    "facility_slug": "u-of-i-kronos-mmr",
+    "company_slug": null,
+    "design_name": null,
+    "stage": "application_accepted",
+    "nrc_docket": "05000618",
+    "effective_on": "2026-05-18",
+    "expires_on": null,
+    "checked_on": "2026-12-31"
   }
 ]

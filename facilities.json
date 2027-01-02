@@ -4260,6 +4260,26 @@
     "url": "https://nuclear-directory.org/plants/turkey-point"
   },
   {
+    "slug": "u-of-i-kronos-mmr",
+    "name": "U. of I. KRONOS MMR",
+    "level": "site",
+    "site_slug": null,
+    "facility_type": "research_reactor",
+    "status": "planned",
+    "technology": null,
+    "reactor_type": null,
+    "capacity_mw": null,
+    "nrc_docket": null,
+    "eia_plant_id": null,
+    "city": "Champaign",
+    "state": "IL",
+    "country_code": "US",
+    "latitude": null,
+    "longitude": null,
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/plants/u-of-i-kronos-mmr"
+  },
+  {
     "slug": "u-s-geological-survey-triga-mark-i-reactor",
     "name": "U.S. Geological Survey TRIGA Mark I reactor",
     "level": "site",

@@ -1,3 +1,4 @@
 id,facility_slug,company_slug,design_name,stage,nrc_docket,effective_on,expires_on,checked_on
 stage-1,,leapfrog-nuclear-co,,pre_application,99902187,2026-10-19,,2026-11-17
 stage-2,,ocean-atomics,,pre_application,99902191,2026-11-16,,2026-11-18
+stage-3,u-of-i-kronos-mmr,,,application_accepted,05000618,2026-05-18,,2026-12-31

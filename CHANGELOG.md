@@ -1,5 +1,25 @@
 # Changelog
 
+## 2027.01 (2027-01-02)
+
+| Table | Rows | Added | Removed |
+|---|---|---|---|
+| `companies` | 373 | 77 | 7 |
+| `facilities` | 242 | 1 | 0 |
+| `relationships` | 686 | 74 | 7 |
+| `deal_terms` | 266 | 33 | 0 |
+| `licensing_stages` | 3 | 1 | 0 |
+| `sources` | 1875 | 492 | 3 |
+| `evidence` | 4796 | 1051 | 45 |
+
+Compared with 2026.12.
+
+- New companies: abb-inc, alphasource, apollo-atomics, applied-atomics, austin-energy, blue-laser-fusion, blykalla-reactor-inc, burns-mcdonnell, candu-technologies-inc, consolidated-power-supply, conval-inc, cooperative-energy, cps-energy, curio-solutions, deep-fission, deployable-energy-limited, disa-uranium, dresser-llc, ee-capital-llc, el-paso-electric, element-materials-technology, energy-steel-and-supply-company, evergy, fermi-america, florida-municipal-power-agency, flowserve-corporation, focused-energy, green-mountain-power-corp, hanna-cylinders, henry-pratt-company-llc, hudson-light-power-department, integrated-power-services, kansas-electric-power-cooperative, lis-technologies, long-island-power-authority, los-angeles-department-of-water-power, marmon-industrial-energy-infrastructure-group, massachusetts-municipal-wholesale-electric-company, midamerican-energy, mirion-technologies, mistras-services, mpr-associates-inc, namco-controls, newcleo-americas-llc, north-carolina-electric-membership-corporation, north-carolina-mun-power-agny-1, nuclearn, nucleation-capital, nucleon-fuel, numerex, nusano, nutherm-international-inc, omega-project-co, organicore-nuclear-inc, orlando-utilities-commission, pacific-fusion, paragon-energy-solutions-llc, piedmont-municipal-power-agency, pnm, prysmian-group, radiation-detection-technologies, reuter-stokes-llc, rutgers-university, salt-river-project, santee-cooper, schulz-electric-company, southern-california-public-power-authority, southwest-research-institute, sulzer-pumps-us-inc, taunton-municipal-lighting-plant, tesser-atomics, thermo-fisher-scientific, united-controls-international, valar-atomics-inc, valcor-engineering-corporation, westerman, zeno-power
+
+- Removed companies: 1st-american-nuclear-co, metox-technologies, municipal-electric-authority-ga, south-carolina-electric-gas-co, stony-brook-university, university-of-california-davis-uc-davis, university-of-wisconsin-madison
+
+- New facilities: u-of-i-kronos-mmr
+
 ## 2026.12 (2026-12-10)
 
 | Table | Rows | Added | Removed |

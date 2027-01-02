@@ -1,6 +1,6 @@
 # Data dictionary
 
-This explains every column in Nuclear Directory: US nuclear supply chain dataset, version 2026.12. Dates are ISO 8601 (`2026-10-09`). Values follow the [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
+This explains every column in Nuclear Directory: US nuclear supply chain dataset, version 2027.01. Dates are ISO 8601 (`2026-10-09`). Values follow the [data standard](https://github.com/tosinoladokun/nuclear-directory/blob/main/docs/DATA.md).
 
 ## companies
 
@@ -19,7 +19,7 @@ This explains every column in Nuclear Directory: US nuclear supply chain dataset
 | `status` | active, acquired or defunct |
 | `buckets` | Every industry group its sourced categories and links put it in (see Buckets) |
 | `roles` | Its categories, each from a quote that states it (see Roles) |
-| `technologies` | Technologies it works on: fission, fusion, smr |
+| `technologies` | Technologies it works on: fission, fusion, microreactor (one reactor of 20 MW electric or less), smr (above that, to about 300) |
 | `checked_on` | Date a person or the verifier last checked it |
 | `url` | Its page on nuclear-directory.org |
 
@@ -134,6 +134,7 @@ This explains every column in Nuclear Directory: US nuclear supply chain dataset
 | `funds` | Company to company. Grants, awards or cost-shared programs |
 | `offtake_with` | Company to company. Has agreed to buy power from the company's fleet, not one plant |
 | `subsidiary_of` | Company to company. Points from the child to its parent |
+| `co_owns` | Company to company. Holds part of a joint venture. Points from each owner to the venture |
 
 ## Buckets
 
@@ -160,6 +161,7 @@ This explains every column in Nuclear Directory: US nuclear supply chain dataset
 | `enrichment` | Enrichment |
 | `fabrication` | Fuel fabrication |
 | `fuel` | Fuel |
+| `fuel_recycling` | Fuel recycling |
 | `government_agency` | Government agency |
 | `heavy_water` | Heavy water |
 | `helium` | Helium |

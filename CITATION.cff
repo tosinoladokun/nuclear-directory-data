@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: If you use this dataset, please cite it as below.
 type: dataset
 title: 'Nuclear Directory: US nuclear supply chain dataset'
-version: '2026.12'
-date-released: '2026-12-10'
+version: '2027.01'
+date-released: '2027-01-02'
 authors:
 - family-names: Oladokun
   given-names: Tosin
@@ -24,5 +24,5 @@ preferred-citation:
     given-names: Tosin
   publisher:
     name: Nuclear Directory
-  year: 2026
+  year: 2027
   url: https://nuclear-directory.org

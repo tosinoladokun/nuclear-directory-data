@@ -1,33 +1,11 @@
 [
   {
-    "slug": "1st-american-nuclear-co",
-    "name": "1st American Nuclear Co",
-    "legal_name": null,
-    "aliases": [],
-    "website": "https://1stamericannuclear.com",
-    "description": "240 MWe fast-spectrum small modular reactor (EAGL-1) developer.",
-    "hq_city": null,
-    "hq_state": null,
-    "country_code": null,
-    "founded_year": null,
-    "status": "active",
-    "buckets": [
-      "reactor-developers"
-    ],
-    "roles": [
-      "reactor_vendor"
-    ],
-    "technologies": [],
-    "checked_on": "2026-11-12",
-    "url": "https://nuclear-directory.org/companies/1st-american-nuclear-co"
-  },
-  {
     "slug": "3m-company",
     "name": "3M",
     "legal_name": null,
     "aliases": [],
     "website": null,
-    "description": null,
+    "description": "Supplies enriched boron compounds, metal matrix composites and technical ceramics to the nuclear industry, with products for neutron absorption, water chemistry and emergency shutdown.",
     "hq_city": "Saint Paul",
     "hq_state": "MN",
     "country_code": "US",
@@ -47,7 +25,7 @@
       "Aalo Holdings, Inc"
     ],
     "website": "https://www.aalo.com",
-    "description": "We build mass-manufactured nuclear plants designed to power anything from a data center to a city - eventually achieving 3¢/kWh electricity.",
+    "description": "Developing small nuclear plants for data centers, built in a factory from 10-megawatt reactors cooled by liquid sodium.",
     "hq_city": "Austin",
     "hq_state": "TX",
     "country_code": null,
@@ -66,10 +44,32 @@
     ],
     "technologies": [
       "fission",
-      "smr"
+      "microreactor"
     ],
     "checked_on": "2026-11-20",
     "url": "https://nuclear-directory.org/companies/aalo-atomics"
+  },
+  {
+    "slug": "abb-inc",
+    "name": "ABB, Inc.",
+    "legal_name": null,
+    "aliases": [],
+    "website": null,
+    "description": "Makes and refurbishes class 1E breakers and switchgear for NRC-regulated facilities.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/abb-inc"
   },
   {
     "slug": "abilene-christian-university",
@@ -193,7 +193,7 @@
       "ARPA-E"
     ],
     "website": "https://arpa-e.energy.gov",
-    "description": null,
+    "description": "Energy Department agency that supports early-stage energy technologies, including work to cut the cost of building and running advanced reactors and to reduce spent nuclear fuel.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -215,7 +215,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.alabamapower.com",
-    "description": "Electric utility in Alabama, part of Southern Company, that owns Plant Farley.",
+    "description": "Electric utility that owns the Farley nuclear plant, near Dothan in southeast Alabama. The plant makes more than 10% of the state's power, and Southern Nuclear runs it.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -240,7 +240,7 @@
       "Allegheny Electric Coop Inc"
     ],
     "website": "https://prea.com",
-    "description": null,
+    "description": "Supplies power to 14 rural electric cooperatives in Pennsylvania and New Jersey. It owns 10% of the Susquehanna nuclear plant.",
     "hq_city": "Harrisburg",
     "hq_state": "PA",
     "country_code": "US",
@@ -281,6 +281,28 @@
     "url": "https://nuclear-directory.org/companies/allied-power"
   },
   {
+    "slug": "alphasource",
+    "name": "Alphasource",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.alphasourceintl.com",
+    "description": "Makes products that keep foreign material out and stop dropped tools at nuclear and other power plants.",
+    "hq_city": "Philadelphia",
+    "hq_state": "PA",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2027-01-02",
+    "url": "https://nuclear-directory.org/companies/alphasource"
+  },
+  {
     "slug": "amaero-advanced-materials-manufacturing",
     "name": "Amaero Advanced Materials & Manufacturing",
     "legal_name": "Amaero Inc.",
@@ -313,7 +335,7 @@
       "Amazon.com, Inc."
     ],
     "website": "https://www.aboutamazon.com",
-    "description": "Company offering online shopping, cloud computing, streaming, devices, advertising and AI services.",
+    "description": "Working with X-energy to bring more than 5 gigawatts of small modular reactors online in the United States by 2039.",
     "hq_city": "Seattle",
     "hq_state": "WA",
     "country_code": "US",
@@ -365,7 +387,7 @@
       "Union Electric Co - (MO)"
     ],
     "website": "https://www.ameren.com",
-    "description": "Electric utility serving about 1.3 million customers in central and eastern Missouri.",
+    "description": "Electric utility in Missouri whose Callaway nuclear plant has made electricity since 1984.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -387,7 +409,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.ameslab.gov",
-    "description": "U.S. Department of Energy national laboratory for materials research.",
+    "description": "Develops and studies materials that can withstand the extreme conditions inside fusion reactors.",
     "hq_city": "Ames",
     "hq_state": "IA",
     "country_code": null,
@@ -459,7 +481,7 @@
       "AMS Corporation"
     ],
     "website": "https://www.ams-corp.com",
-    "description": "AMS provides test equipment, training, and services to verify the performance of instrumentation and control systems (I&C) of nuclear facilities.",
+    "description": "Tests instrumentation and control systems at nuclear facilities, and provides test equipment and training.",
     "hq_city": "Knoxville",
     "hq_state": "TN",
     "country_code": "US",
@@ -485,7 +507,7 @@
       "Antares"
     ],
     "website": "https://antaresindustries.com",
-    "description": "We design and manufacture modular, transportable reactors for strategic energy applications on Earth and in space.",
+    "description": "Developing nuclear reactors to be built on a production line, shipped as a single module and set up in days.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -498,10 +520,60 @@
       "reactor_vendor"
     ],
     "technologies": [
-      "fission"
+      "fission",
+      "microreactor"
     ],
     "checked_on": "2026-10-27",
     "url": "https://nuclear-directory.org/companies/antares-nuclear"
+  },
+  {
+    "slug": "apollo-atomics",
+    "name": "Apollo Atomics",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.apolloatomics.com",
+    "description": "Developing compact pressurized water reactors.",
+    "hq_city": "Cambridge",
+    "hq_state": "MA",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-22",
+    "url": "https://nuclear-directory.org/companies/apollo-atomics"
+  },
+  {
+    "slug": "applied-atomics",
+    "name": "Applied Atomics",
+    "legal_name": "Applied Atomics LLC",
+    "aliases": [],
+    "website": "https://www.appliedatomics.com",
+    "description": "Developing medium-size nuclear fission plants of 100 MW to 1 GW, to build and run at customers' sites.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers",
+      "utilities"
+    ],
+    "roles": [
+      "operator",
+      "project_developer"
+    ],
+    "technologies": [
+      "fission",
+      "smr"
+    ],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/applied-atomics"
   },
   {
     "slug": "aqwest",
@@ -555,7 +627,7 @@
       "ANL"
     ],
     "website": null,
-    "description": null,
+    "description": "Does research in nuclear physics and applied nuclear science and technology, along with materials, chemistry and computing.",
     "hq_city": "Lemont",
     "hq_state": "IL",
     "country_code": "US",
@@ -579,7 +651,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.aps.com",
-    "description": "Arizona utility that generates energy for about 1.5 million customers.",
+    "description": "Operates the Palo Verde nuclear power plant.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -630,8 +702,8 @@
     ],
     "website": "https://www.aspisotopes.com",
     "description": "Isotope enrichment company developing nuclear fuel enrichment through Quantum Leap Energy.",
-    "hq_city": null,
-    "hq_state": null,
+    "hq_city": "Dallas",
+    "hq_state": "TX",
     "country_code": null,
     "founded_year": null,
     "status": "active",
@@ -669,6 +741,28 @@
     "url": "https://nuclear-directory.org/companies/atlantic-council"
   },
   {
+    "slug": "austin-energy",
+    "name": "Austin Energy",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://austinenergy.com",
+    "description": "Oversees more than 4,600 MW of generation, including its 16% share of the South Texas Project, a nuclear plant in Bay City, Texas.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-28",
+    "url": "https://nuclear-directory.org/companies/austin-energy"
+  },
+  {
     "slug": "babcock-wilcox",
     "name": "Babcock & Wilcox",
     "legal_name": null,
@@ -698,9 +792,9 @@
     "legal_name": "Bechtel Corporation",
     "aliases": [],
     "website": "https://www.bechtel.com",
-    "description": null,
-    "hq_city": null,
-    "hq_state": null,
+    "description": "Designs and builds nuclear plants, from large reactors to small modular and advanced ones, and supports projects from choosing a site to start-up.",
+    "hq_city": "Reston",
+    "hq_state": "VA",
     "country_code": null,
     "founded_year": null,
     "status": "active",
@@ -762,7 +856,7 @@
     ],
     "technologies": [
       "fission",
-      "smr"
+      "microreactor"
     ],
     "checked_on": "2026-11-12",
     "url": "https://nuclear-directory.org/companies/bluecore-energy-inc"
@@ -792,6 +886,30 @@
     "url": "https://nuclear-directory.org/companies/blue-energy"
   },
   {
+    "slug": "blue-laser-fusion",
+    "name": "Blue Laser Fusion",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://bluelaserfusion.com",
+    "description": "Company developing pulsed lasers for gigawatt-scale fusion energy, which is still in development, and for defense.",
+    "hq_city": "Santa Barbara",
+    "hq_state": "CA",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [
+      "fusion"
+    ],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/blue-laser-fusion"
+  },
+  {
     "slug": "blue-wave-capital-and-consulting",
     "name": "Blue Wave Capital and Consulting",
     "legal_name": null,
@@ -814,6 +932,28 @@
     "technologies": [],
     "checked_on": "2026-10-16",
     "url": "https://nuclear-directory.org/companies/blue-wave-capital-and-consulting"
+  },
+  {
+    "slug": "blykalla-reactor-inc",
+    "name": "Blykalla Reactor, Inc",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.blykalla.com",
+    "description": "Developing SEALER, a 55 MWe factory-built nuclear reactor for AI data centers and industry.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/blykalla-reactor-inc"
   },
   {
     "slug": "breakthrough-energy-ventures",
@@ -875,7 +1015,7 @@
       "BNL"
     ],
     "website": "https://www.bnl.gov",
-    "description": "National laboratory working on scientific discovery and technological innovation.",
+    "description": "Makes isotopes for medicine, national security, energy and research, and works on better ways to produce them.",
     "hq_city": "Upton",
     "hq_state": "NY",
     "country_code": "US",
@@ -916,6 +1056,28 @@
     "technologies": [],
     "checked_on": "2026-10-16",
     "url": "https://nuclear-directory.org/companies/brookhaven-technology-group"
+  },
+  {
+    "slug": "burns-mcdonnell",
+    "name": "Burns & McDonnell",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.burnsmcd.com",
+    "description": "Engineering and construction company. Designs upgrades for operating nuclear plants.",
+    "hq_city": "Kansas City",
+    "hq_state": "MO",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
+    "technologies": [],
+    "checked_on": "2027-01-02",
+    "url": "https://nuclear-directory.org/companies/burns-mcdonnell"
   },
   {
     "slug": "bwxt",
@@ -998,21 +1160,47 @@
     "url": "https://nuclear-directory.org/companies/cameco"
   },
   {
+    "slug": "candu-technologies-inc",
+    "name": "Candu Technologies, Inc",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.atkinsrealis.com",
+    "description": null,
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/candu-technologies-inc"
+  },
+  {
     "slug": "carnegie-mellon-university",
     "name": "Carnegie Mellon University",
     "legal_name": null,
     "aliases": [
       "CMU"
     ],
-    "website": null,
+    "website": "https://www.cmu.edu",
     "description": null,
     "hq_city": "Pittsburgh",
     "hq_state": "PA",
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "university"
+    ],
     "technologies": [],
     "checked_on": "2026-12-10",
     "url": "https://nuclear-directory.org/companies/carnegie-mellon-university"
@@ -1026,7 +1214,7 @@
       "Centrus"
     ],
     "website": "https://www.centrusenergy.com",
-    "description": "Company that supplies enriched uranium fuel for nuclear power plants and is expanding HALEU production.",
+    "description": "Enriches uranium in Ohio to make HALEU, a fuel the next generation of reactors needs, and is expanding to make LEU for existing reactors.",
     "hq_city": "Bethesda",
     "hq_state": "MD",
     "country_code": "US",
@@ -1166,6 +1354,28 @@
     "url": "https://nuclear-directory.org/companies/comprex"
   },
   {
+    "slug": "consolidated-power-supply",
+    "name": "Consolidated Power Supply",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://consolidatedpower.com",
+    "description": "Consolidated Power Supply, founded in 1986 in Birmingham, is a trusted supplier of safety-related materials and ASME Section III–compliant fabricated components for the nuclear and heavy industrial sectors.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": 1986,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/consolidated-power-supply"
+  },
+  {
     "slug": "constellation-energy",
     "name": "Constellation",
     "legal_name": "Constellation Energy Corporation",
@@ -1219,6 +1429,28 @@
     "url": "https://nuclear-directory.org/companies/container-technologies-industries"
   },
   {
+    "slug": "conval-inc",
+    "name": "Conval Inc.",
+    "legal_name": "CONVAL, INC.",
+    "aliases": [],
+    "website": "https://www.conval.com",
+    "description": "Helps develop valves for small modular reactors cooled by pressurized water or molten salt.",
+    "hq_city": "Enfield",
+    "hq_state": "CT",
+    "country_code": null,
+    "founded_year": 1967,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/conval-inc"
+  },
+  {
     "slug": "converdyn",
     "name": "ConverDyn",
     "legal_name": null,
@@ -1244,6 +1476,52 @@
     ],
     "checked_on": "2026-10-10",
     "url": "https://nuclear-directory.org/companies/converdyn"
+  },
+  {
+    "slug": "cooperative-energy",
+    "name": "Cooperative Energy",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://cooperativeenergy.com",
+    "description": "Owns 10% of the Grand Gulf nuclear plant in Port Gibson, Mississippi.",
+    "hq_city": "Hattiesburg",
+    "hq_state": "MS",
+    "country_code": null,
+    "founded_year": 1941,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/cooperative-energy"
+  },
+  {
+    "slug": "cps-energy",
+    "name": "CPS Energy",
+    "legal_name": null,
+    "aliases": [
+      "City of San Antonio - (TX)"
+    ],
+    "website": "https://www.cpsenergy.com",
+    "description": "Supplies its customers with power from several sources, including its 40% share of the South Texas Project, a nuclear plant in Bay City, Texas.",
+    "hq_city": "San Antonio",
+    "hq_state": "TX",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-28",
+    "url": "https://nuclear-directory.org/companies/cps-energy"
   },
   {
     "slug": "crow-butte-resources-inc",
@@ -1273,7 +1551,7 @@
     "legal_name": "Crusoe, Inc",
     "aliases": [],
     "website": "https://www.crusoe.ai",
-    "description": "AI infrastructure company that builds AI data centers and runs an AI cloud.",
+    "description": "Developing a nuclear-powered data center campus in Texas with Blue Energy.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -1288,6 +1566,29 @@
     "technologies": [],
     "checked_on": "2026-10-16",
     "url": "https://nuclear-directory.org/companies/crusoe"
+  },
+  {
+    "slug": "curio-solutions",
+    "name": "Curio Solutions",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://curio.energy",
+    "description": "Company developing NuCycle, a process to recycle used nuclear fuel. The process is still in development.",
+    "hq_city": "Washington",
+    "hq_state": "DC",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "fuel"
+    ],
+    "roles": [
+      "fuel",
+      "fuel_recycling"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/curio-solutions"
   },
   {
     "slug": "curtiss-wright",
@@ -1319,7 +1620,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.dutil.com",
-    "description": "Dalton Utilities is a full-service municipal utility service supplying the City of Dalton with electricity, gas, water, and sewer services.",
+    "description": "Owns part of two nuclear power plants.",
     "hq_city": "Dalton",
     "hq_state": "GA",
     "country_code": "US",
@@ -1338,14 +1639,40 @@
     "url": "https://nuclear-directory.org/companies/dalton-utilities"
   },
   {
+    "slug": "deep-fission",
+    "name": "Deep Fission",
+    "legal_name": "Deep Fission, Inc.",
+    "aliases": [],
+    "website": "https://www.deepfission.com",
+    "description": "Developing a pressurized water reactor designed to sit in a borehole one mile deep.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": 2023,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "project_developer",
+      "reactor_vendor"
+    ],
+    "technologies": [
+      "fission",
+      "microreactor"
+    ],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/deep-fission"
+  },
+  {
     "slug": "deep-isolation",
     "name": "Deep Isolation",
     "legal_name": "Deep Isolation, Inc.",
     "aliases": [],
     "website": "https://www.deepisolation.com",
-    "description": null,
-    "hq_city": "Berkeley",
-    "hq_state": "CA",
+    "description": "Developing a way to dispose of nuclear waste in deep boreholes.",
+    "hq_city": "Plano",
+    "hq_state": "TX",
     "country_code": null,
     "founded_year": null,
     "status": "active",
@@ -1360,6 +1687,56 @@
     "url": "https://nuclear-directory.org/companies/deep-isolation"
   },
   {
+    "slug": "deployable-energy-limited",
+    "name": "Deployable Energy Limited",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.deployable.energy",
+    "description": "Deployable Energy builds systems that rely on existing supply chains and proven manufacturing techniques.",
+    "hq_city": "Houston",
+    "hq_state": "TX",
+    "country_code": null,
+    "founded_year": 2025,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [
+      "fission"
+    ],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/deployable-energy-limited"
+  },
+  {
+    "slug": "disa-uranium",
+    "name": "DISA Uranium",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://disauranium.com",
+    "description": "Cleans up waste at old uranium sites and plans to turn the uranium it recovers into nuclear fuel supply.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "fuel",
+      "waste-decommissioning"
+    ],
+    "roles": [
+      "mining",
+      "waste_decommissioning"
+    ],
+    "technologies": [
+      "fission"
+    ],
+    "checked_on": "2026-12-22",
+    "url": "https://nuclear-directory.org/companies/disa-uranium"
+  },
+  {
     "slug": "dominion-energy",
     "name": "Dominion Energy",
     "legal_name": null,
@@ -1369,10 +1746,11 @@
       "Dominion Energy Virginia",
       "Dominion Generation",
       "Dominion Nuclear Connecticut",
+      "South Carolina Electric & Gas Co.",
       "Virginia Electric & Power Co"
     ],
     "website": "https://www.dominionenergy.com",
-    "description": "Utility that provides regulated electricity service in Virginia, North Carolina and South Carolina.",
+    "description": "Utility whose nuclear plants make more than 40% of the electricity it generates. It runs Surry and North Anna in Virginia, and its other stations are Millstone in Connecticut and V.C. Summer in South Carolina.",
     "hq_city": "Richmond",
     "hq_state": "VA",
     "country_code": "US",
@@ -1397,7 +1775,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.dow.com",
-    "description": null,
+    "description": "Holds the license for a TRIGA reactor in Midland, Michigan.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -1410,12 +1788,34 @@
     "url": "https://nuclear-directory.org/companies/dow-chemical-company"
   },
   {
+    "slug": "dresser-llc",
+    "name": "Dresser, LLC",
+    "legal_name": null,
+    "aliases": [],
+    "website": null,
+    "description": null,
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2027-01-02",
+    "url": "https://nuclear-directory.org/companies/dresser-llc"
+  },
+  {
     "slug": "dte-electric-company",
     "name": "DTE Electric Company",
     "legal_name": null,
     "aliases": [],
     "website": "https://www.dteenergy.com",
-    "description": null,
+    "description": "Generates and delivers electricity in Michigan, partly from its Fermi 2 nuclear plant.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -1463,9 +1863,9 @@
       "Duke Energy Progress, LLC"
     ],
     "website": "https://www.duke-energy.com",
-    "description": "Energy holding company headquartered in Charlotte, N.C., whose electric utilities serve customers in six states.",
-    "hq_city": null,
-    "hq_state": null,
+    "description": "Runs 11 nuclear units at six sites in North Carolina and South Carolina, which make about half of the electricity its customers there use.",
+    "hq_city": "Charlotte",
+    "hq_state": "NC",
     "country_code": "US",
     "founded_year": null,
     "status": "active",
@@ -1485,7 +1885,7 @@
     "legal_name": null,
     "aliases": [],
     "website": null,
-    "description": null,
+    "description": "Owns the Crystal River Unit 3 nuclear plant in Florida, which another company is licensed to decommission.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -1500,6 +1900,26 @@
     "technologies": [],
     "checked_on": "2026-10-20",
     "url": "https://nuclear-directory.org/companies/duke-energy-florida"
+  },
+  {
+    "slug": "ee-capital-llc",
+    "name": "EE Capital LLC",
+    "legal_name": "Energy & Environment Capital LLC",
+    "aliases": [],
+    "website": "https://ee-capital.com",
+    "description": null,
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [],
+    "roles": [],
+    "technologies": [
+      "fission"
+    ],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/ee-capital-llc"
   },
   {
     "slug": "electric-power-research-institute",
@@ -1572,9 +1992,53 @@
     "url": "https://nuclear-directory.org/companies/elementl-power"
   },
   {
+    "slug": "element-materials-technology",
+    "name": "Element Materials Technology",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.element.com",
+    "description": "Carries out safety-related testing for NRC-regulated facilities.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/element-materials-technology"
+  },
+  {
+    "slug": "el-paso-electric",
+    "name": "El Paso Electric",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.epelectric.com",
+    "description": "An owner of the Palo Verde nuclear power plant in Tonopah, Arizona.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/el-paso-electric"
+  },
+  {
     "slug": "encore-energy",
     "name": "enCore Energy",
-    "legal_name": null,
+    "legal_name": "enCore Energy Corp.",
     "aliases": [],
     "website": "https://encoreuranium.com",
     "description": "enCore Energy is a uranium company in the United States (“U.S.”) with two operational Central Processing Plants (“CPPs”), both located in South Texas.",
@@ -1583,9 +2047,19 @@
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
-    "technologies": [],
+    "buckets": [
+      "reactor-developers",
+      "fuel",
+      "utilities"
+    ],
+    "roles": [
+      "mining",
+      "operator",
+      "project_developer"
+    ],
+    "technologies": [
+      "fission"
+    ],
     "checked_on": "2026-12-10",
     "url": "https://nuclear-directory.org/companies/encore-energy"
   },
@@ -1714,6 +2188,28 @@
     "url": "https://nuclear-directory.org/companies/energysolutions-llc"
   },
   {
+    "slug": "energy-steel-and-supply-company",
+    "name": "Energy Steel and Supply Company",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://energysteel.com",
+    "description": "Energy Steel, since 1982, offers equipment fabrication, material supply, machining, engineering, and repair services to the nuclear industry. It supports complex projects and addresses obsolete components with OEM partnerships.",
+    "hq_city": "Rochester Hills",
+    "hq_state": "MI",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/energy-steel-and-supply-company"
+  },
+  {
     "slug": "eni",
     "name": "Eni",
     "legal_name": null,
@@ -1769,7 +2265,7 @@
       "System Energy Resources, Inc"
     ],
     "website": "https://www.entergy.com",
-    "description": "We manage and maintain an electric power transmission system that spans approximately 114,000 square miles with 16,100 circuit miles of transmission lines and approximately 1,300 substations operated at 69 kV to 500 kV.",
+    "description": "Owns and operates nuclear reactors at four locations in the United States.",
     "hq_city": "New Orleans",
     "hq_state": "LA",
     "country_code": "US",
@@ -1839,7 +2335,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.equinix.com",
-    "description": "Digital infrastructure company that runs a global network of data centers.",
+    "description": "Has preordered 20 microreactors from Radiant.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -1859,19 +2355,47 @@
     "url": "https://nuclear-directory.org/companies/equinix"
   },
   {
-    "slug": "everstar",
-    "name": "Everstar",
-    "legal_name": "Everstar Inc.",
-    "aliases": [],
-    "website": "https://everstar.ai",
-    "description": null,
+    "slug": "evergy",
+    "name": "Evergy",
+    "legal_name": null,
+    "aliases": [
+      "Evergy Metro"
+    ],
+    "website": "https://www.evergy.com",
+    "description": "Owns 94% of Wolf Creek, the only operating nuclear plant in Kansas.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-23",
+    "url": "https://nuclear-directory.org/companies/evergy"
+  },
+  {
+    "slug": "everstar",
+    "name": "Everstar",
+    "legal_name": "Everstar Inc.",
+    "aliases": [],
+    "website": "https://everstar.ai",
+    "description": "Makes Gordian, AI software used to turn a reactor design's preliminary safety analysis into sections equivalent to an NRC license application.",
+    "hq_city": "New York",
+    "hq_state": "NY",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "regulatory_consultant"
+    ],
     "technologies": [],
     "checked_on": "2026-12-02",
     "url": "https://nuclear-directory.org/companies/everstar"
@@ -1889,12 +2413,11 @@
     "founded_year": 2023,
     "status": "active",
     "buckets": [
-      "reactor-developers",
       "fuel"
     ],
     "roles": [
       "fuel",
-      "project_developer"
+      "fuel_recycling"
     ],
     "technologies": [
       "fission"
@@ -1914,8 +2437,12 @@
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "research_organization"
+    ],
     "technologies": [],
     "checked_on": "2026-12-10",
     "url": "https://nuclear-directory.org/companies/exofusion"
@@ -1965,14 +2492,16 @@
     "url": "https://nuclear-directory.org/companies/fbs"
   },
   {
-    "slug": "first-american-nuclear",
-    "name": "First American Nuclear",
-    "legal_name": "First American Nuclear Co.",
-    "aliases": [],
-    "website": "https://fanuclear.com",
-    "description": null,
-    "hq_city": null,
-    "hq_state": null,
+    "slug": "fermi-america",
+    "name": "Fermi America",
+    "legal_name": null,
+    "aliases": [
+      "Fermi Nuclear"
+    ],
+    "website": "https://fermiamerica.com",
+    "description": "Developing an energy campus in Texas that would include four AP1000 reactors, now under review by the Nuclear Regulatory Commission.",
+    "hq_city": "Dallas",
+    "hq_state": "TX",
     "country_code": null,
     "founded_year": null,
     "status": "active",
@@ -1980,6 +2509,31 @@
       "reactor-developers"
     ],
     "roles": [
+      "project_developer"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/fermi-america"
+  },
+  {
+    "slug": "first-american-nuclear",
+    "name": "First American Nuclear",
+    "legal_name": "First American Nuclear Co.",
+    "aliases": [
+      "1st American Nuclear Co"
+    ],
+    "website": "https://fanuclear.com",
+    "description": "Developing EAGL-1, a 240-megawatt small modular reactor.",
+    "hq_city": "Indianapolis",
+    "hq_state": "IN",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "project_developer",
       "reactor_vendor"
     ],
     "technologies": [
@@ -2037,6 +2591,30 @@
     "url": "https://nuclear-directory.org/companies/flibe"
   },
   {
+    "slug": "florida-municipal-power-agency",
+    "name": "Florida Municipal Power Agency",
+    "legal_name": null,
+    "aliases": [
+      "Florida Municipal Power Agency (FL)"
+    ],
+    "website": "https://www.fmpa.com",
+    "description": "Owns a minority share of Unit 2 at the St. Lucie nuclear power plant in Florida.",
+    "hq_city": "Orlando",
+    "hq_state": "FL",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/florida-municipal-power-agency"
+  },
+  {
     "slug": "florida-power-light-co",
     "name": "Florida Power & Light Co.",
     "legal_name": "Florida Power & Light Company",
@@ -2059,6 +2637,30 @@
     "technologies": [],
     "checked_on": "2026-10-12",
     "url": "https://nuclear-directory.org/companies/florida-power-light-co"
+  },
+  {
+    "slug": "flowserve-corporation",
+    "name": "Flowserve Corporation",
+    "legal_name": "Flowserve Corporation",
+    "aliases": [
+      "Flowserve Corporation Pump Division"
+    ],
+    "website": "https://www.flowserve.com",
+    "description": "Partnering with nuclear operators, reactor developers, and EPCs to support safe and reliable operations across the nuclear lifecycle.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/flowserve-corporation"
   },
   {
     "slug": "fluor",
@@ -2110,6 +2712,32 @@
     "technologies": [],
     "checked_on": "2026-11-15",
     "url": "https://nuclear-directory.org/companies/fluxpoint-energy"
+  },
+  {
+    "slug": "focused-energy",
+    "name": "Focused Energy",
+    "legal_name": "Focused Energy GmbH",
+    "aliases": [],
+    "website": "https://www.focused-energy.co",
+    "description": "Developing laser fusion power, and designs both the lasers and the fuel targets.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers",
+      "components"
+    ],
+    "roles": [
+      "components",
+      "project_developer"
+    ],
+    "technologies": [
+      "fusion"
+    ],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/focused-energy"
   },
   {
     "slug": "fpolisolutions",
@@ -2165,7 +2793,7 @@
     "legal_name": "Friedman Research Corporation",
     "aliases": [],
     "website": "https://www.friedmanresearch.com",
-    "description": null,
+    "description": "Modeled derailments to assess the risk of moving spent nuclear fuel by rail.",
     "hq_city": "Austin",
     "hq_state": "TX",
     "country_code": "US",
@@ -2187,7 +2815,7 @@
     "legal_name": null,
     "aliases": [],
     "website": null,
-    "description": null,
+    "description": "Researches SPACE-TEC, a nuclear fuel technology that turns nuclear heat directly into electricity, without a conventional power generation system.",
     "hq_city": "Traverse City",
     "hq_state": "MI",
     "country_code": null,
@@ -2209,7 +2837,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.ga.com",
-    "description": "A defense and diversified technologies company",
+    "description": "Developer of the TRIGA research reactor and a partner in ConverDyn, a joint venture that sells uranium conversion services for making nuclear fuel.",
     "hq_city": "San Diego",
     "hq_state": "CA",
     "country_code": "US",
@@ -2440,8 +3068,8 @@
     "aliases": [],
     "website": "https://www.google.com",
     "description": "Power buyer that agreed to buy power from multiple Kairos Power small modular reactors.",
-    "hq_city": null,
-    "hq_state": null,
+    "hq_city": "Mountain View",
+    "hq_state": "CA",
     "country_code": "US",
     "founded_year": null,
     "status": "active",
@@ -2458,6 +3086,28 @@
     ],
     "checked_on": "2026-10-10",
     "url": "https://nuclear-directory.org/companies/google"
+  },
+  {
+    "slug": "green-mountain-power-corp",
+    "name": "Green Mountain Power Corp",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://greenmountainpower.com",
+    "description": "Co-owner of Unit 3 at the Millstone nuclear plant in Connecticut.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/green-mountain-power-corp"
   },
   {
     "slug": "h3d",
@@ -2487,7 +3137,7 @@
     "legal_name": "Hadron Energy, Inc.",
     "aliases": [],
     "website": "https://hadronenergy.com",
-    "description": null,
+    "description": "Developing a 10 MW micro modular reactor, designed to be made in a factory, for data centers and critical infrastructure.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -2497,14 +3147,37 @@
       "reactor-developers"
     ],
     "roles": [
+      "project_developer",
       "reactor_vendor"
     ],
     "technologies": [
       "fission",
-      "smr"
+      "microreactor"
     ],
     "checked_on": "2026-12-03",
     "url": "https://nuclear-directory.org/companies/hadron-energy"
+  },
+  {
+    "slug": "hanna-cylinders",
+    "name": "Hanna Cylinders",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://hannacylinders.com/service/nuclear2/",
+    "description": "Designs and makes linear and rotary actuators for the nuclear industry.",
+    "hq_city": "Pleasant Prairie",
+    "hq_state": "WI",
+    "country_code": null,
+    "founded_year": 1901,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/hanna-cylinders"
   },
   {
     "slug": "hayward-tyler",
@@ -2553,6 +3226,28 @@
     ],
     "checked_on": "2026-10-10",
     "url": "https://nuclear-directory.org/companies/helion-energy"
+  },
+  {
+    "slug": "henry-pratt-company-llc",
+    "name": "Henry Pratt Company, LLC",
+    "legal_name": "Henry Pratt Company, LLC",
+    "aliases": [],
+    "website": "https://www.henrypratt.com",
+    "description": "Makes and tests ASME code valves for NRC-regulated facilities.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/henry-pratt-company-llc"
   },
   {
     "slug": "high-temperature-superconductors",
@@ -2679,6 +3374,30 @@
     "url": "https://nuclear-directory.org/companies/holtec-international"
   },
   {
+    "slug": "hudson-light-power-department",
+    "name": "Hudson Light & Power Department",
+    "legal_name": null,
+    "aliases": [
+      "Town of Hudson - (MA)"
+    ],
+    "website": "https://www.hudsonlight.com",
+    "description": "Part owner of the Seabrook nuclear plant in New Hampshire, with a 0.08% share.",
+    "hq_city": "Hudson",
+    "hq_state": "MA",
+    "country_code": null,
+    "founded_year": 1897,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-28",
+    "url": "https://nuclear-directory.org/companies/hudson-light-power-department"
+  },
+  {
     "slug": "hukariascendent",
     "name": "HukariAscendent",
     "legal_name": "HukariAscendent Inc.",
@@ -2714,8 +3433,12 @@
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
     "technologies": [],
     "checked_on": "2026-12-05",
     "url": "https://nuclear-directory.org/companies/hyperjet-fusion"
@@ -2798,9 +3521,9 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.indianamichiganpower.com",
-    "description": null,
-    "hq_city": null,
-    "hq_state": null,
+    "description": "Electric utility that owns and operates the two-unit Cook Nuclear Plant in Michigan.",
+    "hq_city": "Fort Wayne",
+    "hq_state": "IN",
     "country_code": "US",
     "founded_year": null,
     "status": "active",
@@ -2820,7 +3543,7 @@
     "legal_name": "Information Systems Laboratories, Inc.",
     "aliases": [],
     "website": "https://www.islinc.com",
-    "description": null,
+    "description": "Helps government and commercial customers take nuclear projects from concept through licensing and deployment, with reactor design, modeling and simulation, software and regulatory support.",
     "hq_city": "Ammon",
     "hq_state": "ID",
     "country_code": null,
@@ -2857,6 +3580,28 @@
     "technologies": [],
     "checked_on": "2026-10-28",
     "url": "https://nuclear-directory.org/companies/innovative-technologies-international"
+  },
+  {
+    "slug": "integrated-power-services",
+    "name": "Integrated Power Services",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.ips.co",
+    "description": "Services and repairs motors and other rotating equipment for nuclear use.",
+    "hq_city": "Greenville",
+    "hq_state": "SC",
+    "country_code": null,
+    "founded_year": 2007,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/integrated-power-services"
   },
   {
     "slug": "intelligent-optical-systems",
@@ -2973,12 +3718,36 @@
     "url": "https://nuclear-directory.org/companies/kairos-power"
   },
   {
+    "slug": "kansas-electric-power-cooperative",
+    "name": "Kansas Electric Power Cooperative",
+    "legal_name": "Kansas Electric Power Cooperative, Inc.",
+    "aliases": [
+      "Kansas Electric Power Coop Inc"
+    ],
+    "website": "https://www.kepco.org",
+    "description": "Owns 6% of the Wolf Creek nuclear power plant near Burlington, Kansas.",
+    "hq_city": "Topeka",
+    "hq_state": "KS",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/kansas-electric-power-cooperative"
+  },
+  {
     "slug": "kansas-state-university",
     "name": "Kansas State University",
     "legal_name": null,
     "aliases": [],
     "website": "https://www.k-state.edu",
-    "description": "Land-grant university that aims to lead the nation in learning, discovery and engagement.",
+    "description": "Runs a research reactor used for student training and nuclear research.",
     "hq_city": "Manhattan",
     "hq_state": "KS",
     "country_code": null,
@@ -3080,7 +3849,7 @@
     ],
     "technologies": [
       "fission",
-      "smr"
+      "microreactor"
     ],
     "checked_on": "2026-10-16",
     "url": "https://nuclear-directory.org/companies/last-energy"
@@ -3093,7 +3862,7 @@
       "LBNL"
     ],
     "website": "https://www.lbl.gov",
-    "description": "National laboratory for discovery science and energy solutions.",
+    "description": "Does research in nuclear physics and applied nuclear science and technology, along with materials, biology and computing.",
     "hq_city": "Berkeley",
     "hq_state": "CA",
     "country_code": null,
@@ -3117,7 +3886,7 @@
       "LLNL"
     ],
     "website": "https://www.llnl.gov/",
-    "description": null,
+    "description": "Maintains and modernizes the US nuclear deterrent, and studies fusion with lasers at the National Ignition Facility.",
     "hq_city": "Livermore",
     "hq_state": "CA",
     "country_code": null,
@@ -3187,14 +3956,18 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.lnh.net",
-    "description": "We’re proud and humbled to play an integral role in advancing industries and society by designing, engineering, manufacturing, monitoring, and maintaining the biggest machines on Earth.",
+    "description": "Provides upgrades, repairs, field service and testing for nuclear power equipment.",
     "hq_city": "Gillette",
     "hq_state": "WY",
     "country_code": null,
     "founded_year": 1964,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
     "technologies": [],
     "checked_on": "2026-12-01",
     "url": "https://nuclear-directory.org/companies/l-h-industrial"
@@ -3205,7 +3978,7 @@
     "legal_name": "Lightbridge Corporation",
     "aliases": [],
     "website": "https://www.ltbridge.com",
-    "description": "Lightbridge Corporation is a publicly-traded company headquartered in Reston, Virginia.",
+    "description": "Developing Lightbridge Fuel, a nuclear fuel made from an enriched uranium-zirconium alloy. It has made samples for testing in Idaho National Laboratory's Advanced Test Reactor.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -3215,6 +3988,7 @@
       "fuel"
     ],
     "roles": [
+      "fabrication",
       "fuel"
     ],
     "technologies": [],
@@ -3246,6 +4020,53 @@
     "url": "https://nuclear-directory.org/companies/lightspeed-venture-partners"
   },
   {
+    "slug": "lis-technologies",
+    "name": "LIS Technologies",
+    "legal_name": "LIS Technologies Inc.",
+    "aliases": [],
+    "website": "https://laseristech.com",
+    "description": null,
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "fuel"
+    ],
+    "roles": [
+      "enrichment"
+    ],
+    "technologies": [
+      "fission",
+      "smr"
+    ],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/lis-technologies"
+  },
+  {
+    "slug": "long-island-power-authority",
+    "name": "Long Island Power Authority",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.lipower.org",
+    "description": "Owns 18% of Unit 2 at the Nine Mile Point nuclear plant in New York.",
+    "hq_city": "Uniondale",
+    "hq_state": "NY",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/long-island-power-authority"
+  },
+  {
     "slug": "long-mott-energy",
     "name": "Long Mott Energy",
     "legal_name": "Long Mott Energy, LLC",
@@ -3253,7 +4074,7 @@
       "LME"
     ],
     "website": null,
-    "description": null,
+    "description": "Developing a nuclear plant of four small modular reactors in Texas, with X-energy.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -3300,6 +4121,28 @@
     "url": "https://nuclear-directory.org/companies/los-alamos-national-laboratory"
   },
   {
+    "slug": "los-angeles-department-of-water-power",
+    "name": "Los Angeles Department of Water & Power",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.ladwp.com",
+    "description": "Co-owner of the Palo Verde nuclear plant.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-22",
+    "url": "https://nuclear-directory.org/companies/los-angeles-department-of-water-power"
+  },
+  {
     "slug": "lowercarbon-capital",
     "name": "Lowercarbon Capital",
     "legal_name": null,
@@ -3329,7 +4172,7 @@
     "legal_name": "Luna Innovations Incorporated",
     "aliases": [],
     "website": "https://www.lunainc.com",
-    "description": null,
+    "description": "Worked to develop a fiber optic system that monitors dry casks, to make storing and transporting spent nuclear fuel safer, under a US Energy Department award from 2023 to 2024.",
     "hq_city": "Blacksburg",
     "hq_state": "VA",
     "country_code": "US",
@@ -3359,8 +4202,12 @@
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
     "technologies": [],
     "checked_on": "2026-12-05",
     "url": "https://nuclear-directory.org/companies/magneto-inertial-fusion-technologies-inc"
@@ -3412,12 +4259,34 @@
     "url": "https://nuclear-directory.org/companies/marathon-fusion"
   },
   {
+    "slug": "marmon-industrial-energy-infrastructure-group",
+    "name": "Marmon Industrial Energy & Infrastructure Group",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://marmoniei.com",
+    "description": "Designs and makes safety-related power, control and instrument cables for NRC-regulated facilities.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/marmon-industrial-energy-infrastructure-group"
+  },
+  {
     "slug": "massachusetts-institute-of-technology",
     "name": "Massachusetts Institute of Technology",
     "legal_name": null,
     "aliases": [],
     "website": "https://www.mit.edu",
-    "description": "University whose mission is to advance knowledge and educate students in science and technology.",
+    "description": "Runs a research reactor that provides neutrons for experiments.",
     "hq_city": "Cambridge",
     "hq_state": "MA",
     "country_code": null,
@@ -3432,6 +4301,30 @@
     "technologies": [],
     "checked_on": "2026-10-28",
     "url": "https://nuclear-directory.org/companies/massachusetts-institute-of-technology"
+  },
+  {
+    "slug": "massachusetts-municipal-wholesale-electric-company",
+    "name": "Massachusetts Municipal Wholesale Electric Company",
+    "legal_name": null,
+    "aliases": [
+      "Massachusetts Mun Wholes Electric Co"
+    ],
+    "website": "https://www.mmwec.org",
+    "description": "Joint owner of two nuclear power plants: Seabrook in New Hampshire and Millstone Unit 3 in Connecticut.",
+    "hq_city": "Ludlow",
+    "hq_state": "MA",
+    "country_code": null,
+    "founded_year": 1969,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-23",
+    "url": "https://nuclear-directory.org/companies/massachusetts-municipal-wholesale-electric-company"
   },
   {
     "slug": "materials-modifications",
@@ -3467,8 +4360,12 @@
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "fuel"
+    ],
+    "roles": [
+      "molten_salt"
+    ],
     "technologies": [],
     "checked_on": "2026-12-02",
     "url": "https://nuclear-directory.org/companies/materion"
@@ -3477,9 +4374,11 @@
     "slug": "meag-power",
     "name": "MEAG Power",
     "legal_name": null,
-    "aliases": [],
+    "aliases": [
+      "Municipal Electric Authority - (GA)"
+    ],
     "website": "https://www.meagpower.org",
-    "description": "MEAG Power provides reliable, competitively priced, wholesale electric power to 49 Participant public power communities throughout Georgia.",
+    "description": "Part owner of two nuclear plants, with 17.7% of Plant Hatch and 22.7% of Plant Vogtle, which supply power to the communities it serves.",
     "hq_city": "Atlanta",
     "hq_state": "GA",
     "country_code": "US",
@@ -3527,7 +4426,7 @@
       "Meta Platforms, Inc."
     ],
     "website": "https://about.meta.com",
-    "description": "Technology company behind Facebook, Messenger, Instagram and WhatsApp.",
+    "description": "Buying power from two nuclear plants in Ohio under 20-year agreements.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -3545,24 +4444,6 @@
     ],
     "checked_on": "2026-10-10",
     "url": "https://nuclear-directory.org/companies/meta-platforms"
-  },
-  {
-    "slug": "metox-technologies",
-    "name": "MetOx Technologies",
-    "legal_name": null,
-    "aliases": [],
-    "website": null,
-    "description": null,
-    "hq_city": "Houston",
-    "hq_state": "TX",
-    "country_code": null,
-    "founded_year": null,
-    "status": "active",
-    "buckets": [],
-    "roles": [],
-    "technologies": [],
-    "checked_on": "2026-12-05",
-    "url": "https://nuclear-directory.org/companies/metox-technologies"
   },
   {
     "slug": "michigan-state-university",
@@ -3592,7 +4473,7 @@
     "legal_name": "Microsoft Corporation",
     "aliases": [],
     "website": "https://www.microsoft.com",
-    "description": "Company that makes AI-powered platforms and tools.",
+    "description": "Will buy power for 20 years from a nuclear plant being restarted, Three Mile Island Unit 1.",
     "hq_city": "Redmond",
     "hq_state": "WA",
     "country_code": "US",
@@ -3634,6 +4515,30 @@
     "url": "https://nuclear-directory.org/companies/microsurgeonbot"
   },
   {
+    "slug": "midamerican-energy",
+    "name": "MidAmerican Energy",
+    "legal_name": "MidAmerican Energy Company",
+    "aliases": [],
+    "website": "https://www.midamericanenergy.com",
+    "description": "Joint holder of the operating licenses for the Quad Cities nuclear plant.",
+    "hq_city": "Des Moines",
+    "hq_state": "IA",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [
+      "fission"
+    ],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/midamerican-energy"
+  },
+  {
     "slug": "millennitek",
     "name": "MillenniTEK",
     "legal_name": "MillenniTek LLC",
@@ -3658,12 +4563,34 @@
     "url": "https://nuclear-directory.org/companies/millennitek"
   },
   {
+    "slug": "mirion-technologies",
+    "name": "Mirion Technologies",
+    "legal_name": "Mirion Technologies, Inc.",
+    "aliases": [],
+    "website": "https://www.mirion.com",
+    "description": "Supplies reactor protection, neutron flux monitoring and radiation monitoring systems for nuclear reactors.",
+    "hq_city": "Atlanta",
+    "hq_state": "GA",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/mirion-technologies"
+  },
+  {
     "slug": "missouri-university-of-science-and-technology",
     "name": "Missouri University of Science and Technology",
     "legal_name": null,
     "aliases": [],
     "website": "https://www.mst.edu",
-    "description": "University offering over 100 degree programs in 40 areas of study.",
+    "description": "Runs a nuclear reactor used for research projects and hands-on student training.",
     "hq_city": "Rolla",
     "hq_state": "MO",
     "country_code": null,
@@ -3680,12 +4607,34 @@
     "url": "https://nuclear-directory.org/companies/missouri-university-of-science-and-technology"
   },
   {
+    "slug": "mistras-services",
+    "name": "Mistras Services",
+    "legal_name": null,
+    "aliases": [],
+    "website": null,
+    "description": "Supplies nondestructive examinations of safety-related structures, systems and components for NRC-regulated facilities.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/mistras-services"
+  },
+  {
     "slug": "moltex-energy",
     "name": "Moltex Energy",
     "legal_name": "Moltex Energy USA LLC",
     "aliases": [],
-    "website": null,
-    "description": "We recycle waste from existing nuclear power stations, and use it to produce more clean energy.",
+    "website": "https://www.moltexenergy.com/",
+    "description": "Developed a molten salt reactor design and a way to recycle used nuclear fuel. Nuclea Energy bought its technology in November 2026.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -3697,9 +4646,33 @@
     "roles": [
       "project_developer"
     ],
-    "technologies": [],
+    "technologies": [
+      "fission"
+    ],
     "checked_on": "2026-11-20",
     "url": "https://nuclear-directory.org/companies/moltex-energy"
+  },
+  {
+    "slug": "mpr-associates-inc",
+    "name": "MPR Associates, Inc.",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.mpr.com",
+    "description": "Advises operating nuclear stations and nuclear technology developers.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "regulatory_consultant"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/mpr-associates-inc"
   },
   {
     "slug": "ms-technology",
@@ -3707,7 +4680,7 @@
     "legal_name": "MS Technology, Inc.",
     "aliases": [],
     "website": "https://www.mstechnology.com",
-    "description": null,
+    "description": "Designs nuclear manufacturing processes and equipment, and does nuclear research and development, for Department of Energy and commercial projects.",
     "hq_city": "Oak Ridge",
     "hq_state": "TN",
     "country_code": null,
@@ -3724,28 +4697,6 @@
     ],
     "checked_on": "2026-12-01",
     "url": "https://nuclear-directory.org/companies/ms-technology"
-  },
-  {
-    "slug": "municipal-electric-authority-ga",
-    "name": "Municipal Electric Authority - (GA)",
-    "legal_name": null,
-    "aliases": [],
-    "website": null,
-    "description": null,
-    "hq_city": null,
-    "hq_state": null,
-    "country_code": null,
-    "founded_year": null,
-    "status": "active",
-    "buckets": [
-      "utilities"
-    ],
-    "roles": [
-      "utility"
-    ],
-    "technologies": [],
-    "checked_on": "2026-11-28",
-    "url": "https://nuclear-directory.org/companies/municipal-electric-authority-ga"
   },
   {
     "slug": "nac-international",
@@ -3772,6 +4723,28 @@
     "url": "https://nuclear-directory.org/companies/nac-international"
   },
   {
+    "slug": "namco-controls",
+    "name": "Namco Controls",
+    "legal_name": "Dynapar Corporation",
+    "aliases": [],
+    "website": "https://www.specialtyproducttechnologies.com/namco",
+    "description": "Makes switches qualified for safety-related use in nuclear plants.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/namco-controls"
+  },
+  {
     "slug": "nano-nuclear-energy",
     "name": "NANO Nuclear Energy",
     "legal_name": "NANO Nuclear Energy Inc.",
@@ -3795,7 +4768,7 @@
     ],
     "technologies": [
       "fission",
-      "smr"
+      "microreactor"
     ],
     "checked_on": "2026-11-19",
     "url": "https://nuclear-directory.org/companies/nano-nuclear-energy"
@@ -3833,15 +4806,19 @@
     "aliases": [
       "NETL"
     ],
-    "website": null,
+    "website": "https://www.netl.doe.gov",
     "description": null,
     "hq_city": "Morgantown",
     "hq_state": "WV",
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "national_lab"
+    ],
     "technologies": [],
     "checked_on": "2026-12-10",
     "url": "https://nuclear-directory.org/companies/national-energy-technology-laboratory"
@@ -3898,7 +4875,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.nppd.com",
-    "description": "As a publicly-owned utility and a political subdivision of the State of Nebraska, NPPD is governed by a Board of Directors elected by the people they serve.",
+    "description": "Public utility whose Cooper Nuclear Station in Brownville makes about 835 megawatts and is Nebraska's largest source of emission-free electricity.",
     "hq_city": "Columbus",
     "hq_state": "NE",
     "country_code": "US",
@@ -3920,7 +4897,7 @@
     "legal_name": "Neutroelectric, LLC",
     "aliases": [],
     "website": "https://becqtech.com",
-    "description": null,
+    "description": "Designs radiation shielding under the name Becq. Its customers include nuclear power plants and makers of spent fuel casks.",
     "hq_city": "Oak Ridge",
     "hq_state": "TN",
     "country_code": "US",
@@ -3935,6 +4912,28 @@
     "technologies": [],
     "checked_on": "2026-10-28",
     "url": "https://nuclear-directory.org/companies/neutroelectric"
+  },
+  {
+    "slug": "newcleo-americas-llc",
+    "name": "newcleo Americas, LLC",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.newcleo.com",
+    "description": "Developing lead-cooled fast reactors, and a US plant to make their fuel from recycled used nuclear fuel.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-22",
+    "url": "https://nuclear-directory.org/companies/newcleo-americas-llc"
   },
   {
     "slug": "new-era-energy-digital",
@@ -4012,6 +5011,52 @@
     "url": "https://nuclear-directory.org/companies/niowave"
   },
   {
+    "slug": "north-carolina-electric-membership-corporation",
+    "name": "North Carolina Electric Membership Corporation",
+    "legal_name": null,
+    "aliases": [
+      "North Carolina El Member Corp"
+    ],
+    "website": "https://www.ncelectriccooperatives.com",
+    "description": "Owns 61.51% of Unit 1 at the Catawba nuclear plant.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-22",
+    "url": "https://nuclear-directory.org/companies/north-carolina-electric-membership-corporation"
+  },
+  {
+    "slug": "north-carolina-mun-power-agny-1",
+    "name": "North Carolina Mun Power Agny #1",
+    "legal_name": "ElectriCities of North Carolina Inc.",
+    "aliases": [],
+    "website": "https://www.electricities.com",
+    "description": "Owns 75% of one of the two units at the Catawba nuclear plant, and supplies wholesale power to 19 North Carolina cities and towns.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-23",
+    "url": "https://nuclear-directory.org/companies/north-carolina-mun-power-agny-1"
+  },
+  {
     "slug": "north-carolina-state-university",
     "name": "North Carolina State University",
     "legal_name": null,
@@ -4019,7 +5064,7 @@
       "North Carolina State University (NC State)"
     ],
     "website": "https://www.ncsu.edu",
-    "description": "Public research university in Raleigh, North Carolina.",
+    "description": "University with the only nuclear engineering program in North Carolina and a nuclear reactor used for teaching and research.",
     "hq_city": "Raleigh",
     "hq_state": "NC",
     "country_code": null,
@@ -4152,11 +5197,77 @@
       "fuel"
     ],
     "roles": [
+      "fabrication",
       "fuel"
     ],
     "technologies": [],
     "checked_on": "2026-10-16",
     "url": "https://nuclear-directory.org/companies/nuclear-fuel-services"
+  },
+  {
+    "slug": "nuclearn",
+    "name": "Nuclearn",
+    "legal_name": "Nuclearn, Inc.",
+    "aliases": [],
+    "website": "https://nuclearn.ai",
+    "description": "Nuclearn connects them all, from CAP screening to 50.59s, work packages, P&IDs and procurement.",
+    "hq_city": "Phoenix",
+    "hq_state": "AZ",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [],
+    "roles": [],
+    "technologies": [],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/nuclearn"
+  },
+  {
+    "slug": "nucleation-capital",
+    "name": "Nucleation Capital",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://nucleationcapital.com",
+    "description": null,
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "investors"
+    ],
+    "roles": [
+      "venture_capital"
+    ],
+    "technologies": [
+      "fission",
+      "fusion"
+    ],
+    "checked_on": "2026-12-22",
+    "url": "https://nuclear-directory.org/companies/nucleation-capital"
+  },
+  {
+    "slug": "nucleon-fuel",
+    "name": "Nucleon Fuel",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://nucleon-fuel.com",
+    "description": "Developing uranium conversion in North America.",
+    "hq_city": "Chicago",
+    "hq_state": "IL",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "fuel"
+    ],
+    "roles": [
+      "conversion"
+    ],
+    "technologies": [],
+    "checked_on": "2027-01-02",
+    "url": "https://nuclear-directory.org/companies/nucleon-fuel"
   },
   {
     "slug": "nucube-energy",
@@ -4179,7 +5290,8 @@
       "reactor_vendor"
     ],
     "technologies": [
-      "fission"
+      "fission",
+      "microreactor"
     ],
     "checked_on": "2026-11-27",
     "url": "https://nuclear-directory.org/companies/nucube-energy"
@@ -4226,10 +5338,55 @@
       "reactor_vendor"
     ],
     "technologies": [
-      "smr"
+      "microreactor"
     ],
     "checked_on": "2026-12-01",
     "url": "https://nuclear-directory.org/companies/nugen"
+  },
+  {
+    "slug": "numerex",
+    "name": "NumerEx",
+    "legal_name": "Numerex LLC",
+    "aliases": [],
+    "website": "https://numerexllc.com",
+    "description": null,
+    "hq_city": "Corrales",
+    "hq_state": "NM",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/numerex"
+  },
+  {
+    "slug": "nusano",
+    "name": "Nusano",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://nusano.com",
+    "description": "Nusano is a privately held physics company committed to bringing supply stability and innovation to the rapidly emerging and critically undersupplied medical radioisotopes market, and to serving industrial and commercial markets dependent on reliable access to high quality radioisotopes for their products and services.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "fuel"
+    ],
+    "roles": [
+      "fuel",
+      "isotopes"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/nusano"
   },
   {
     "slug": "nuscale-power",
@@ -4282,12 +5439,34 @@
     "url": "https://nuclear-directory.org/companies/nusenics"
   },
   {
+    "slug": "nutherm-international-inc",
+    "name": "Nutherm International, Inc",
+    "legal_name": "Nutherm International, Inc.",
+    "aliases": [],
+    "website": "https://www.nutherm.com",
+    "description": "Nutherm is a small business serving the nuclear industry in the design, manufacture, qualification and dedication of electrical power control and instrumentation systems. They procure commercial grade items from major manufacturers, manufacture and assemble systems, and perform qualification and dedication of the equipment.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": 1979,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/nutherm-international-inc"
+  },
+  {
     "slug": "nuvision-engineering-inc",
     "name": "NuVision Engineering",
     "legal_name": null,
     "aliases": [],
-    "website": null,
-    "description": null,
+    "website": "https://nuvisionengineering.com",
+    "description": "Does nuclear engineering from new plant builds to decommissioning, and designs and builds systems that move and manage nuclear waste.",
     "hq_city": "Pittsburgh",
     "hq_state": "PA",
     "country_code": "US",
@@ -4307,7 +5486,7 @@
       "ORNL"
     ],
     "website": "https://www.ornl.gov",
-    "description": "DOE national laboratory in Oak Ridge, Tennessee; the largest science and energy lab in the DOE system.",
+    "description": "Makes isotopes for medicine, industry, security and space, and develops nuclear fuels and materials.",
     "hq_city": "Oak Ridge",
     "hq_state": "TN",
     "country_code": "US",
@@ -4357,7 +5536,7 @@
     "legal_name": "Oglethorpe Power Corporation",
     "aliases": [],
     "website": "https://opc.com",
-    "description": "We’re a cooperative that operates on a not-for-profit basis, part of the electric cooperative model in Georgia and owned by the 38 EMCs we serve, instead of individual shareholders.",
+    "description": "Part owner of Plant Vogtle, a nuclear plant in Georgia, with a 30% share.",
     "hq_city": "Tucker",
     "hq_state": "GA",
     "country_code": "US",
@@ -4430,7 +5609,7 @@
       "Old Dominion Electric Coop"
     ],
     "website": "https://www.odec.com",
-    "description": "Old Dominion Electric Cooperative is a not-for-profit wholesale generation and transmission electric cooperative owned by those we serve.",
+    "description": "Bought 11.6% of the North Anna nuclear power plant in Virginia in 1983.",
     "hq_city": "Glen Allen",
     "hq_state": "VA",
     "country_code": "US",
@@ -4493,6 +5672,28 @@
     "url": "https://nuclear-directory.org/companies/omega-p-r-d-inc"
   },
   {
+    "slug": "omega-project-co",
+    "name": "Omega Project CO",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.projectomega.com/",
+    "description": "Project Omega is building refineries of the next century, transforming America's used nuclear feedstock into long-duration power sources and reactor fuel.",
+    "hq_city": "Tiverton",
+    "hq_state": "RI",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "fuel"
+    ],
+    "roles": [
+      "fuel"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-10",
+    "url": "https://nuclear-directory.org/companies/omega-project-co"
+  },
+  {
     "slug": "operant-networks",
     "name": "Operant Networks",
     "legal_name": null,
@@ -4520,7 +5721,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.opticslah.com",
-    "description": "Our main focus is the development of high-speed, high-resolution spectroscopy systems for sensing of atoms and molecules, ranging from gases to rare earth elements (REE) in solids.",
+    "description": "Researched optical spectrometers for molten salt nuclear reactors.",
     "hq_city": "Albuquerque",
     "hq_state": "NM",
     "country_code": "US",
@@ -4608,7 +5809,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://oregonstate.edu",
-    "description": "Oregon's largest and statewide public research university.",
+    "description": "Runs a TRIGA reactor in a radiation center that supports teaching and research.",
     "hq_city": "Corvallis",
     "hq_state": "OR",
     "country_code": null,
@@ -4625,12 +5826,58 @@
     "url": "https://nuclear-directory.org/companies/oregon-state-university"
   },
   {
+    "slug": "organicore-nuclear-inc",
+    "name": "OrganiCore Nuclear, Inc",
+    "legal_name": "OrganiCore Nuclear, Inc",
+    "aliases": [],
+    "website": "https://organicore.energy",
+    "description": "Developing the OC-80, an 80-megawatt small modular reactor.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/organicore-nuclear-inc"
+  },
+  {
+    "slug": "orlando-utilities-commission",
+    "name": "Orlando Utilities Commission",
+    "legal_name": "Orlando Utilities Commission",
+    "aliases": [
+      "Orlando Utilities Comm"
+    ],
+    "website": "https://www.ouc.com",
+    "description": "Co-owner of Unit 2 at the St. Lucie nuclear plant.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/orlando-utilities-commission"
+  },
+  {
     "slug": "oyster-creek-environmental-protection-llc-ocep",
     "name": "Oyster Creek Environmental Protection, LLC (OCEP)",
     "legal_name": null,
     "aliases": [],
     "website": null,
-    "description": "Licensed owner of Oyster Creek since the NRC-approved license transfer took effect on 1 July 2019.",
+    "description": "Licensed owner of the Oyster Creek nuclear plant. Holtec Decommissioning International is the licensed operator.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -4647,12 +5894,36 @@
     "url": "https://nuclear-directory.org/companies/oyster-creek-environmental-protection-llc-ocep"
   },
   {
+    "slug": "pacific-fusion",
+    "name": "Pacific Fusion",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.pacificfusion.com",
+    "description": null,
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [
+      "fusion"
+    ],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/pacific-fusion"
+  },
+  {
     "slug": "pacific-gas-electric-co",
     "name": "Pacific Gas & Electric Co.",
     "legal_name": "Pacific Gas and Electric Company",
     "aliases": [],
     "website": "https://www.pge.com",
-    "description": "Natural gas and electric utility in northern and central California.",
+    "description": "Utility that runs Diablo Canyon, a nuclear plant with two reactors on the California coast. The plant makes nearly 9% of the state's electricity.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -4676,7 +5947,7 @@
       "PNNL"
     ],
     "website": "https://www.pnnl.gov",
-    "description": "PNNL advances the frontiers of knowledge, taking on some of the world’s greatest science and technology challenges.",
+    "description": "Researches ways to deploy advanced reactors, keep existing nuclear plants running longer, recycle used nuclear fuel, and store, transport and dispose of it safely.",
     "hq_city": "Richland",
     "hq_state": "WA",
     "country_code": "US",
@@ -4695,12 +5966,37 @@
     "url": "https://nuclear-directory.org/companies/pacific-northwest-national-laboratory"
   },
   {
+    "slug": "paragon-energy-solutions-llc",
+    "name": "Paragon Energy Solutions, LLC",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://paragones.com",
+    "description": "Tests and qualifies equipment for the nuclear industry.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [
+      "microreactor",
+      "smr"
+    ],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/paragon-energy-solutions-llc"
+  },
+  {
     "slug": "pennsylvania-state-university",
     "name": "Pennsylvania State University",
     "legal_name": null,
     "aliases": [],
     "website": "https://www.psu.edu",
-    "description": "Pennsylvania-based public university that educates students worldwide.",
+    "description": "Runs a nuclear reactor for research and education by its faculty, staff and students.",
     "hq_city": "University Park",
     "hq_state": "PA",
     "country_code": null,
@@ -4715,6 +6011,32 @@
     "technologies": [],
     "checked_on": "2026-10-28",
     "url": "https://nuclear-directory.org/companies/pennsylvania-state-university"
+  },
+  {
+    "slug": "piedmont-municipal-power-agency",
+    "name": "Piedmont Municipal Power Agency",
+    "legal_name": null,
+    "aliases": [
+      "Piedmont Municipal Power Agny"
+    ],
+    "website": "https://www.pmpa.com",
+    "description": "Owns 25% of Unit 2 at the Catawba nuclear plant in York County, South Carolina.",
+    "hq_city": "Greer",
+    "hq_state": "SC",
+    "country_code": null,
+    "founded_year": 1979,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [
+      "fission"
+    ],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/piedmont-municipal-power-agency"
   },
   {
     "slug": "pittsburgh-technical",
@@ -4785,6 +6107,30 @@
     "url": "https://nuclear-directory.org/companies/plasma-processes"
   },
   {
+    "slug": "pnm",
+    "name": "PNM",
+    "legal_name": null,
+    "aliases": [
+      "Public Service Co of NM"
+    ],
+    "website": "https://www.pnm.com",
+    "description": "Owns 288 megawatts of the Palo Verde nuclear plant in Arizona.",
+    "hq_city": "Albuquerque",
+    "hq_state": "NM",
+    "country_code": null,
+    "founded_year": 1917,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/pnm"
+  },
+  {
     "slug": "polymath-research",
     "name": "Polymath Research",
     "legal_name": null,
@@ -4796,8 +6142,12 @@
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "research_organization"
+    ],
     "technologies": [],
     "checked_on": "2026-12-10",
     "url": "https://nuclear-directory.org/companies/polymath-research"
@@ -4852,14 +6202,18 @@
     "legal_name": "Premier Technology, Inc.",
     "aliases": [],
     "website": "https://ptius.net",
-    "description": null,
+    "description": "Has built canisters for dry storage and transport of used fuel from pressurized water reactors.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
     "technologies": [
       "smr"
     ],
@@ -4874,7 +6228,7 @@
       "PPPL"
     ],
     "website": "https://www.pppl.gov/",
-    "description": null,
+    "description": "Studies fusion energy, and is the only Department of Energy laboratory with that as its main mission.",
     "hq_city": "Plainsboro Township",
     "hq_state": "NJ",
     "country_code": null,
@@ -4895,15 +6249,19 @@
     "name": "Princeton University",
     "legal_name": null,
     "aliases": [],
-    "website": null,
+    "website": "https://www.princeton.edu/",
     "description": null,
     "hq_city": "Princeton",
     "hq_state": "NJ",
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "university"
+    ],
     "technologies": [],
     "checked_on": "2026-12-05",
     "url": "https://nuclear-directory.org/companies/princeton-university"
@@ -4936,12 +6294,34 @@
     "url": "https://nuclear-directory.org/companies/prometheus-hyperscale"
   },
   {
+    "slug": "prysmian-group",
+    "name": "Prysmian Group",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://na.prysmian.com",
+    "description": "Supplies instrumentation, control, communication and fiber optic cables for nuclear energy.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/prysmian-group"
+  },
+  {
     "slug": "pseg-nuclear-llc",
     "name": "PSEG Nuclear, LLC",
     "legal_name": null,
     "aliases": [],
     "website": null,
-    "description": null,
+    "description": "Runs the Salem and Hope Creek nuclear plants in New Jersey, and is a part owner of the Peach Bottom plant in Pennsylvania.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -4963,7 +6343,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.purdue.edu",
-    "description": "Public research university that advances discoveries in science, technology, engineering and math.",
+    "description": "Runs a research reactor that trains nuclear engineers and supplies neutrons for research.",
     "hq_city": "West Lafayette",
     "hq_state": "IN",
     "country_code": null,
@@ -5009,7 +6389,7 @@
       "Radiant Industries"
     ],
     "website": "https://www.radiantnuclear.com",
-    "description": "Developer of the Kaleidos microreactor, which is set to be tested at Idaho National Laboratory.",
+    "description": "Developer of the Kaleidos microreactor, which reached criticality at Idaho National Laboratory in December 2026.",
     "hq_city": "El Segundo",
     "hq_state": "CA",
     "country_code": null,
@@ -5022,10 +6402,33 @@
       "reactor_vendor"
     ],
     "technologies": [
-      "fission"
+      "fission",
+      "microreactor"
     ],
     "checked_on": "2026-10-16",
     "url": "https://nuclear-directory.org/companies/radiant"
+  },
+  {
+    "slug": "radiation-detection-technologies",
+    "name": "Radiation Detection Technologies",
+    "legal_name": "Radiation Detection Technologies, Inc.",
+    "aliases": [],
+    "website": "https://radectech.com",
+    "description": "Radiation Detection Technologies has been designing and developing equipment and systems in the field of nuclear detection technology and semiconductor device technology.",
+    "hq_city": "Manhattan",
+    "hq_state": "KS",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/radiation-detection-technologies"
   },
   {
     "slug": "radiation-monitoring-devices",
@@ -5055,7 +6458,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.reed.edu",
-    "description": "Liberal arts college in Portland, Oregon.",
+    "description": "Runs a research reactor used for training, research and education.",
     "hq_city": "Portland",
     "hq_state": "OR",
     "country_code": null,
@@ -5096,6 +6499,28 @@
     "url": "https://nuclear-directory.org/companies/rensselaer-polytechnic"
   },
   {
+    "slug": "reuter-stokes-llc",
+    "name": "Reuter-Stokes, LLC.",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.reuter-stokes.com/",
+    "description": "Makes detectors that measure radiation and monitor nuclear reactors.",
+    "hq_city": "Twinsburg",
+    "hq_state": "OH",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2027-01-02",
+    "url": "https://nuclear-directory.org/companies/reuter-stokes-llc"
+  },
+  {
     "slug": "rhode-island-atomic-energy-commission",
     "name": "Rhode Island Atomic Energy Commission",
     "legal_name": null,
@@ -5118,6 +6543,28 @@
     "url": "https://nuclear-directory.org/companies/rhode-island-atomic-energy-commission"
   },
   {
+    "slug": "rutgers-university",
+    "name": "Rutgers University",
+    "legal_name": "Rutgers, The State University of New Jersey",
+    "aliases": [],
+    "website": "https://www.rutgers.edu",
+    "description": null,
+    "hq_city": "New Brunswick",
+    "hq_state": "NJ",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "university"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-10",
+    "url": "https://nuclear-directory.org/companies/rutgers-university"
+  },
+  {
     "slug": "sabey-data-centers",
     "name": "Sabey Data Centers",
     "legal_name": null,
@@ -5138,6 +6585,28 @@
     "technologies": [],
     "checked_on": "2026-10-21",
     "url": "https://nuclear-directory.org/companies/sabey-data-centers"
+  },
+  {
+    "slug": "salt-river-project",
+    "name": "Salt River Project",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.srpnet.com",
+    "description": "Exploring, with two other utilities, whether to add nuclear generation in Arizona.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/salt-river-project"
   },
   {
     "slug": "samsung-c-t",
@@ -5172,7 +6641,7 @@
       "Sandia National Laboratory"
     ],
     "website": "https://www.sandia.gov",
-    "description": "Sandia National Laboratories is a multimission laboratory managed and operated by National Technology and Engineering Solutions of Sandia, LLC.",
+    "description": "Does the engineering for US nuclear weapons, and works to keep them safe, secure and reliable.",
     "hq_city": "Albuquerque",
     "hq_state": "NM",
     "country_code": null,
@@ -5187,6 +6656,30 @@
     "technologies": [],
     "checked_on": "2026-11-27",
     "url": "https://nuclear-directory.org/companies/sandia-national-laboratories"
+  },
+  {
+    "slug": "santee-cooper",
+    "name": "Santee Cooper",
+    "legal_name": null,
+    "aliases": [
+      "South Carolina Public Service Authority"
+    ],
+    "website": "https://www.santeecooper.com",
+    "description": "Joint owner of the nuclear unit operating at the V.C. Summer plant.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-15",
+    "url": "https://nuclear-directory.org/companies/santee-cooper"
   },
   {
     "slug": "sargent-lundy",
@@ -5220,7 +6713,7 @@
       "SRNL"
     ],
     "website": "https://www.srnl.gov",
-    "description": "Savannah River National Laboratory (SRNL) is an applied research and development laboratory for the U.S. Department of Energy (DOE) Office of Environmental Management at the Savannah River Site in South Carolina.",
+    "description": "Develops and tests processes for storing, processing and transporting excess nuclear material, and for treating and disposing of radioactive tank waste.",
     "hq_city": "Aiken",
     "hq_state": "SC",
     "country_code": "US",
@@ -5244,7 +6737,7 @@
     "legal_name": "Sawtooth Simulation, Inc.",
     "aliases": [],
     "website": "https://sawtoothsim.com",
-    "description": null,
+    "description": "Provides design, safety analysis and fuel performance modeling for light water reactors, advanced reactors and microreactors.",
     "hq_city": "Idaho Falls",
     "hq_state": "ID",
     "country_code": "US",
@@ -5268,17 +6761,45 @@
     "legal_name": "Scaled atomics, INC.",
     "aliases": [],
     "website": "https://www.scaledatomics.com",
-    "description": null,
-    "hq_city": null,
-    "hq_state": null,
+    "description": "Scaled Atomics designs, develops, and manufactures mobile nuclear microreactor systems for national security applications.",
+    "hq_city": "Oak Ridge",
+    "hq_state": "TN",
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
-    "technologies": [],
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [
+      "microreactor"
+    ],
     "checked_on": "2026-12-02",
     "url": "https://nuclear-directory.org/companies/scaled-atomics"
+  },
+  {
+    "slug": "schulz-electric-company",
+    "name": "Schulz Electric Company",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://schulzgroupusa.com/schulzelectric/",
+    "description": "Repairs and rewinds motors for the nuclear industry.",
+    "hq_city": "East Haven",
+    "hq_state": "CT",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
+    "technologies": [],
+    "checked_on": "2027-01-02",
+    "url": "https://nuclear-directory.org/companies/schulz-electric-company"
   },
   {
     "slug": "shine-technologies-llc",
@@ -5314,8 +6835,8 @@
     ],
     "website": "https://solstice.com",
     "description": "Specialty materials company that is the only U.S. supplier of uranium hexafluoride (UF6), made at its Metropolis, Illinois plant.",
-    "hq_city": null,
-    "hq_state": null,
+    "hq_city": "Morris Plains",
+    "hq_state": "NJ",
     "country_code": "US",
     "founded_year": null,
     "status": "active",
@@ -5333,28 +6854,6 @@
     "url": "https://nuclear-directory.org/companies/solstice-advanced-materials"
   },
   {
-    "slug": "south-carolina-electric-gas-co",
-    "name": "South Carolina Electric & Gas Co.",
-    "legal_name": null,
-    "aliases": [],
-    "website": null,
-    "description": null,
-    "hq_city": null,
-    "hq_state": null,
-    "country_code": "US",
-    "founded_year": null,
-    "status": "active",
-    "buckets": [
-      "utilities"
-    ],
-    "roles": [
-      "operator"
-    ],
-    "technologies": [],
-    "checked_on": "2026-10-12",
-    "url": "https://nuclear-directory.org/companies/south-carolina-electric-gas-co"
-  },
-  {
     "slug": "southern-california-edison",
     "name": "Southern California Edison",
     "legal_name": null,
@@ -5363,7 +6862,7 @@
       "Southern California Edison (SCE)"
     ],
     "website": "https://www.sce.com",
-    "description": "Electric utility that delivers electricity to its communities.",
+    "description": "Decommissioning the San Onofre nuclear plant.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -5378,6 +6877,30 @@
     "technologies": [],
     "checked_on": "2026-10-21",
     "url": "https://nuclear-directory.org/companies/southern-california-edison"
+  },
+  {
+    "slug": "southern-california-public-power-authority",
+    "name": "Southern California Public Power Authority",
+    "legal_name": null,
+    "aliases": [
+      "Southern California P P A"
+    ],
+    "website": "https://www.scppa.org",
+    "description": "Has a 230-megawatt share of the Palo Verde nuclear plant near Phoenix, Arizona.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": 1980,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/southern-california-public-power-authority"
   },
   {
     "slug": "southern-company",
@@ -5412,7 +6935,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.southernnuclear.com",
-    "description": "For more than 50 years, we have operated nuclear energy facilities at the highest levels of safety and reliability, creating carbon-free electricity for millions of homes and businesses.",
+    "description": "Operates eight nuclear units for Alabama Power and Georgia Power.",
     "hq_city": "Birmingham",
     "hq_state": "AL",
     "country_code": "US",
@@ -5431,20 +6954,51 @@
     "url": "https://nuclear-directory.org/companies/southern-nuclear-operating-co"
   },
   {
+    "slug": "southwest-research-institute",
+    "name": "Southwest Research Institute",
+    "legal_name": null,
+    "aliases": [
+      "Southwest Research"
+    ],
+    "website": "https://www.swri.org",
+    "description": "Tests and analyzes safety-related components for NRC-regulated facilities.",
+    "hq_city": "San Antonio",
+    "hq_state": "TX",
+    "country_code": null,
+    "founded_year": 1947,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-29",
+    "url": "https://nuclear-directory.org/companies/southwest-research-institute"
+  },
+  {
     "slug": "spacenukes",
     "name": "SpaceNukes",
-    "legal_name": "Space Nuclear Power Corp",
+    "legal_name": "Space Nuclear Power Corporation",
     "aliases": [],
     "website": "https://www.spacenukes.com",
-    "description": null,
+    "description": "Developing nuclear reactors for use in space.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
-    "technologies": [],
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [
+      "fission",
+      "microreactor"
+    ],
     "checked_on": "2026-12-10",
     "url": "https://nuclear-directory.org/companies/spacenukes"
   },
@@ -5495,28 +7049,6 @@
     ],
     "checked_on": "2026-10-16",
     "url": "https://nuclear-directory.org/companies/standard-power"
-  },
-  {
-    "slug": "stony-brook-university",
-    "name": "Stony Brook University",
-    "legal_name": null,
-    "aliases": [],
-    "website": null,
-    "description": null,
-    "hq_city": "Stony Brook",
-    "hq_state": "NY",
-    "country_code": null,
-    "founded_year": null,
-    "status": "active",
-    "buckets": [
-      "government-research"
-    ],
-    "roles": [
-      "university"
-    ],
-    "technologies": [],
-    "checked_on": "2026-11-27",
-    "url": "https://nuclear-directory.org/companies/stony-brook-university"
   },
   {
     "slug": "stp-nuclear-operating-co",
@@ -5576,19 +7108,47 @@
     "country_code": null,
     "founded_year": 1983,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
     "technologies": [],
     "checked_on": "2026-12-02",
     "url": "https://nuclear-directory.org/companies/structural-integrity-associates"
   },
   {
-    "slug": "suny-university-at-stony-brook",
-    "name": "SUNY University at Stony Brook",
+    "slug": "sulzer-pumps-us-inc",
+    "name": "Sulzer Pumps (US) Inc.",
     "legal_name": null,
     "aliases": [],
+    "website": "https://www.sulzer.com",
+    "description": "Maintains, repairs, retrofits and makes pumps at its nuclear facility.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "services"
+    ],
+    "roles": [
+      "reactor_services"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/sulzer-pumps-us-inc"
+  },
+  {
+    "slug": "suny-university-at-stony-brook",
+    "name": "Stony Brook University",
+    "legal_name": null,
+    "aliases": [
+      "SUNY University at Stony Brook"
+    ],
     "website": "https://www.stonybrook.edu",
-    "description": null,
+    "description": "University researching how to lower the cost of accelerator-driven reactors that can process nuclear waste.",
     "hq_city": "Stony Brook",
     "hq_state": "NY",
     "country_code": null,
@@ -5610,7 +7170,7 @@
     "legal_name": null,
     "aliases": [],
     "website": null,
-    "description": null,
+    "description": "Part of Talen Energy. Owns 90% of a plant with two boiling water reactors in Salem Township, Pennsylvania.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -5631,15 +7191,19 @@
     "name": "Swarthmore College",
     "legal_name": null,
     "aliases": [],
-    "website": null,
+    "website": "https://www.swarthmore.edu",
     "description": null,
     "hq_city": "Swarthmore",
     "hq_state": "PA",
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "university"
+    ],
     "technologies": [],
     "checked_on": "2026-12-05",
     "url": "https://nuclear-directory.org/companies/swarthmore-college"
@@ -5693,15 +7257,20 @@
     "name": "Syracuse University",
     "legal_name": null,
     "aliases": [],
-    "website": null,
+    "website": "https://www.syracuse.edu",
     "description": null,
     "hq_city": "Syracuse",
     "hq_state": "NY",
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "research_organization",
+      "university"
+    ],
     "technologies": [],
     "checked_on": "2026-12-10",
     "url": "https://nuclear-directory.org/companies/syracuse-university"
@@ -5762,12 +7331,36 @@
     "url": "https://nuclear-directory.org/companies/talen-energy"
   },
   {
+    "slug": "taunton-municipal-lighting-plant",
+    "name": "Taunton Municipal Lighting Plant",
+    "legal_name": null,
+    "aliases": [
+      "City of Taunton - (MA)"
+    ],
+    "website": "https://www.tmlp.com",
+    "description": "Part owner of the Seabrook nuclear plant in New Hampshire, with a 0.10% share.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "utilities"
+    ],
+    "roles": [
+      "utility"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-28",
+    "url": "https://nuclear-directory.org/companies/taunton-municipal-lighting-plant"
+  },
+  {
     "slug": "tda-research",
     "name": "Tda Research",
     "legal_name": "TDA Research Inc.",
     "aliases": [],
     "website": "https://www.tda.com",
-    "description": null,
+    "description": "Researched a reusable sorbent system to capture salt vapor and chlorine gas in molten salt reactors.",
     "hq_city": "Golden",
     "hq_state": "CO",
     "country_code": "US",
@@ -5791,7 +7384,7 @@
       "TVA"
     ],
     "website": "https://www.tva.com",
-    "description": "Federally owned corporation, created in 1933, that supplies wholesale electric power in the Tennessee Valley region.",
+    "description": "Runs seven nuclear reactors at three plants, Browns Ferry, Sequoyah and Watts Bar, which supply about 40% of its electricity. It is also developing a small modular reactor at its Clinch River site in Tennessee.",
     "hq_city": "Knoxville",
     "hq_state": "TN",
     "country_code": "US",
@@ -5815,7 +7408,7 @@
     "legal_name": "Terra Innovatum Global N.V.",
     "aliases": [],
     "website": "https://www.terrainnovatum.com",
-    "description": null,
+    "description": "Developing SOLO, a micro-modular nuclear reactor.",
     "hq_city": null,
     "hq_state": null,
     "country_code": null,
@@ -5828,7 +7421,7 @@
       "reactor_vendor"
     ],
     "technologies": [
-      "smr"
+      "microreactor"
     ],
     "checked_on": "2026-11-25",
     "url": "https://nuclear-directory.org/companies/terra-innovatum-corp"
@@ -5862,7 +7455,7 @@
   {
     "slug": "terrestrial-energy",
     "name": "Terrestrial Energy",
-    "legal_name": null,
+    "legal_name": "Terrestrial Energy Inc.",
     "aliases": [],
     "website": "https://terrestrialusa.com",
     "description": "Terrestrial Energy is a technology and services company developing the Integral Molten Salt Reactor (IMSR) plant: clean, reliable heat and power at a cost industry can use.",
@@ -5871,11 +7464,39 @@
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
-    "technologies": [],
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "project_developer"
+    ],
+    "technologies": [
+      "smr"
+    ],
     "checked_on": "2026-12-10",
     "url": "https://nuclear-directory.org/companies/terrestrial-energy"
+  },
+  {
+    "slug": "tesser-atomics",
+    "name": "Tesser Atomics",
+    "legal_name": "TMNTec, Inc.",
+    "aliases": [],
+    "website": "https://www.tesseratomics.com",
+    "description": "Tesser Atomics builds nuclear power for the world's cargo fleet, an advanced reactor engineered for the sea.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-18",
+    "url": "https://nuclear-directory.org/companies/tesser-atomics"
   },
   {
     "slug": "texas-a-m-university",
@@ -5922,6 +7543,28 @@
     "technologies": [],
     "checked_on": "2026-11-28",
     "url": "https://nuclear-directory.org/companies/texas-tech-university"
+  },
+  {
+    "slug": "thermo-fisher-scientific",
+    "name": "Thermo Fisher Scientific",
+    "legal_name": "Thermo Fisher Scientific Inc.",
+    "aliases": [],
+    "website": "https://www.thermofisher.com",
+    "description": "Its monitors measure radioactive material and gases released by nuclear power plants.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/thermo-fisher-scientific"
   },
   {
     "slug": "thorium-atomics-inc",
@@ -5973,7 +7616,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.transmutex.com",
-    "description": null,
+    "description": "Developing HI-BEAM, a cyclotron system to make the radioisotope actinium-225 from thorium.",
     "hq_city": "Hudson",
     "hq_state": "NY",
     "country_code": null,
@@ -5994,10 +7637,10 @@
     "name": "TRISO-X",
     "legal_name": "TRISO-X, LLC",
     "aliases": [],
-    "website": "https://x-energy.com",
-    "description": "X-energy fuel company building the TRISO-X fuel fabrication plant in Oak Ridge, Tennessee.",
-    "hq_city": null,
-    "hq_state": null,
+    "website": "https://triso-x.com/",
+    "description": "Part of X-energy. Building a nuclear fuel factory in Oak Ridge, Tennessee.",
+    "hq_city": "Oak Ridge",
+    "hq_state": "TN",
     "country_code": "US",
     "founded_year": null,
     "status": "active",
@@ -6041,6 +7684,28 @@
     "url": "https://nuclear-directory.org/companies/type-one-energy"
   },
   {
+    "slug": "united-controls-international",
+    "name": "United Controls International",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.unitedcontrols.com",
+    "description": "Supplies safety-related materials and services to the nuclear industry.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/united-controls-international"
+  },
+  {
     "slug": "university-of-alabama-at-birmingham",
     "name": "University of Alabama at Birmingham",
     "legal_name": null,
@@ -6069,11 +7734,13 @@
     "slug": "university-of-california-davis",
     "name": "University of California/Davis",
     "legal_name": null,
-    "aliases": [],
+    "aliases": [
+      "University of California, Davis (UC Davis)"
+    ],
     "website": "https://www.ucdavis.edu",
     "description": null,
-    "hq_city": null,
-    "hq_state": null,
+    "hq_city": "Davis",
+    "hq_state": "CA",
     "country_code": null,
     "founded_year": 1908,
     "status": "active",
@@ -6086,28 +7753,6 @@
     "technologies": [],
     "checked_on": "2026-10-28",
     "url": "https://nuclear-directory.org/companies/university-of-california-davis"
-  },
-  {
-    "slug": "university-of-california-davis-uc-davis",
-    "name": "University of California, Davis (UC Davis)",
-    "legal_name": null,
-    "aliases": [],
-    "website": null,
-    "description": null,
-    "hq_city": "Davis",
-    "hq_state": "CA",
-    "country_code": null,
-    "founded_year": null,
-    "status": "active",
-    "buckets": [
-      "government-research"
-    ],
-    "roles": [
-      "university"
-    ],
-    "technologies": [],
-    "checked_on": "2026-11-28",
-    "url": "https://nuclear-directory.org/companies/university-of-california-davis-uc-davis"
   },
   {
     "slug": "university-of-california-irvine",
@@ -6138,15 +7783,19 @@
     "aliases": [
       "UCLA"
     ],
-    "website": null,
+    "website": "https://www.ucla.edu/",
     "description": null,
     "hq_city": "Los Angeles",
     "hq_state": "CA",
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "university"
+    ],
     "technologies": [],
     "checked_on": "2026-12-05",
     "url": "https://nuclear-directory.org/companies/university-of-california-los-angeles"
@@ -6203,7 +7852,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.ufl.edu",
-    "description": "Public land-grant research university in Florida.",
+    "description": "Runs a training reactor for education and research in nuclear engineering and other sciences.",
     "hq_city": "Gainesville",
     "hq_state": "FL",
     "country_code": null,
@@ -6314,15 +7963,19 @@
     "aliases": [
       "UMBC"
     ],
-    "website": null,
+    "website": "https://umbc.edu",
     "description": null,
     "hq_city": "Baltimore",
     "hq_state": "MD",
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "university"
+    ],
     "technologies": [],
     "checked_on": "2026-12-05",
     "url": "https://nuclear-directory.org/companies/university-of-maryland-baltimore-county"
@@ -6333,7 +7986,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.uml.edu",
-    "description": "Midsized public research university north of Boston.",
+    "description": "Runs a research reactor and a particle accelerator for nuclear research and student training.",
     "hq_city": "Lowell",
     "hq_state": "MA",
     "country_code": null,
@@ -6493,7 +8146,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.utexas.edu",
-    "description": "Public research university in Austin, Texas.",
+    "description": "Operates a 1.1 MW TRIGA research reactor for nuclear engineering courses and research, and provides nuclear analysis services to industry for testing materials.",
     "hq_city": "Austin",
     "hq_state": "TX",
     "country_code": null,
@@ -6515,7 +8168,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.utah.edu",
-    "description": "Flagship university of Utah, founded in 1850.",
+    "description": "Runs a nuclear reactor used to analyze materials and make medical isotopes.",
     "hq_city": "Salt Lake City",
     "hq_state": "UT",
     "country_code": null,
@@ -6557,11 +8210,14 @@
   },
   {
     "slug": "university-of-wisconsin",
-    "name": "University of Wisconsin",
+    "name": "University of Wisconsin-Madison",
     "legal_name": null,
-    "aliases": [],
+    "aliases": [
+      "UW-Madison",
+      "University of Wisconsin"
+    ],
     "website": "https://www.wisc.edu",
-    "description": "Research university in Madison, Wisconsin.",
+    "description": "Runs a nuclear reactor used for teaching and research.",
     "hq_city": "Madison",
     "hq_state": "WI",
     "country_code": null,
@@ -6576,30 +8232,6 @@
     "technologies": [],
     "checked_on": "2026-10-28",
     "url": "https://nuclear-directory.org/companies/university-of-wisconsin"
-  },
-  {
-    "slug": "university-of-wisconsin-madison",
-    "name": "University of Wisconsin-Madison",
-    "legal_name": null,
-    "aliases": [
-      "UW-Madison"
-    ],
-    "website": null,
-    "description": null,
-    "hq_city": "Madison",
-    "hq_state": "WI",
-    "country_code": null,
-    "founded_year": null,
-    "status": "active",
-    "buckets": [
-      "government-research"
-    ],
-    "roles": [
-      "university"
-    ],
-    "technologies": [],
-    "checked_on": "2026-11-28",
-    "url": "https://nuclear-directory.org/companies/university-of-wisconsin-madison"
   },
   {
     "slug": "urenco",
@@ -6685,7 +8317,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.usgs.gov",
-    "description": "We monitor, analyze, and predict Earth’s changing systems.",
+    "description": "Assesses undiscovered uranium deposits, a source of fuel for nuclear reactors.",
     "hq_city": "Reston",
     "hq_state": "VA",
     "country_code": null,
@@ -6713,8 +8345,12 @@
     "country_code": null,
     "founded_year": null,
     "status": "active",
-    "buckets": [],
-    "roles": [],
+    "buckets": [
+      "government-research"
+    ],
+    "roles": [
+      "government_agency"
+    ],
     "technologies": [],
     "checked_on": "2026-12-05",
     "url": "https://nuclear-directory.org/companies/u-s-naval-research-laboratory"
@@ -6747,6 +8383,52 @@
     "url": "https://nuclear-directory.org/companies/us-nuclear-regulatory-commission"
   },
   {
+    "slug": "valar-atomics-inc",
+    "name": "Valar Atomics Inc",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.valaratomics.com",
+    "description": "Valar Atomics is mass manufacturing advanced nuclear reactors to make energy cheaper and more abundant in the universe than ever before.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "project_developer"
+    ],
+    "technologies": [
+      "fission"
+    ],
+    "checked_on": "2026-12-22",
+    "url": "https://nuclear-directory.org/companies/valar-atomics-inc"
+  },
+  {
+    "slug": "valcor-engineering-corporation",
+    "name": "Valcor Engineering Corporation",
+    "legal_name": "Valcor Engineering Corporation",
+    "aliases": [],
+    "website": "https://www.valcor.com",
+    "description": "Its nuclear flow-control parts include solenoid valves, check valves and pressure regulators.",
+    "hq_city": null,
+    "hq_state": null,
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-31",
+    "url": "https://nuclear-directory.org/companies/valcor-engineering-corporation"
+  },
+  {
     "slug": "vega-wave-systems",
     "name": "Vega Wave Systems",
     "legal_name": null,
@@ -6774,7 +8456,7 @@
     "legal_name": null,
     "aliases": [],
     "website": "https://www.veracitynuclear.com",
-    "description": "We specialize in developing and applying integrated core and plant simulation capabilities to meet the diverse needs of our clients.",
+    "description": "Provides nuclear reactor simulation software and engineering analysis services.",
     "hq_city": "Lenoir City",
     "hq_state": "TN",
     "country_code": "US",
@@ -6817,6 +8499,7 @@
     "name": "Vistra Corporation",
     "legal_name": null,
     "aliases": [
+      "Comanche Peak Power Co, LLC",
       "Luminant Generation Company LLC",
       "Vistra Operations Company, LLC"
     ],
@@ -6882,6 +8565,28 @@
     "url": "https://nuclear-directory.org/companies/washington-state-university"
   },
   {
+    "slug": "westerman",
+    "name": "Westerman",
+    "legal_name": "Westerman, Inc.",
+    "aliases": [],
+    "website": "https://www.westermaninc.com",
+    "description": "Nuclear UF6 cylinder containment, packaging, and nuclear fabrication under our NQA-1 quality program.",
+    "hq_city": "Bremen",
+    "hq_state": "OH",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-30",
+    "url": "https://nuclear-directory.org/companies/westerman"
+  },
+  {
     "slug": "westinghouse-electric-company",
     "name": "Westinghouse",
     "legal_name": "Westinghouse Electric Company LLC",
@@ -6909,6 +8614,7 @@
     ],
     "technologies": [
       "fission",
+      "microreactor",
       "smr"
     ],
     "checked_on": "2026-10-10",
@@ -6922,7 +8628,7 @@
       "Wolf Creek Nuclear Optg Corp"
     ],
     "website": null,
-    "description": null,
+    "description": "Operates the Wolf Creek nuclear power reactor near Burlington, Kansas.",
     "hq_city": null,
     "hq_state": null,
     "country_code": "US",
@@ -6965,18 +8671,24 @@
   {
     "slug": "xcimer-energy-inc",
     "name": "Xcimer Energy, Inc.",
-    "legal_name": null,
+    "legal_name": "Xcimer Energy Corporation",
     "aliases": [],
-    "website": null,
+    "website": "https://xcimer.energy",
     "description": null,
     "hq_city": "Denver",
     "hq_state": "CO",
     "country_code": null,
-    "founded_year": null,
+    "founded_year": 2021,
     "status": "active",
-    "buckets": [],
-    "roles": [],
-    "technologies": [],
+    "buckets": [
+      "reactor-developers"
+    ],
+    "roles": [
+      "reactor_vendor"
+    ],
+    "technologies": [
+      "fusion"
+    ],
     "checked_on": "2026-12-05",
     "url": "https://nuclear-directory.org/companies/xcimer-energy-inc"
   },
@@ -7059,7 +8771,7 @@
       "Y-12"
     ],
     "website": "https://www.y12.doe.gov",
-    "description": "We also retrieve and store nuclear materials, fuel the nation’s naval reactors, and perform complementary work for other government and private-sector entities.",
+    "description": "Supports US nuclear weapons, stores nuclear materials and helps fuel naval reactors.",
     "hq_city": "Oak Ridge",
     "hq_state": "TN",
     "country_code": "US",
@@ -7096,5 +8808,27 @@
     "technologies": [],
     "checked_on": "2026-11-19",
     "url": "https://nuclear-directory.org/companies/zap-energy"
+  },
+  {
+    "slug": "zeno-power",
+    "name": "Zeno Power",
+    "legal_name": null,
+    "aliases": [],
+    "website": "https://www.zenopower.com",
+    "description": "Developing nuclear batteries that run on americium-241 and strontium-90, for NASA lunar missions and Pentagon equipment on the seabed.",
+    "hq_city": "Washington",
+    "hq_state": "DC",
+    "country_code": null,
+    "founded_year": null,
+    "status": "active",
+    "buckets": [
+      "components"
+    ],
+    "roles": [
+      "components"
+    ],
+    "technologies": [],
+    "checked_on": "2026-12-21",
+    "url": "https://nuclear-directory.org/companies/zeno-power"
   }
 ]

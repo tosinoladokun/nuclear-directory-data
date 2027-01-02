@@ -1,9 +1,9 @@
 {
   "title": "Nuclear Directory: US nuclear supply chain dataset",
   "upload_type": "dataset",
-  "version": "2026.12",
-  "publication_date": "2026-12-10",
-  "description": "Every published fact in Nuclear Directory (https://nuclear-directory.org): companies and facilities of the US nuclear industry and the links between them, with the public documents each fact comes from. This licence covers the data in this repository. The website's code is not covered.",
+  "version": "2027.01",
+  "publication_date": "2027-01-02",
+  "description": "We release a new dataset every month. It has the companies and facilities in the US nuclear industry and how they all connect, with a public source for each fact. You can also look everything up on https://nuclear-directory.org. This licence covers the data in this repository. The website's code is not covered.",
   "creators": [
     {
       "name": "Oladokun, Tosin"

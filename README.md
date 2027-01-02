@@ -2,9 +2,9 @@
 
 We release a new dataset every month. It has the companies and facilities in the US nuclear industry and how they all connect, with a public source for each fact. You can also look everything up on [Nuclear Directory](https://nuclear-directory.org).
 
-**Download:** companies [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/companies.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/companies.json) · facilities [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/facilities.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/facilities.json) · relationships [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/relationships.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/relationships.json) · deal_terms [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/deal_terms.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/deal_terms.json) · licensing_stages [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/licensing_stages.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/licensing_stages.json) · sources [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/sources.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/sources.json) · evidence [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/evidence.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2026.12/evidence.json)
+**Download:** companies [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/companies.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/companies.json) · facilities [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/facilities.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/facilities.json) · relationships [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/relationships.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/relationships.json) · deal_terms [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/deal_terms.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/deal_terms.json) · licensing_stages [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/licensing_stages.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/licensing_stages.json) · sources [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/sources.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/sources.json) · evidence [CSV](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/evidence.csv) | [JSON](https://raw.githubusercontent.com/tosinoladokun/nuclear-directory-data/v2027.01/evidence.json)
 
-Version 2026.12, released 2026-12-10. Each release is archived on Zenodo, which gives it a DOI.
+Version 2027.01, released 2027-01-02. Each release is archived on Zenodo, which gives it a DOI.
 
 ## Files
 
@@ -12,13 +12,13 @@ Every table comes as CSV and JSON. In CSV, lists (aliases, buckets, roles, techn
 
 | Table | Rows | What it has |
 |---|---|---|
-| `companies` | 303 | One row per company, by brand |
-| `facilities` | 241 | Sites (power plants, fuel plants, test reactors, mines, fusion plants) and the reactor units under them |
-| `relationships` | 619 | Links between two companies, and companies' roles at facilities |
-| `deal_terms` | 233 | The terms of a deal: a power deal's MW, form and status, an award's or loan's amount, a funding round |
-| `licensing_stages` | 2 | Each stage a reactor project or design has reached with the NRC, dated, from NRC records |
-| `sources` | 1386 | The public documents the facts come from |
-| `evidence` | 3790 | Which source states each fact |
+| `companies` | 373 | One row per company, by brand |
+| `facilities` | 242 | Sites (power plants, fuel plants, test reactors, mines, fusion plants) and the reactor units under them |
+| `relationships` | 686 | Links between two companies, and companies' roles at facilities |
+| `deal_terms` | 266 | The terms of a deal: a power deal's MW, form and status, an award's or loan's amount, a funding round |
+| `licensing_stages` | 3 | Each stage a reactor project or design has reached with the NRC, dated, from NRC records |
+| `sources` | 1875 | The public documents the facts come from |
+| `evidence` | 4796 | Which source states each fact |
 
 Other files: `DATA-DICTIONARY.md`, `CITATION.cff`, `LICENSE`, `CHANGELOG.md` and `manifest.json`.
 
@@ -44,7 +44,7 @@ Other files: `DATA-DICTIONARY.md`, `CITATION.cff`, `LICENSE`, `CHANGELOG.md` and
 
 ## How it's collected
 
-1. Crawlers read public records: NRC's list of power reactors, NRC's daily power reactor status reports, NRC's list of reactors being decommissioned, EIA's monthly generator inventory (EIA-860M), EIA's annual plant file (EIA-860), EIA's annual generator ownership (EIA-860, Schedules 3 and 4), DOE awards on USAspending.gov, NRC's pages for each operating reactor (its vendor), NRC's list of research and test reactors, NRC's fuel cycle facility pages, NRC's uranium recovery sites, SEC Form D filings, DOE program pages, and DOE Isotope Program sites.
+1. Crawlers read public records: NRC's list of power reactors, NRC's daily power reactor status reports, NRC's list of reactors being decommissioned, EIA's monthly generator inventory (EIA-860M), EIA's annual plant file (EIA-860), EIA's annual generator ownership (EIA-860, Schedules 3 and 4), DOE awards on USAspending.gov, NRC's pages for each operating reactor (its vendor), NRC's list of research and test reactors, NRC's fuel cycle facility pages, NRC's uranium recovery sites, NRC's lists of the suppliers it has inspected, SEC Form D filings, DOE program pages, and DOE Isotope Program sites.
 2. We research the rest from companies' own pages, press releases, SEC filings and agency pages.
 3. AI models read pages and suggest facts, and a second model checks each suggestion against the passage it came from. Tosin Oladokun is the editor of record.
 
@@ -72,7 +72,7 @@ Cite the DOI that covers all versions. Say which version you used and when you d
 
 **Reference list (APA style):**
 
-> Oladokun, T. (2026). *Nuclear Directory: US nuclear supply chain dataset* (Version 2026.12) [Data set]. Nuclear Directory. DOI from Zenodo. Add the date you downloaded it.
+> Oladokun, T. (2027). *Nuclear Directory: US nuclear supply chain dataset* (Version 2027.01) [Data set]. Nuclear Directory. DOI from Zenodo. Add the date you downloaded it.
 
 **BibTeX:**
 
@@ -80,15 +80,15 @@ Cite the DOI that covers all versions. Say which version you used and when you d
 @misc{oladokun_nuclear_directory,
   author    = {Oladokun, Tosin},
   title     = {Nuclear Directory: US nuclear supply chain dataset},
-  year      = {2026},
-  version   = {2026.12},
+  year      = {2027},
+  version   = {2027.01},
   publisher = {Nuclear Directory},
   note      = {Data set},
   url       = {https://nuclear-directory.org}
 }
 ```
 
-**In running text:** "Nuclear Directory (Oladokun, 2026)", linking the DOI.
+**In running text:** "Nuclear Directory (Oladokun, 2027)", linking the DOI.
 
 **One fact from the website:** name the company or plant page and the date you read it. Each page shows the source document behind every fact. For a single fact, it's better to cite that document than to cite us.
 
